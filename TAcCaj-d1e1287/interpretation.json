@@ -1,0 +1,293 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-02T20:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "268de27a1fef38c4ee33fe6e61981edeb1509a9a",
+    "generation_method": "hierarchical",
+    "description": "Thomas Cajetan, Commentarius in Summa theologiae II-II q.3 (the exterior act of faith, confession): interpretation of TAcCaj-d1e1287."
+  },
+  "TAcCaj-d1e1287": {
+    "summary": "Cajetan's commentary on ST II-II q.3, on the exterior act of faith, confession (Aquinas's text is not transcribed; Cajetan passes over a.1, as he says, so the item holds only his commentary on a.2, whether confession of faith is necessary for salvation). He turns Aquinas's principle into a casuistic ruling on whether a Christian in infidel lands may drop the customary Christian sign or change dress to avoid being killed. Professing another faith, by word or sign (wearing the white Muslim headcloth in the Sultan's lands, the Jewish badge in Christian lands), is always a mortal sin; hiding one's own faith is not evil in kind but is wrong when it withdraws honour due to God or help due to neighbour. Where a law or custom observed by all requires a sign as profession of the Christian faith, even a tyrant's, omitting it is a mortal sin, being more than an interrogation; where there is no such law or it is not generally kept, or where the sign serves a political end (as the Jewish badge among Christians), one may omit it to save one's life, since positive law binds only regularly. On ad 1, the end of faith is referred to the end of charity not as the thing (God is the end of both) but as its attainment: union with God by believing is ordered to union by charity, willing God's good.",
+    "claims": [
+      "Professing another faith, by word or by any distinctive sign, is always a mortal sin.",
+      "Hiding one's own faith is not evil in kind and is wrong only when it withdraws honour due to God or help due to neighbour.",
+      "Where a law or custom observed by all requires a sign as profession of the Christian faith, omitting it to avoid death is a mortal sin, even under a tyrant.",
+      "Where no such law is generally kept, or the sign serves a political purpose, one may omit it to save one's life.",
+      "The union with God by faith is ordered to the union with God by charity as to its end."
+    ],
+    "concepts": [
+      "confession of faith",
+      "exterior act of faith",
+      "concealment of faith",
+      "profession of another faith",
+      "distinctive signs",
+      "positive law",
+      "martyrdom",
+      "end of faith",
+      "charity"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1287-Dd1e103"
+      ]
+    }
+  },
+  "TAcCaj-d1e1287-d1e108": {
+    "summary": "Rubric 'Commentaria Cardinalis Caietani' that heads Cajetan's commentary on a.2, marking where Aquinas's article ends in the Leonine print. A title encoded as a paragraph, with no argument.",
+    "claims": [],
+    "concepts": [
+      "commentary"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1287-Hd1e106"
+      ]
+    }
+  },
+  "TAcCaj-d1e1287-d1e115": {
+    "summary": "Passing over a.1, Cajetan raises a doubt on a.2: may a believer in infidel lands omit the sign Christians customarily wear, or change dress, so as not to be killed as a Christian? For: a cleric may let his hair grow to reach Rome more safely, taken for a layman. Against: Aquinas says that one who by silence is thought to lack faith transgresses the precept of confessing faith, and keeping silent by word or by another sign, such as dress, is the same.",
+    "claims": [
+      "Aquinas's text implies that being thought by one's silence to lack faith can transgress the precept of confession."
+    ],
+    "concepts": [
+      "confession of faith",
+      "distinctive signs",
+      "concealment of faith",
+      "clerical tonsure"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1287-Dd1e103"
+      ]
+    }
+  },
+  "TAcCaj-d1e1287-d1e144": {
+    "summary": "Cajetan's basic distinction: hiding one's own faith differs from professing another's, whether by word or sign. Professing another faith is never lawful: as saying one is a Jew or Muslim is a mortal sin, so is wearing dress or a sign proper to Jews or Muslims there, such as a white headcloth in the Sultan's lands or the sign that distinguishes Jews here. Hiding one's own faith is not evil in kind but can be done well, when one is not bound to confess, or badly, when one is; St Sebastian was for a time a hidden Christian, then manifested his faith. From the text, concealment is unlawful when it would withdraw the honour due to God or help due to neighbours; since the case assumes no harm to neighbours, the question is whether it withdraws honour due to God.",
+    "claims": [
+      "Professing another faith by word or sign is always a mortal sin.",
+      "Hiding one's own faith is not evil in kind; it is wrong when one is bound to confess.",
+      "Concealing one's faith is unlawful when it withdraws honour due to God or help due to neighbours."
+    ],
+    "concepts": [
+      "concealment of faith",
+      "profession of another faith",
+      "distinctive signs",
+      "mortal sin",
+      "St Sebastian"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1287-d1e115"
+      ]
+    }
+  },
+  "TAcCaj-d1e1287-d1e199": {
+    "summary": "It seems it does, since omitting the sign makes one believed to lack faith. Cajetan distinguishes: where a law or custom in force, observed by all Christians living, passing or arriving there, requires a certain dress or sign as profession of faith, one who omits it to avoid death sins mortally. The time and place for confessing faith is when one is asked about it, so that silence would withdraw due honour from God; here a law or custom demanding such manifestation is more than an interrogation. A tyrant's law changes nothing: a Christian tyrannically required to manifest his faith must do so, to render God due honour.",
+    "claims": [
+      "Omitting a sign required by a generally observed law or custom as profession of faith is a mortal sin.",
+      "A law or custom requiring profession of faith is equivalent to, or more than, being interrogated about one's faith.",
+      "Even under a tyrant's law a Christian required to manifest his faith must do so."
+    ],
+    "concepts": [
+      "confession of faith",
+      "distinctive signs",
+      "law and custom",
+      "tyranny",
+      "interrogation",
+      "honour due to God"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1287-d1e144"
+      ]
+    }
+  },
+  "TAcCaj-d1e1287-d1e242": {
+    "summary": "If there is no such law or custom, or it is observed by many but not all, one may lawfully omit the sign to save bodily life, since then it is left to one's discretion whether to manifest one's faith; as one is not then bound to say in words that one is Christian, so neither by another sign.",
+    "claims": [
+      "Where no generally observed law requires a sign of faith, one may omit it to save one's life."
+    ],
+    "concepts": [
+      "concealment of faith",
+      "distinctive signs",
+      "discretion"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1287-d1e199"
+      ]
+    }
+  },
+  "TAcCaj-d1e1287-d1e262": {
+    "summary": "Likewise, if the law or custom is ordered not to the profession of faith but to a political good, real or supposed, such as punishing or avoiding a group, as with Jews among Christians who must wear a sign not to profess their faith but so that they can be known and avoided, and as a penalty, it is lawful to omit the sign for a time to save life, since such positive laws bind only regularly; such omission concerns profession of faith only consequently and through an unnecessary sign, not simply and directly.",
+    "claims": [
+      "Signs imposed for political or penal purposes may be omitted to save one's life, since positive laws bind only regularly.",
+      "Omitting such a sign does not directly omit profession of faith."
+    ],
+    "concepts": [
+      "positive law",
+      "distinctive signs",
+      "Jews",
+      "political good",
+      "concealment of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1287-d1e199",
+        "TAcCaj-d1e1287-d1e242"
+      ]
+    }
+  },
+  "TAcCaj-d1e1287-d1e293": {
+    "summary": "Taking the sign of another faith is different: one who wears the Jews' sign undoubtedly sins mortally by professing himself a Jew, since even if the sign was not instituted to profess Judaism, it includes that profession: everyone wearing it professes himself a Jew. But it is not the case that everyone not wearing it does not profess himself a Jew; likewise omitting the Christian sign does not amount to professing oneself non-Christian.",
+    "claims": [
+      "Wearing the sign of another faith includes professing that faith and is a mortal sin.",
+      "Omitting one's own faith's sign is not a profession of not being Christian."
+    ],
+    "concepts": [
+      "profession of another faith",
+      "distinctive signs",
+      "mortal sin"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1287-d1e144",
+        "TAcCaj-d1e1287-d1e262"
+      ]
+    }
+  },
+  "TAcCaj-d1e1287-d1e317": {
+    "summary": "Nor does it matter that one is thereby believed not to be Christian: a Christian is bound to be manifest only at the right place and time, when necessary. St Sebastian, while a hidden Christian, knew others thought him not Christian, and not caring about it for a time, for a good end, did not sin.",
+    "claims": [
+      "A Christian is bound to manifest his faith only when the place and time require it.",
+      "Being thought non-Christian, for a good end, is not sinful."
+    ],
+    "concepts": [
+      "concealment of faith",
+      "St Sebastian",
+      "confession of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1287-d1e293"
+      ]
+    }
+  },
+  "TAcCaj-d1e1287-d1e337": {
+    "summary": "Reply to the cleric example: a cleric who lied by word or deed that he was a layman would sin; but by not using clerical signs (tonsure) to save his life on the road he is excused from the law, because positive law obliges to such signs only regularly, not in every case, as omission for illness shows. In the case at hand, if a law or custom observed by all requires it, it is a case of necessity to profess one's faith by that sign.",
+    "claims": [
+      "A cleric who omits the tonsure to save his life is excused because positive law binds only regularly.",
+      "Where a universally observed law requires a sign of faith, using it is a case of necessary confession."
+    ],
+    "concepts": [
+      "clerical tonsure",
+      "positive law",
+      "necessity",
+      "confession of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1287-d1e115",
+        "TAcCaj-d1e1287-d1e199"
+      ]
+    }
+  },
+  "TAcCaj-d1e1287-d1e361": {
+    "summary": "Beginners' doubt on ad 1 of a.2: how can the end of faith be referred to the end of charity, when the end and object of faith are the same as charity's end, namely God? Is God to be referred to God?",
+    "claims": [],
+    "concepts": [
+      "end of faith",
+      "charity",
+      "object of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1287-Dd1e103"
+      ]
+    }
+  },
+  "TAcCaj-d1e1287-d1e375": {
+    "summary": "Reply: as said earlier, an end is twofold, the thing itself and its attainment or possession. Here the end is not the thing, for God is the end of both, but the use or attainment of the thing. So the union of our mind with God by faith, which consists in believing him, is to be referred to our union with God by charity, which consists in willing good (honour, glory, friends) to God.",
+    "claims": [
+      "An end is either the thing itself or its attainment.",
+      "The union with God by faith is ordered to the union with God by charity."
+    ],
+    "concepts": [
+      "end of faith",
+      "end as thing and as attainment",
+      "charity",
+      "union with God"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1287-d1e361"
+      ]
+    }
+  },
+  "TAcCaj-d1e1287-Dd1e103": {
+    "summary": "Cajetan's commentary on a.2 (whether confession of faith is necessary for salvation), having passed over a.1. He asks whether a Christian in infidel lands may omit the customary Christian sign or change dress to avoid being killed: in favour, a cleric may let his hair grow to travel safely; against, Aquinas says silence that makes others think one lacks faith transgresses the precept, and silence by sign is like silence by word. He answers by distinguishing hiding one's faith from professing another's: the latter is always mortal (using signs proper to Jews or Muslims), the former can be good or bad (St Sebastian), wrong when it withdraws honour due to God. Where a law or custom observed by all, even a tyrant's, requires a sign as profession of faith, omitting it is mortal, since that is more than interrogation; where there is no such generally kept law, or the sign serves a political or penal purpose (the Jewish badge), omission to save life is lawful, positive laws binding only regularly; adopting another faith's sign always professes it. Being thought non-Christian is not itself sinful, since one need be manifest only when necessary; the cleric's case differs because the tonsure law binds only regularly. On ad 1, faith's end is referred to charity's as attainment, not as the thing.",
+    "claims": [
+      "Professing another faith by word or sign is always a mortal sin.",
+      "Hiding one's own faith is lawful except when it withdraws honour due to God or help due to neighbour.",
+      "Omitting a sign required by a generally observed law or custom as profession of faith is a mortal sin, even if the law is tyrannical.",
+      "Omitting a sign required for political or penal reasons, or not generally required, is lawful to save one's life.",
+      "Adopting a sign proper to another faith includes profession of that faith.",
+      "Faith's union with God is ordered to charity's union with God."
+    ],
+    "concepts": [
+      "confession of faith",
+      "concealment of faith",
+      "profession of another faith",
+      "distinctive signs",
+      "positive law",
+      "tyranny",
+      "martyrdom",
+      "end of faith",
+      "charity"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1287-d1e108",
+        "TAcCaj-d1e1287-d1e115",
+        "TAcCaj-d1e1287-d1e144",
+        "TAcCaj-d1e1287-d1e199",
+        "TAcCaj-d1e1287-d1e242",
+        "TAcCaj-d1e1287-d1e262",
+        "TAcCaj-d1e1287-d1e293",
+        "TAcCaj-d1e1287-d1e317",
+        "TAcCaj-d1e1287-d1e337",
+        "TAcCaj-d1e1287-d1e361",
+        "TAcCaj-d1e1287-d1e375"
+      ]
+    }
+  }
+}

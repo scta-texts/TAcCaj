@@ -1,0 +1,358 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-02T19:20:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "268de27a1fef38c4ee33fe6e61981edeb1509a9a",
+    "generation_method": "hierarchical",
+    "description": "Thomas Cajetan, Commentary on Aquinas, Summa theologiae II-II q.6 (the cause of faith): interpretation of TAcCaj-d1e1303. The TEI holds only Cajetan's commentary, not Aquinas's text."
+  },
+  "TAcCaj-d1e1303": {
+    "summary": "Cajetan's commentary on ST II-II q.6, on the cause of faith. Article 1 (whether faith is infused by God): Cajetan takes the question to be about faith simply, abstracting from formed or unformed. The doubt is whether assenting to the things of faith raises a person above nature: if so, we would have experiential certainty of infused faith (against the previous doctrine, and Durandus and Scotus deny the experience); if not, Aquinas's argument fails. Rejecting a reply that restricts the claim to formed faith, he answers that the act of believing first truth according to Scripture and the sense of the Church does raise a person above nature, since no natural knowledge or appetite yields it, only desire for eternal beatitude and adherence to God revealing; we experience the act, but only believe, reasonably, that an infused habit causes it, as with acts of infused penance or charity. Article 2 (whether unformed faith is a gift of God): he reconciles the claim that deformity belongs to the species of the moral act with the I-II teaching that moral evil consists in contrariety, reading the deformity as a privation consequent on a contrary form, or as the act's species under evil taken transcendentally; and he draws from ad 3 that the simultaneous infusion of the virtues holds for their being as virtues: God sometimes infuses unformed faith without charity, as in those baptized or converted while in mortal sin. Faith is thus caused by God as to its substance even without charity.",
+    "claims": [
+      "The act of faith raises a person above human nature, being caused by no natural knowledge or appetite.",
+      "We experience supernatural acts but only believe that infused habits cause them.",
+      "Unformed faith is a true infused gift of God and can be infused without charity.",
+      "The virtues are infused together only as to their being as virtues simply."
+    ],
+    "concepts": [
+      "cause of faith",
+      "infused faith",
+      "unformed faith",
+      "supernatural act",
+      "experience of grace",
+      "deformity",
+      "privation",
+      "simultaneous infusion of virtues"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1303-Dd1e103",
+        "TAcCaj-d1e1303-Dd1e291"
+      ]
+    }
+  },
+  "TAcCaj-d1e1303-Dd1e103": {
+    "summary": "Commentary on II-II q.6 a.1 (whether faith is infused in man by God). Cajetan first notes the question concerns faith simply. The doubt: if the assent of faith raises a person above nature, we would experience the infused habit, against earlier doctrine and against Durandus and Scotus, who appeal to experience; if not, Aquinas's argument fails. A first reply (others') restricts the claim to faith as theological virtue, i.e. formed faith, and to assent with its mode, which does exceed nature. Cajetan rejects this as an evasion, since the text argues from what is proper to faith as faith, abstracting from formation. His own answer: the act of assenting to first truth according to Scripture and the sense of the Church does raise a person above nature, arising from desire of eternal beatitude and adherence to God revealing and preserving his Church; we experience this act, but from it we only believe, reasonably, that an infused habit is in us, as with sorrow for sin out of love of the crucified God or devout communion. Experiencing acts that exceed nature differs from experiencing the infused habits behind them.",
+    "claims": [
+      "The act of faith, assent to first truth according to Scripture and the Church, exceeds human nature.",
+      "From experienced supernatural acts we reasonably believe, but do not know, that infused habits are in us.",
+      "The infusion of faith concerns faith simply, not only formed faith."
+    ],
+    "concepts": [
+      "infused faith",
+      "supernatural act",
+      "experience",
+      "certainty of grace",
+      "faith simply",
+      "formed faith"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1303-d1e108",
+        "TAcCaj-d1e1303-d1e117",
+        "TAcCaj-d1e1303-d1e128",
+        "TAcCaj-d1e1303-d1e150",
+        "TAcCaj-d1e1303-d1e177",
+        "TAcCaj-d1e1303-d1e216",
+        "TAcCaj-d1e1303-d1e240"
+      ]
+    }
+  },
+  "TAcCaj-d1e1303-d1e108": {
+    "summary": "Printed rubric 'Commentaria Cardinalis Caietani', marking where Cajetan's commentary on article 1 begins after Aquinas's text (which is not in this transcription). It is a heading encoded as a paragraph and has no argumentative content.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1303-Dd1e103"
+      ]
+    }
+  },
+  "TAcCaj-d1e1303-d1e117": {
+    "summary": "Note on the title of a.1: the question is about faith simply and absolutely, not faith of this or that kind (formed or unformed), as the next article's text shows.",
+    "claims": [
+      "The question of the infusion of faith concerns faith simply, not formed or unformed faith in particular."
+    ],
+    "concepts": [
+      "faith simply",
+      "formed faith",
+      "unformed faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1303-Dd1e291"
+      ]
+    }
+  },
+  "TAcCaj-d1e1303-d1e128": {
+    "summary": "The dubium on the body of a.1: does assent to the things of faith raise a person above nature? If so, we would have experiential (not faith) certainty of the infused habit from the act we experience in ourselves, against the doctrine of the previous book; and experience seems to show the opposite, as Durandus (II Sent. d.26) and Scotus (III Sent. d.23) say. If not, Aquinas's argument collapses. 'littefae' is an OCR error.",
+    "claims": [
+      "(Objection) If the act of faith exceeds nature, we would know by experience that we have infused faith."
+    ],
+    "concepts": [
+      "supernatural act",
+      "experience of grace",
+      "certainty of grace",
+      "infused habit"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1303-Dd1e103"
+      ]
+    }
+  },
+  "TAcCaj-d1e1303-d1e150": {
+    "summary": "First reply (II.), presented as others' and later rejected: faith is taken simply or secundum quid, and so is its act. Faith simply is the theological virtue; since it has been settled that faith is a virtue only when formed, speaking of faith absolutely is speaking of formed faith, and what belongs to dead faith should not be mixed in.",
+    "claims": [
+      "(Rejected reply) Faith simply is the theological virtue, i.e. formed faith."
+    ],
+    "concepts": [
+      "formed faith",
+      "dead faith",
+      "theological virtue",
+      "faith simply"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1303-d1e128",
+        "TAcCaj-d1e1303-d1e216"
+      ]
+    }
+  },
+  "TAcCaj-d1e1303-d1e177": {
+    "summary": "Continuation of the rejected reply: the act of faith (assent) is taken as to the substance of the work or as to its mode, as done from faith. Since the text speaks of faith simply as theological virtue (Paul's 'by grace you are saved through faith' points to living faith), it speaks of assent with that mode, which plainly raises a person above the nature of humans and angels; hence Aquinas passed over it without proof, reserving for the next article whether unformed faith is a gift of God, which he argues on other grounds.",
+    "claims": [
+      "(Rejected reply) Only assent with the mode of living faith, not its bare substance, exceeds nature."
+    ],
+    "concepts": [
+      "substance of the act",
+      "mode of the act",
+      "living faith",
+      "gift of God"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1303-d1e150"
+      ]
+    }
+  },
+  "TAcCaj-d1e1303-d1e216": {
+    "summary": "Cajetan rejects the preceding reply as an evasion rather than an exposition: the text argues from what is proper to faith, as its causes listed there show, and, as the next article makes clear, it speaks of faith simply, not of faith as virtue or as unformed. Faith is faith simply and perfect simply (with the perfection of faith, not of virtue) by being faith, abstracting from formation by charity, as stated in a.2 corpus and ad 1.",
+    "claims": [
+      "Faith is perfect as faith independently of formation by charity.",
+      "Aquinas's argument in a.1 concerns faith as such, not formed faith only."
+    ],
+    "concepts": [
+      "faith simply",
+      "perfection of faith",
+      "perfection of virtue",
+      "formation by charity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1303-d1e177",
+        "TAcCaj-d1e1303-Dd1e291"
+      ]
+    }
+  },
+  "TAcCaj-d1e1303-d1e240": {
+    "summary": "Cajetan's answer (III.): the act of faith, assenting to first truth according to the Scriptures and the sense of the Church, raises a person above nature, and to deny it is to misunderstand one's own words: it arises from no natural knowledge or appetite but from desire of eternal beatitude and adherence to God revealing supernaturally and preserving his Church. We experience this. But it does not follow that we experience the infused habit; we believe reasonably that it is in us, as we believe without knowing that sorrow for sin for the sake of the crucified God comes from infused penance, or that devout communion comes from infused charity. Experiencing acts exceeding nature is one thing, experiencing the infused habits or God as their principles another; the text affirms only the first.",
+    "claims": [
+      "The act of faith exceeds human nature and is experienced as such.",
+      "That an infused habit causes it is believed reasonably, not known by experience.",
+      "Faith's act proceeds from desire for eternal beatitude and adherence to God revealing."
+    ],
+    "concepts": [
+      "supernatural act",
+      "experience",
+      "infused habit",
+      "certainty of grace",
+      "Scripture and Church",
+      "desire for beatitude"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1303-d1e128",
+        "TAcCaj-d1e1303-d1e216"
+      ]
+    }
+  },
+  "TAcCaj-d1e1303-Dd1e291": {
+    "summary": "Commentary on II-II q.6 a.2 (whether unformed faith is a gift of God). First, on ad 2: how can deformity belong to the species of the moral act, when I-II taught that the privation in sin follows the species of moral evil? Cajetan explains that the text qualifies its claim: lack of due commensuration can be pure privation (excluded, since moral evil is positive and consists in contrariety) or privation consequent on a contrary form, as blindness follows a contrary form, and in that sense deformity belongs to the species as a property, not a difference. A better reading takes the text of the moral act's species under evil taken transcendentally. Aquinas's second answer covers deformity as contrariety: an act contrary to virtue is not from God, as false faith is not. Second, on ad 3: the simultaneous infusion of virtues is in their being as virtues simply; unformed faith, true infused faith but not virtue, is sometimes given without charity, as to those baptized in mortal sin or heretics converted in mortal sin, like a soul infused into matter disposed for it but not for its operations.",
+    "claims": [
+      "Deformity belongs to the moral species of a bad act as a consequent property, since moral evil consists in contrariety.",
+      "Unformed faith is true infused faith, given sometimes without charity.",
+      "The virtues are infused together as to their being as virtues simply, not as to the habits that can be unformed."
+    ],
+    "concepts": [
+      "unformed faith",
+      "gift of God",
+      "deformity",
+      "privation",
+      "contrariety",
+      "moral species",
+      "simultaneous infusion of virtues",
+      "baptism in mortal sin"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1303-d1e296",
+        "TAcCaj-d1e1303-d1e303",
+        "TAcCaj-d1e1303-d1e325",
+        "TAcCaj-d1e1303-d1e362",
+        "TAcCaj-d1e1303-d1e389",
+        "TAcCaj-d1e1303-d1e409",
+        "TAcCaj-d1e1303-d1e433"
+      ]
+    }
+  },
+  "TAcCaj-d1e1303-d1e296": {
+    "summary": "Printed rubric 'Commentaria Cardinalis Caietani', marking where Cajetan's commentary on article 2 begins after Aquinas's text (which is not in this transcription). It is a heading encoded as a paragraph and has no argumentative content.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1303-Dd1e291"
+      ]
+    }
+  },
+  "TAcCaj-d1e1303-d1e303": {
+    "summary": "Dubium on a.2 ad 2: how can deformity belong to the species of the act as moral, when I-II taught that the privation in a sinful act is not part of the species of sin but follows the species of moral evil? How do the two stand together? ('mois' is an OCR error for 'moris'.)",
+    "claims": [],
+    "concepts": [
+      "deformity",
+      "moral species",
+      "privation",
+      "sin"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1303-Dd1e291"
+      ]
+    }
+  },
+  "TAcCaj-d1e1303-d1e325": {
+    "summary": "First part of the reply: the text does not say the privation of deformity belongs to the species simply but with a qualification. Due commensuration can be lacking in a moral act in two ways; the first, by pure privation as darkness by mere absence of light, would make deformity intrinsic to the species, but this sense cannot be given to the text, since books I and I-II show that the species of moral evil is positive and consists in contrariety, not privation. ('siiniuicina' and 'comimmensuratio' are OCR garbles.)",
+    "claims": [
+      "The species of moral evil is positive and consists in contrariety, not in privation."
+    ],
+    "concepts": [
+      "privation",
+      "contrariety",
+      "moral evil",
+      "commensuration"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1303-d1e303"
+      ]
+    }
+  },
+  "TAcCaj-d1e1303-d1e362": {
+    "summary": "Second way: privation consequent on a contrary form, as blindness follows a form contrary to sight. In this sense deformity is found privatively in the morally bad act and belongs to its species as a property consequent on the intrinsic difference, not as the difference itself; it is called privation of an intrinsic form because the form is intrinsic to the moral act. For the present question it does not matter whether the privation is difference or property, since both come from the same agent.",
+    "claims": [
+      "Deformity belongs to the species of a bad act as a property consequent on its intrinsic difference."
+    ],
+    "concepts": [
+      "privation",
+      "property",
+      "specific difference",
+      "deformity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1303-d1e325"
+      ]
+    }
+  },
+  "TAcCaj-d1e1303-d1e389": {
+    "summary": "Cajetan offers a reading that he says better fits the plain sense: the text speaks not of the species of moral evil as a positive genus in the category of quality, but of the moral act and its species under evil taken transcendentally; then deformity is intrinsic to the species of the moral act insofar as it is bad.",
+    "claims": [
+      "Deformity is intrinsic to the moral act as bad when evil is taken transcendentally."
+    ],
+    "concepts": [
+      "transcendental evil",
+      "moral species",
+      "deformity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1303-d1e362"
+      ]
+    }
+  },
+  "TAcCaj-d1e1303-d1e409": {
+    "summary": "Since that answer does not reach the specific deformity of the moral act down to its lowest species (as argued against Scotus), and since deformity can be taken privatively or contrarily, Aquinas added a second answer about deformity taken as contrariety: an act contrary to virtue is not from God, just as false faith, contrary to true faith (II Periherm.), is not.",
+    "claims": [
+      "An act contrary to virtue, like false faith, is not from God."
+    ],
+    "concepts": [
+      "contrariety",
+      "false faith",
+      "deformity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1303-d1e389"
+      ]
+    }
+  },
+  "TAcCaj-d1e1303-d1e433": {
+    "summary": "Note (II.) on a.2 ad 3: this shows how the simultaneous infusion of the virtues should be understood, namely in their being as virtues simply. Unformed faith is sometimes given by God without charity: the habit that is true infused faith without charity, though not virtue simply. When any virtue is infused as virtue, all are; this distinction is needed for virtues that can be unformed. It matters for those baptized in mortal sin and heretics converted in mortal sin: God then infuses faith without charity into a subject disposed for faith but not for charity, as a soul is infused into matter disposed for it but not for its operations, as in those mentally impaired from the womb.",
+    "claims": [
+      "God sometimes infuses unformed faith without charity.",
+      "All virtues are infused together only in their being as virtues simply.",
+      "Those baptized or converted in mortal sin receive faith without charity."
+    ],
+    "concepts": [
+      "unformed faith",
+      "simultaneous infusion of virtues",
+      "charity",
+      "baptism",
+      "conversion",
+      "disposition"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1303-Dd1e291"
+      ]
+    }
+  }
+}

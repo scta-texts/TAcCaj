@@ -1,0 +1,127 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-02T20:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "268de27a1fef38c4ee33fe6e61981edeb1509a9a",
+    "generation_method": "hierarchical",
+    "description": "Thomas Cajetan, Commentaria in Summam theologiae II-II q.16 (de praeceptis fidei, scientiae et intellectus): interpretation of TAcCaj-d1e1355."
+  },
+  "TAcCaj-d1e1355": {
+    "summary": "Cajetan's commentary on ST II-II q.16 (the precepts of faith, knowledge and understanding). He makes a general point about the moral part of the Summa: 'precept' in its questions on the precepts of the virtues means an obligation as opposed to counsel, binding under mortal or venial sin, so not everything called a precept binds under mortal sin. He then resolves a tension in a.1: the Old Law gave no precepts about the articles of faith beyond belief in one God, though it may have about other objects of belief, because the explicit unfolding of faith was reserved to the New Law. The TEI gives only Cajetan's commentary.",
+    "claims": [
+      "Precepts of the virtues oblige, as opposed to counsels, but not necessarily under mortal sin.",
+      "The Old Law gave no precepts about the articles of faith; the explicit unfolding of faith belongs to the New Law."
+    ],
+    "concepts": [
+      "precept",
+      "counsel",
+      "precepts of faith",
+      "Old Law and New Law",
+      "explicit faith"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1355-Dd1e103"
+      ]
+    }
+  },
+  "TAcCaj-d1e1355-Dd1e103": {
+    "summary": "Cajetan's commentary on q.16, placed under article 1. He first fixes the sense of 'precept' for all the Summa's questions on the precepts of the virtues: an obligation as opposed to counsel, binding under mortal or venial sin, not necessarily under mortal sin. He then reconciles a.1's body with its fifth reply: the Old Law gave no precepts about the articles of faith beyond faith in one God, though it may have about other objects of belief, since the explicit unfolding of faith belonged to the New Law.",
+    "claims": [
+      "'Precept' in the treatises on the virtues means obligation as opposed to counsel, not necessarily under mortal sin.",
+      "The Old Law gave no precepts about the articles of faith; explicit faith belongs to the New Law."
+    ],
+    "concepts": [
+      "precept",
+      "counsel",
+      "precepts of faith",
+      "Old Law and New Law",
+      "explicit faith"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1355-d1e108",
+        "TAcCaj-d1e1355-d1e115",
+        "TAcCaj-d1e1355-d1e148",
+        "TAcCaj-d1e1355-d1e168"
+      ]
+    }
+  },
+  "TAcCaj-d1e1355-d1e108": {
+    "summary": "Rubric printed as running text ('Commentaria Cardinalis Caietani') marking the start of Cajetan's commentary on ST II-II q.16 (the precepts of faith, knowledge and understanding), placed under article 1. A heading encoded as a paragraph; it carries no argument.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1355-Hd1e106"
+      ]
+    }
+  },
+  "TAcCaj-d1e1355-d1e115": {
+    "summary": "Note on the title 'de praeceptis', valid for all the later treatises on the virtues: 'precept' in these questions is not taken as what binds determinately under mortal sin, but as opposed to counsel, having obligating force in general, under mortal or venial sin. Many things called precepts in these places evidently do not bind under mortal sin, such as the precept at the end of this question about moderating every act of ours according to the law. So the name 'precept' should not lead one to think all such matters mortal.",
+    "claims": [
+      "In the Summa's questions on the precepts of each virtue, 'precept' means an obligation as opposed to counsel, binding under mortal or venial sin.",
+      "Not every precept discussed there binds under mortal sin."
+    ],
+    "concepts": [
+      "precept",
+      "counsel",
+      "obligation",
+      "mortal and venial sin"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1355-Dd1e103"
+      ]
+    }
+  },
+  "TAcCaj-d1e1355-d1e148": {
+    "summary": "The question raises only one doubt: Aquinas says in the body of a.1 that, given faith in one God, no other precepts about faith were given in the Old Law, yet in the reply to the fifth objection he admits that some precept could have been given in the Old Law concerning special objects of belief. How are these consistent?",
+    "claims": [
+      "Aquinas seems to say both that the Old Law gave no precepts of faith beyond faith in one God and that it may have given precepts about special objects of belief."
+    ],
+    "concepts": [
+      "precepts of faith",
+      "Old Law",
+      "articles of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1355-d1e115"
+      ]
+    }
+  },
+  "TAcCaj-d1e1355-d1e168": {
+    "summary": "Reply: the article teaches that no precepts were given in the Old Law about the secrets of faith, the articles of faith; about other special objects of belief a precept may be found. The reason is that the Old Law was not the state for making faith explicit; that was reserved to the New Law.",
+    "claims": [
+      "The Old Law gave no precepts about the articles of faith, only possibly about other objects of belief.",
+      "The explicit unfolding of faith was reserved to the New Law."
+    ],
+    "concepts": [
+      "precepts of faith",
+      "Old Law and New Law",
+      "explicit faith",
+      "articles of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1355-d1e148"
+      ]
+    }
+  }
+}

@@ -1,0 +1,1332 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-02T20:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "268de27a1fef38c4ee33fe6e61981edeb1509a9a",
+    "generation_method": "hierarchical",
+    "description": "Thomas Cajetan, Commentarius in Summa theologiae II-II q.2 (the interior act of faith): interpretation of TAcCaj-d1e1282."
+  },
+  "TAcCaj-d1e1282": {
+    "summary": "Cajetan's commentary on ST II-II q.2, on the interior act of faith (Aquinas's article text is not transcribed; each article div holds Cajetan's commentary, headed by a rubric encoded as a paragraph). Cajetan passes over a.1 (the definition of believing as 'thinking with assent') and a.7, as he says. On a.2 he defends the unity of credere Deo, credere Deum and credere in Deum against Durand: credere in Deum is one act of faith commanded by charity, 'multiple' but not many; and unbelievers err about God as he is in himself, so do not truly believe God. On a.3 (necessity of faith for salvation) he tests Aquinas's principle that a lower nature is perfected both by its own motion and by that of a higher nature, the immediate ordering of the rational nature to God insofar as it grasps the universal ratio of being and good, and the need to learn from God as teacher to reach the vision; he grounds the necessity of faith in God's gift of a share in the divine nature by grace, which justly requires acts conformable to that consortium, including believing what God reveals; and he notes that the habit of faith of itself is safe, but the believer, lacking evidence about particular credibles, can waver. On a.4 natural reason suffices for knowledge of God to mankind as a community but not to each individual, so faith is needed even for what can be demonstrated. On a.5 the per se object of faith equals the beatific object; the Incarnation and articles belong to it insofar as they are 'of God', against Scotus. On a.6 the simple who err without pertinacity are not heretics, the rule of faith is divine doctrine, not human knowledge, and the universal Church and Peter's successor defining cannot err. The long a.8 commentary refutes Scotus's thesis that, by God's absolute power, the blessed could see the divine essence without the Persons: beatitude is seeing God 'as he is', which includes the hypostases, and God's own beatitude is comprehension of the deity as one and triune. On a.9 natural acts ordered by charity are meritorious, and Scripture and the Church, miracles and the interior instinct of the Spirit are sufficient but non-coercive testimonies, leaving belief voluntary and meritorious; on a.10 rational arguments show only the logical possibility of the articles, and opposition increases merit only by manifesting a readier will.",
+    "claims": [
+      "Credere Deo, credere Deum and credere in Deum are one act of faith, credere in Deum being commanded by charity.",
+      "Faith is necessary for salvation because grace makes rational creatures sharers in the divine nature, which justly requires them to believe what God reveals.",
+      "The habit of faith of itself inclines infallibly to true credibles, but the believer, lacking evidence about particulars, can waver.",
+      "Natural reason suffices for knowledge of God to the human race as a community but not to each individual.",
+      "The per se object of faith is the same as the beatific object; created realities in the articles belong to it as related to God.",
+      "The rule of faith is divine doctrine; the universal Church and Peter's successor defining faith cannot err.",
+      "No one can be truly blessed without seeing God as triune, not by a limit of divine power but by the nature of beatitude.",
+      "The testimonies of faith are sufficient to induce belief but do not take away its voluntariness or merit.",
+      "Natural reason can show that the articles of faith are not impossible, but not that they are true."
+    ],
+    "concepts": [
+      "act of faith",
+      "credere Deo",
+      "credere Deum",
+      "credere in Deum",
+      "necessity of faith",
+      "consortium of the divine nature",
+      "certitude",
+      "natural reason",
+      "beatific object",
+      "rule of faith",
+      "beatific vision",
+      "Trinity",
+      "merit",
+      "voluntariness of faith",
+      "motives of credibility"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1282-Dd1e103",
+        "TAcCaj-d1e1282-Dd1e231",
+        "TAcCaj-d1e1282-Dd1e651",
+        "TAcCaj-d1e1282-Dd1e739",
+        "TAcCaj-d1e1282-Dd1e875",
+        "TAcCaj-d1e1282-Dd1e961",
+        "TAcCaj-d1e1282-Dd1e1503",
+        "TAcCaj-d1e1282-Dd1e1564"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e108": {
+    "summary": "Rubric 'Commentaria Cardinalis Caietani' that heads Cajetan's commentary on a.2, marking where Aquinas's article ends in the Leonine print. A title encoded as a paragraph, with no argument.",
+    "claims": [],
+    "concepts": [
+      "commentary"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-Hd1e106"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e117": {
+    "summary": "Opening Cajetan's commentary on q.2 (expressly passing over a.1), he reports Durand's objection (III Sent. d.23 q.3 a.3) to Aquinas's ad 1 that the three acts are one: credere Deo and credere Deum are one act, but credere in Deum is two, since it comes from two habits, faith and charity, and means going into God by believing and loving.",
+    "claims": [
+      "Durand holds that credere in Deum is two acts because it comes from faith and charity."
+    ],
+    "concepts": [
+      "credere in Deum",
+      "credere Deo",
+      "credere Deum",
+      "Durand",
+      "charity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-Dd1e103"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e144": {
+    "summary": "Cajetan's reply: a commanded act is not multiplied in reality by the multiplication of its principles; one and the same act comes from several virtues at once, as fasting from temperance, obedience and charity. So credere in Deum, an act of faith commanded by charity, is numerically one in reality, though it comes from several habits. Since an act elicited by one habit and commanded by another is multiple by relation to several habits and rationes of object, it appears as many acts and is explained as many ('to believe in God is, by believing, to love', etc.). Properly, it is multiple, not many: it contains the force of several acts without being an aggregate of them, being formed by relative denomination from the commanding act (I-II).",
+    "claims": [
+      "One act can proceed from several virtues at once, elicited by one and commanded by another.",
+      "Credere in Deum is numerically one act of faith commanded by charity.",
+      "Such an act is multiple by relation to several habits, not many acts."
+    ],
+    "concepts": [
+      "commanded act",
+      "elicited act",
+      "credere in Deum",
+      "faith",
+      "charity",
+      "unity of act"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-d1e117"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e188": {
+    "summary": "On ad 3 of a.2, Cajetan distinguishes two ways of speaking of God. On God's side, being utterly simple, he cannot be known partly truly and partly falsely: error consists in not reaching him at all. One who thinks God is not omnipotent, while thinking him pure act and wise, does not understand by these affirmations the thing that God is, but something represented to him, since in God whole and part do not differ, and not-whole equals nothing; so whoever errs in anything about him understands nothing of him. On our side, God as represented to us under many rationes, one may err in one statement and judge truly in another. Aquinas speaks of error on God's side absolutely, so he says unbelievers do not truly believe God.",
+    "claims": [
+      "Because God is utterly simple, one who errs about anything in him does not reach him at all.",
+      "On our side, as God is represented under many rationes, one can judge truly about some and falsely about others.",
+      "Unbelievers do not truly believe God because their error concerns God himself."
+    ],
+    "concepts": [
+      "divine simplicity",
+      "error about God",
+      "unbelief",
+      "credere Deum",
+      "representation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-Dd1e103"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-Dd1e103": {
+    "summary": "Cajetan's commentary on a.2 (whether believing is suitably distinguished as credere Deo, Deum, in Deum), having passed over a.1. Against Durand, who held credere in Deum a second act because it comes from two habits, faith and charity, he answers that a commanded act is not multiplied by its principles: credere in Deum is one act of faith commanded by charity, many only by relation to habits and objects, so properly 'multiple', not many. On ad 3, God can be considered on his side, where, being utterly simple, he is either reached wholly or not at all, so one who errs in anything about him understands nothing of him as he is; or on our side, as represented under many rationes, where one can be partly right and partly wrong. Aquinas speaks in the first way when he says unbelievers do not truly believe God.",
+    "claims": [
+      "Credere in Deum is one act of faith commanded by charity, not a second act.",
+      "A commanded act is not multiplied by the habits from which it proceeds.",
+      "Because God is utterly simple, one who errs about anything in God does not reach God himself.",
+      "Unbelievers do not truly believe God, considered on the side of God himself."
+    ],
+    "concepts": [
+      "credere in Deum",
+      "credere Deum",
+      "credere Deo",
+      "elicited act",
+      "commanded act",
+      "charity",
+      "divine simplicity",
+      "unbelief",
+      "Durand"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1282-d1e108",
+        "TAcCaj-d1e1282-d1e117",
+        "TAcCaj-d1e1282-d1e144",
+        "TAcCaj-d1e1282-d1e188"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e236": {
+    "summary": "Rubric 'Commentaria Cardinalis Caietani' that heads Cajetan's commentary on a.3. A title encoded as a paragraph, with no argument.",
+    "claims": [],
+    "concepts": [
+      "commentary"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-Hd1e234"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e243": {
+    "summary": "First doubt on a.3, about the foundation of Aquinas's argument: in all ordered natures the perfection of the lower requires its own motion and the motion of the higher nature. If this means the concurrence by which the highest of the lower touches the lowest of the higher (as man participates in understanding, proper to angels), the proposition is true but proves nothing here, because that concurrence adds nothing to the lower nature, which has both motions from its simple essence, whereas the concurrence of rational and divine nature through faith is by something supernatural added to rational nature.",
+    "claims": [
+      "The participation of a lower nature in the property of a higher adds nothing to the lower nature and so cannot ground the need for faith.",
+      "The concurrence of rational and divine nature through faith requires something supernatural added to rational nature."
+    ],
+    "concepts": [
+      "order of natures",
+      "participation",
+      "supernatural",
+      "nature and grace"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-Dd1e231",
+        "TAcCaj-d1e1282-d1e289"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e289": {
+    "summary": "Other horn of the first doubt: if Aquinas means the concurrence by which the higher nature moves the lower by its action, as the text suggests, the proposition is false: it is universal but shown only for water and the heavenly spheres other than the first, with counterexamples in earth, the first sphere and mixed bodies.",
+    "claims": [
+      "Taken as the higher nature's action on the lower, the principle seems to have counterexamples."
+    ],
+    "concepts": [
+      "order of natures",
+      "cosmology",
+      "induction"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-d1e243"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e307": {
+    "summary": "Second doubt, on the minor premise that the rational nature, insofar as it knows the universal ratio of good and being, has an immediate order to the universal principle of being. Rational nature can be taken according to being or according to immanent operation (knowing and willing), and the latter absolutely or under a specific ratio. That it is immediately from God by creation, and immediately beatified by God in intellect and will, is granted; but that it has an immediate order to the universal principle precisely as knowing the universal ratio of being and good does not appear, since that passes from what is universal in predication to what is universal in being.",
+    "claims": [
+      "The inference from knowing the universal ratio of being to an immediate order to the universal principle of being seems to confuse universality in predication with universality in being."
+    ],
+    "concepts": [
+      "rational nature",
+      "universal good",
+      "universal principle of being",
+      "immediate order"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-Dd1e231"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e347": {
+    "summary": "Third doubt, raised for beginners: the claim that man can reach the vision of God only as a learner taught by God seems false, since baptized infants reach it dying without instruction, and Christ as man had it without actual or habitual learning, being blessed from the start without faith.",
+    "claims": [
+      "Baptized infants and Christ reach the vision of God without learning by faith, which seems to contradict Aquinas's premise."
+    ],
+    "concepts": [
+      "beatific vision",
+      "baptized infants",
+      "Christ's knowledge",
+      "God as teacher"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-Dd1e231"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e367": {
+    "summary": "Reply to the first doubt: the principle is taken in the second sense and concerns the primary parts of the universe, the only incorruptible ones: elements, heavenly bodies and intellectual natures, as Aquinas's inductive examples show; so mixed bodies are irrelevant. For earth, its perfection includes rest at the centre (its own motion) and the generation of plants and animals by the heavens' action, which Scripture counts among its perfection (Gen. 2:1). For the first heaven, theologically the empyrean is perfected by angels and glorified bodies; physically, the first movable's perfection has two sources, its uniform motion from its own nature and the sempiternity of its motion from a higher nature, as Cajetan showed in an earlier question. So the maxim stands.",
+    "claims": [
+      "The principle concerns the incorruptible primary parts of the universe.",
+      "Earth and the first heaven are perfected both by their own motion and by the action of a higher nature."
+    ],
+    "concepts": [
+      "order of natures",
+      "cosmology",
+      "first movable",
+      "empyrean heaven",
+      "perfection of the universe"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-d1e243",
+        "TAcCaj-d1e1282-d1e289"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e424": {
+    "summary": "Reply to the second doubt: 'insofar as' is specificative. Though the rational nature is ordered to God mediately through angelic illumination, insofar as it reaches the true and good absolutely, found only in God, it must be ordered to God immediately. Aquinas's specification does three things: it fixes the ratio under which man is considered, as capable of the universal good; it shows the maxim concerns immediate relations; and it requires immediate order only in some respect (as lower spheres to the first movable). So the rational nature, as capable of the universal good, has an immediate order to God as object, end and mover, since only God can move to such an end; and in this it shares with the angelic nature.",
+    "claims": [
+      "'Insofar as' is specificative: as capable of the universal good, rational nature is immediately ordered to God.",
+      "The rational nature is immediately ordered to God as object, end and mover, as the angelic nature is.",
+      "Immediate order need hold only in some respect."
+    ],
+    "concepts": [
+      "rational nature",
+      "universal good",
+      "immediate order",
+      "capacity for God",
+      "God as mover end and object",
+      "angelic illumination"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-d1e307"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e492": {
+    "summary": "Reply to the third doubt: Aquinas speaks of those who reach the vision by their own acts. Infants reach it through the habitual discipline of faith and Christ's merit, not their own acts; Christ's soul was filled with the vision by its personal union with the Word, as by natural concomitance. Since the vision is the intellect's supreme perfection, neither innate like seeing principles nor acquirable by discovery like science, and is given to those disposed by their own acts, and since the proper way to intellectual vision is learning from a teacher who sees, Aquinas, supported by Scripture, inferred the necessity of faith as of disciples.",
+    "claims": [
+      "The necessity of learning by faith applies to those who reach the vision by their own acts.",
+      "Infants reach the vision by Christ's merit and habitual faith; Christ's soul had it by the hypostatic union.",
+      "The vision of God is neither innate nor acquirable by discovery, so the way to it is learning from God who sees."
+    ],
+    "concepts": [
+      "beatific vision",
+      "God as teacher",
+      "baptized infants",
+      "hypostatic union",
+      "disposition"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-d1e347"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e529": {
+    "summary": "Cajetan adds the theological ground: God's love for the universe was such that it did not suffice him to communicate himself by natural participations, creating as many grades as divine goodness was naturally participable; since seeing and openly enjoying God is natural only to the divine nature, and no created or creatable nature could have it by natural participation, he communicated by grace what was incommunicable by nature, making all intellectual and rational creatures capable of the vision and fruition by making them sharers of the divine nature (consortes divinae naturae) through grace. Since we cannot reach that vision by our acts without divine guidance by teaching, we must believe God teaching us what we shall see.",
+    "claims": [
+      "Seeing and enjoying God is natural only to God and cannot be had by natural participation.",
+      "By grace God communicates what is incommunicable by nature, making rational creatures sharers in the divine nature.",
+      "Since reaching the vision requires divine teaching, we must believe God teaching us."
+    ],
+    "concepts": [
+      "consortium of the divine nature",
+      "grace",
+      "beatific vision",
+      "natural participation",
+      "divine love",
+      "God as teacher"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-Dd1e231",
+        "TAcCaj-d1e1282-d1e492"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e573": {
+    "summary": "Three consequences: rational nature has, beyond what is natural to it, a supernatural perfection through the motion of the higher, divine nature by grace; Aquinas's argument from the natural conditions of creatures is so probable it seems necessary; and it is just to require rational creatures to believe the supernatural and act accordingly. As having rational nature requires acting in conformity with it, so having the divine consortium as God's gift requires acting in conformity with it and avoiding its contraries; believing what God reveals is one such act, the way to the perfection of that consortium, so believing is necessary and not believing damnable, hence necessary for salvation.",
+    "claims": [
+      "Rational nature has a supernatural perfection beyond its nature through grace.",
+      "Having the divine consortium by grace justly requires acts conformable to it, as having rational nature requires rational acts.",
+      "Believing what God reveals is necessary for salvation and unbelief is damnable."
+    ],
+    "concepts": [
+      "necessity of faith",
+      "consortium of the divine nature",
+      "justice",
+      "supernatural",
+      "damnation",
+      "salvation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-d1e529"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e626": {
+    "summary": "On ad 2 of a.3: the believer can be considered on the side of the habit of faith, where he is safe, since the light of itself inclines to true credibles and makes one dissent from their contraries, though without our evidence about a particular credible as the habit of principles gives; or on the side of the one who has the light, where wavering can occur, even to the loss of faith (the last words are garbled in the transcription).",
+    "claims": [
+      "The light of faith of itself inclines infallibly to true credibles and away from their contraries.",
+      "The light of faith gives no evidence about a particular credible, unlike the habit of first principles.",
+      "Considered on the side of the believer, faith can waver."
+    ],
+    "concepts": [
+      "habit of faith",
+      "light of faith",
+      "certitude",
+      "evidence",
+      "wavering in faith",
+      "habit of principles"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-Dd1e231",
+        "TAcCaj-d1e1277-Dd1e1435"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-Dd1e231": {
+    "summary": "Cajetan's commentary on a.3 (whether believing something above natural reason is necessary for salvation). He raises three doubts about Aquinas's argument: whether the principle that a lower nature's perfection comes both from its own motion and from a higher nature's motion is either irrelevant (if it means the participation of the lower in the higher's property) or false (if it means the higher's action, given counterexamples); whether the rational nature is immediately ordered to God precisely 'insofar as it knows the universal ratio of being and good'; and whether reaching the vision of God requires learning from God, since baptized infants and Christ reach it without discipline. He answers that the principle concerns the higher's action on the incorruptible primary parts of the universe (elements, heavens, intelligences), and defends it against the counterexamples; that 'insofar as' is specificative: as capable of the universal good found only in God, the rational nature is immediately ordered to God as mover, end and object; and that Aquinas speaks of those who reach the vision by their own acts. He then grounds the necessity of faith: God, not content to communicate himself by natural participation, gave rational creatures by grace a share in the divine nature, so that they may see and enjoy God; since this requires divine guidance by teaching, we must believe God teaching us, and justice requires works conformable both to rational nature and to the divine consortium, so unbelief is damnable. On ad 2, the habit of faith is safe of itself, but the believer can waver.",
+    "claims": [
+      "A lower nature's perfection comes from its own motion and from the action of a higher nature.",
+      "The rational nature, as capable of the universal good, is immediately ordered to God as mover, end and object.",
+      "Those who reach the vision of God by their own acts must first learn from God as teacher by faith.",
+      "By grace God makes rational creatures sharers in the divine nature, capable of the vision proper to God alone.",
+      "Justice requires acts conformable to the divine consortium given by grace, so believing what God reveals is necessary and unbelief damnable.",
+      "The habit of faith is of itself infallible, but the believer can waver because he lacks evidence about particular credibles."
+    ],
+    "concepts": [
+      "necessity of faith",
+      "nature and grace",
+      "consortium of the divine nature",
+      "beatific vision",
+      "God as teacher",
+      "order of the universe",
+      "rational nature",
+      "universal good",
+      "certitude",
+      "wavering in faith"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1282-d1e236",
+        "TAcCaj-d1e1282-d1e243",
+        "TAcCaj-d1e1282-d1e289",
+        "TAcCaj-d1e1282-d1e307",
+        "TAcCaj-d1e1282-d1e347",
+        "TAcCaj-d1e1282-d1e367",
+        "TAcCaj-d1e1282-d1e424",
+        "TAcCaj-d1e1282-d1e492",
+        "TAcCaj-d1e1282-d1e529",
+        "TAcCaj-d1e1282-d1e573",
+        "TAcCaj-d1e1282-d1e626"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e656": {
+    "summary": "Rubric 'Commentaria Cardinalis Caietani' that heads Cajetan's commentary on a.4. A title encoded as a paragraph, with no argument.",
+    "claims": [],
+    "concepts": [
+      "commentary"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-Hd1e654"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e663": {
+    "summary": "Cajetan notes for the beginner the order of the question: having shown that believing is necessary, it remained to ask whether it is necessary to believe particular things, such as the knowable (this article), and in particular ways, such as explicitly (the following articles).",
+    "claims": [],
+    "concepts": [
+      "necessity of faith",
+      "order of questions",
+      "explicit faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-Dd1e651"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e676": {
+    "summary": "Beginners' doubt on ad 1: if natural reason does not suffice for mankind to know the divine things that can be known, God or nature seems to have failed in what is naturally necessary.",
+    "claims": [
+      "If natural reason did not suffice for knowledge of God, nature would seem deficient in what is necessary."
+    ],
+    "concepts": [
+      "natural reason",
+      "sufficiency of nature"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-Dd1e651"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e694": {
+    "summary": "Reply: natural reason both suffices and does not suffice for mankind, depending on how mankind is taken. Distributively, for each person, it does not suffice, as is clear in many who are inept, in women (as Cajetan puts it) and in those with many reasonable occupations. Collectively, as a community, it suffices, since tasks are distributed, some born for contemplation, others for agriculture, so wisdom is present in the race though not in each. Since Aquinas speaks of the knowledge each needs, because each is saved or damned singly, he rightly says natural reason does not suffice, and faith in such truths is not superfluous but necessary for very many.",
+    "claims": [
+      "Natural reason suffices for knowledge of God to mankind collectively but not distributively.",
+      "Because salvation is individual, faith in demonstrable truths about God is necessary for many."
+    ],
+    "concepts": [
+      "natural reason",
+      "preambles of faith",
+      "division of labour",
+      "individual salvation",
+      "necessity of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-d1e676"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-Dd1e651": {
+    "summary": "Cajetan's commentary on a.4 (whether it is necessary to believe what natural reason can prove). He situates the article as moving from the necessity of believing to the necessity of believing particular kinds of things. On ad 1 he answers the beginner's worry that God or nature would fail in what is naturally necessary if natural reason does not suffice for knowing the demonstrable truths about God: natural reason suffices for mankind as a community, where tasks are divided, but not for each individual, and since each is saved or damned singly, faith in such truths is necessary for very many.",
+    "claims": [
+      "Natural reason suffices for knowledge of demonstrable divine truths to the human race as a community but not to each individual.",
+      "Because each person is saved or damned individually, faith even in demonstrable truths about God is necessary for many."
+    ],
+    "concepts": [
+      "natural reason",
+      "preambles of faith",
+      "necessity of faith",
+      "division of labour",
+      "individual salvation"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1282-d1e656",
+        "TAcCaj-d1e1282-d1e663",
+        "TAcCaj-d1e1282-d1e676",
+        "TAcCaj-d1e1282-d1e694"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e744": {
+    "summary": "Rubric 'Commentaria Cardinalis Caietani' that heads Cajetan's commentary on a.5. A title encoded as a paragraph, with no argument.",
+    "claims": [],
+    "concepts": [
+      "commentary"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-Hd1e742"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e751": {
+    "summary": "First observation on a.5: Aquinas makes the per se object of faith coextensive with the beatific object, so what we principally believe here is what we hope to see in heaven; as said in q.1 a.6 from the Apostle, faith is the substance of things to be hoped for (Heb. 11:1).",
+    "claims": [
+      "The per se object of faith is coextensive with the beatific object."
+    ],
+    "concepts": [
+      "object of faith",
+      "beatific object",
+      "faith and hope",
+      "Hebrews 11:1"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-Dd1e739",
+        "TAcCaj-d1e1277-Dd1e2401"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e769": {
+    "summary": "Second observation: among the principal credenda and within the per se object of faith Aquinas counts the mystery of the Incarnation and the articles of faith, as this and the preceding article show.",
+    "claims": [
+      "The Incarnation and the articles of faith belong to the per se object of faith."
+    ],
+    "concepts": [
+      "Incarnation",
+      "articles of faith",
+      "object of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-d1e751"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e780": {
+    "summary": "Third: hence a doubt how both can be true. The beatific object is God alone, one and triune; so the Incarnation, outside the beatific object, would be outside the object of faith, neither explicitly to be believed nor pertaining to the beatific act, and the whole argument collapses.",
+    "claims": [
+      "If the beatific object is God alone, the Incarnation seems to fall outside both the beatific object and the object of faith."
+    ],
+    "concepts": [
+      "beatific object",
+      "Incarnation",
+      "object of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-d1e751",
+        "TAcCaj-d1e1282-d1e769"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e799": {
+    "summary": "Reply: the Incarnation, as distinct from God, and whatever created thing is in the articles can be considered in themselves, and so belong to neither the object of faith nor of beatitude, since God is the formal and material object of both (q.1 a.1); or as of God, in God, toward God, and so fall under the object and act of both. Though God alone seen beatifies, God seen not only absolutely but as the ratio of this or that beatifies more, not because of the other things seen (Augustine, Confessions V) but because God is more seen. So the beatific object and the object of faith are the same, and in the Word we shall see the truth of the Incarnation and the articles.",
+    "claims": [
+      "Created realities in the articles belong to the object of faith and beatitude only as related to God.",
+      "God seen as the ratio of other things beatifies more because God himself is more seen.",
+      "In the Word the blessed will see the truth of the Incarnation and the articles."
+    ],
+    "concepts": [
+      "beatific object",
+      "object of faith",
+      "Incarnation",
+      "vision in the Word",
+      "formal object"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-d1e780",
+        "TAcCaj-d1e1277-Dd1e103"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e838": {
+    "summary": "Reply to Scotus (IV Sent. d.10), who argues that the blessed differ only by seeing the beatific object as such and what it includes as such: the truth of the articles is contained in the beatific object, being contained in God as cause and ratio of supernatural things (the subject of faith), as natural truths (the subject of science) are contained in God as cause of nature. So, as faith concerns Christ's body being under rightly consecrated species, not these species, the beatific act concerns seeing Christ's body in rightly consecrated species and grace conferred by the sacraments on the disposed. Cajetan notes this is a digression prompted by Scotus.",
+    "claims": [
+      "The truth of the articles is contained in God as cause and ratio of the supernatural, and so in the beatific object."
+    ],
+    "concepts": [
+      "beatific object",
+      "Scotus",
+      "supernatural",
+      "Eucharist",
+      "sacraments"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-d1e799",
+        "TAcCaj-d1e1277-Dd1e1206"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-Dd1e739": {
+    "summary": "Cajetan's commentary on a.5 (whether one is bound to believe something explicitly). He notes that Aquinas equates the per se object of faith with the beatific object, what we believe principally being what we hope to see (Heb. 11:1), yet counts the Incarnation and the articles among the principal credenda. The doubt: the beatific object is God alone, so the Incarnation would fall outside faith's object. He answers that the Incarnation and creatures in the articles, taken in themselves, belong to neither object, but taken as 'of God', in or toward God, fall under both: God seen as the ratio of these things beatifies more, because God is more seen. Against Scotus's objection that the blessed differ only in seeing the beatific object as such, the truth of the articles is contained in God as cause and ratio of the supernatural, as natural truths are contained in God as cause of nature.",
+    "claims": [
+      "The per se object of faith is the same as the beatific object.",
+      "The Incarnation and the created realities in the articles belong to the object of faith and of beatitude insofar as they are related to God.",
+      "The truth of the articles is contained in God as cause and ratio of the supernatural, and will be seen in the Word."
+    ],
+    "concepts": [
+      "object of faith",
+      "beatific object",
+      "explicit faith",
+      "Incarnation",
+      "articles of faith",
+      "beatific vision",
+      "Scotus"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1282-d1e744",
+        "TAcCaj-d1e1282-d1e751",
+        "TAcCaj-d1e1282-d1e769",
+        "TAcCaj-d1e1282-d1e780",
+        "TAcCaj-d1e1282-d1e799",
+        "TAcCaj-d1e1282-d1e838"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e880": {
+    "summary": "Rubric 'Commentaria Cardinalis Caietani' that heads Cajetan's commentary on a.6. A title encoded as a paragraph, with no argument.",
+    "claims": [],
+    "concepts": [
+      "commentary"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-Hd1e878"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e887": {
+    "summary": "On ad 2 of a.6, Cajetan addresses whoever defends Christ's side in a land of heretics: simple people, such as women and the unlearned, who are led astray and err without pertinacity in the subtleties of faith do not incur the guilt or penalties of heretics.",
+    "claims": [
+      "Error in subtleties of faith without pertinacity, by the simple who are led astray, is not heresy."
+    ],
+    "concepts": [
+      "heresy",
+      "pertinacity",
+      "simple faithful",
+      "implicit faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-Dd1e875"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e903": {
+    "summary": "On ad 3, first point: human knowledge is not the rule of faith, divine doctrine is. So although the universal Church's knowledge of faith cannot err, it is not itself the rule, but the divine doctrine on which it rests; whoever relies on the faith of superiors or of the Church relies on divine doctrine. Yet one can rely on superiors (bishops, doctors) well, absolutely, or badly, if one followed them even against the Church; on the universal Church one cannot rely badly, since indefectible truth of divine doctrine in matters of faith was promised to it.",
+    "claims": [
+      "Divine doctrine, not human knowledge, is the rule of faith.",
+      "The universal Church's knowledge of faith cannot err, but is not itself the rule of faith.",
+      "Relying on bishops or doctors against the Church is wrong; relying on the universal Church cannot be."
+    ],
+    "concepts": [
+      "rule of faith",
+      "divine doctrine",
+      "indefectibility of the Church",
+      "authority of the Church",
+      "implicit faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-d1e887",
+        "TAcCaj-d1e1277-d1e710"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e938": {
+    "summary": "Second point: Aquinas uses 'universal Church' and 'Peter' almost synonymously, because the faith of Peter in himself and his successors is the faith the whole Church must accept. This concerns not the personal faith of the man who succeeds Peter, but his faith as he teaches definitively what the Church must hold; Christ never permitted or will permit him to err so, not for his own sake but for the universal Church, which must follow his judgment.",
+    "claims": [
+      "The faith of Peter and his successors is the faith the whole Church must accept.",
+      "Peter's successor cannot err when teaching definitively what the Church must hold, though his personal faith can fail."
+    ],
+    "concepts": [
+      "papal infallibility",
+      "Peter",
+      "universal Church",
+      "definition of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-d1e903",
+        "TAcCaj-d1e1277-d1e2998"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-Dd1e875": {
+    "summary": "Cajetan's commentary on a.6 (whether all are equally bound to explicit faith). On ad 2 he addresses those who defend Christ's cause among heretics: simple people, women and the unlearned who are led astray in the subtleties of faith without pertinacity do not incur the guilt or penalties of heretics. On ad 3 he states that the rule of faith is not human knowledge but divine doctrine: even the universal Church's infallible knowledge of faith is not itself the rule, but rests on divine doctrine; one may rely well or badly on the faith of one's superiors (badly, if they held against the Church), but never badly on the universal Church, which has been promised indefectible truth. Aquinas uses 'universal Church' and 'Peter' almost synonymously, because the faith of Peter in himself and his successors, defining what the Church must hold, is what the whole Church must accept, and Christ never lets him err in this, for the Church's sake.",
+    "claims": [
+      "The simple who err in subtleties of faith without pertinacity are not heretics.",
+      "The rule of faith is divine doctrine, not human knowledge, even the Church's.",
+      "One cannot rely badly on the faith of the universal Church, which has been promised indefectible truth.",
+      "The faith of Peter's successor defining what the Church must hold cannot err, for the sake of the universal Church."
+    ],
+    "concepts": [
+      "explicit faith",
+      "implicit faith",
+      "heresy",
+      "pertinacity",
+      "rule of faith",
+      "indefectibility of the Church",
+      "papal infallibility",
+      "divine doctrine"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1282-d1e880",
+        "TAcCaj-d1e1282-d1e887",
+        "TAcCaj-d1e1282-d1e903",
+        "TAcCaj-d1e1282-d1e938"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e966": {
+    "summary": "Rubric 'Commentaria Cardinalis Caietani' that heads Cajetan's commentary on a.8. A title encoded as a paragraph, with no argument.",
+    "claims": [],
+    "concepts": [
+      "commentary"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-Hd1e964"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e975": {
+    "summary": "Passing over a.7, Cajetan comments on ad 3 of a.8, where Aquinas says the highest goodness of God, as seen by the blessed, cannot be understood without the Trinity. 'Cannot' can denote natural power (by the natural relation of object to the seeing power, it cannot be otherwise) or logical power (it cannot be otherwise by any power). The first sense suffices for the text, but since the second also seems true and Thomists feel Scotus (I Sent. d.1) opposed to it, he sets out Scotus's position and reasons, then the truth, then the replies.",
+    "claims": [
+      "Aquinas's 'cannot' can be read as natural or as logical impossibility; Cajetan holds both readings true."
+    ],
+    "concepts": [
+      "natural power",
+      "logical possibility",
+      "beatific vision",
+      "Trinity",
+      "Scotus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-Dd1e961"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e1014": {
+    "summary": "Scotus's position: by God's absolute power the blessed can see the divine essence without seeing the Persons, and one Person without another, because an act with a primary object on which it essentially depends and a secondary object on which it does not can terminate at the primary without the secondary; the divine essence and the Trinity relate so to beatific vision, since the ratio of visibility and fruibility in the whole Trinity is one, deity.",
+    "claims": [
+      "Scotus holds that by absolute power the blessed could see the divine essence without the Persons.",
+      "Scotus argues that the Trinity is a secondary object of beatific vision, deity alone being the ratio of visibility."
+    ],
+    "concepts": [
+      "Scotus",
+      "absolute power",
+      "primary and secondary object",
+      "beatific vision",
+      "Trinity",
+      "deity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-d1e975"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e1038": {
+    "summary": "Scotus's second reason (quoted): the Father, prior in origin to generating the Son, is perfectly blessed, so has the perfectly beatifying object in that prior; but he does not then have the essence as communicated to three; so it is not of the essence's ratio as beatifying object to beatify as communicated to three.",
+    "claims": [
+      "Scotus argues that the Father, prior in origin to the generation of the Son, is already blessed without the essence as communicated to three."
+    ],
+    "concepts": [
+      "Scotus",
+      "priority of origin",
+      "Father",
+      "divine beatitude",
+      "Trinity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-d1e1014"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e1057": {
+    "summary": "Scotus anticipates the reply that the Father has the essence as communicated to three as object, prior in origin only in that he has it from himself; he answers that each Person understands formally by the intellect as it is in himself (Augustine, De Trinitate XV), so each understands perfectly by understanding the essence as it is formally in himself, and perfect beatific understanding does not require the essence as in three. The consequence is proved: the intelligible is required no less than the intellect, so a perfect knower must have the object as formally intelligible in himself as he has the intellect.",
+    "claims": [
+      "Scotus argues each divine Person understands perfectly by understanding the essence as it is in himself.",
+      "Scotus argues that the intelligible is required no less than the intellect for understanding."
+    ],
+    "concepts": [
+      "Scotus",
+      "divine intellect",
+      "Persons",
+      "intelligible object"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-d1e1038"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e1101": {
+    "summary": "Scotus's confirmation (quoted): if the Father understood the essence as in the Son by beatific vision, he would in a way receive from the Son, which would make the divine intellect cheapened by being passive to an intelligible outside it (Metaph. XII), and two absurdities follow: the Father would not have all perfection from himself, and some essential perfection would be posterior to the Persons. End of Scotus's case.",
+    "claims": [
+      "Scotus argues that if the Father's beatitude required the essence as in the Son, the Father would receive perfection from the Son."
+    ],
+    "concepts": [
+      "Scotus",
+      "divine perfection",
+      "receptivity",
+      "divine intellect"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-d1e1057"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e1135": {
+    "summary": "Cajetan's own position, beginning with God since Scotus relies on the essence, as distinct from the personal properties, being the beatific object even for God. Divine and created beatitude share seeing God as he is; but divine beatitude requires more: created beatitude admits degrees, while God's requires comprehension, since his appetite, able to comprehend deity, would not rest otherwise. So God's beatific act is comprehension of deity, not only as deity but as one and triune and as cause of all possible things. Otherwise God could be more blessed.",
+    "claims": [
+      "God's beatitude is comprehension of his deity.",
+      "Divine comprehension includes the deity as one and triune and as cause of all possibles.",
+      "If comprehension were not God's beatitude, God could be more blessed."
+    ],
+    "concepts": [
+      "divine beatitude",
+      "comprehension",
+      "Trinity",
+      "beatific vision"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-d1e1014",
+        "TAcCaj-d1e1282-d1e1101"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e1183": {
+    "summary": "For creaturely beatitude, seeing God as he is requires the gaze to terminate in God as he is in his being, without abstraction of nature from supposit: one who saw this humanity of Socrates but not the supposit Socrates would not see Socrates as he is. One must use this example and not be misled by Scotus's example of whiteness and its subject: if whiteness were the substance of the subject, this white thing would not be seen as it is without the subject; but whiteness is an accident.",
+    "claims": [
+      "Seeing God as he is requires seeing nature together with supposit, without abstraction.",
+      "Scotus's example of whiteness misleads because whiteness is an accident, not the substance of its subject."
+    ],
+    "concepts": [
+      "beatific vision",
+      "nature and supposit",
+      "intuitive cognition",
+      "abstraction",
+      "hypostasis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-d1e1135"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e1212": {
+    "summary": "Confirmation: if God were one in supposit as he is one in essence, one who saw this deity not in its one supposit would not see it as it is nor be blessed, since he would see not God properly but this deity, as with Socrates and his humanity.",
+    "claims": [
+      "Seeing the deity without its supposit would be seeing not God properly but an abstraction."
+    ],
+    "concepts": [
+      "nature and supposit",
+      "beatific vision",
+      "deity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-d1e1183"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e1228": {
+    "summary": "Further confirmation: since seeing God as he is belongs to beatitude, the mode in which God is belongs to the beatific object, without which no intellect rests; but one seeing the deity in no supposit would labour under natural restlessness about how God is triune in supposits; so seeing God as triune and one belongs to the beatific act. Stray characters ('9d') close the paragraph.",
+    "claims": [
+      "Without seeing God as triune the intellect would remain restless, so it would not be blessed."
+    ],
+    "concepts": [
+      "beatific vision",
+      "rest of the intellect",
+      "Trinity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-d1e1212"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e1247": {
+    "summary": "Conclusion of the second part: it is not by diminishing divine power but from the nature of the terms that no one can be truly blessed without seeing God as triune and one. Aquinas touches both roots in the text: God is seen in himself (the first arguments), and the vision of the Persons brings us to beatitude, that is, belongs to its perfection (the last confirmation). Stray characters ('3-Tn') close the paragraph.",
+    "claims": [
+      "It is impossible by the nature of the terms, not by limitation of divine power, to be blessed without seeing God as triune."
+    ],
+    "concepts": [
+      "beatific vision",
+      "Trinity",
+      "absolute power",
+      "logical impossibility"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-d1e1135",
+        "TAcCaj-d1e1282-d1e1228"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e1269": {
+    "summary": "Reply to Scotus's first argument: it falsely assumes the Trinity belongs to the secondary object of the beatific act; it is as it were part of the primary object, part of 'God as he is'. 'As he is' is not to be restricted to existence as distinct from subsistence, as Scotus imagines, but covers every mode of substance, essence and hypostasis; otherwise vision of the essence would abstract from the hypostasis and, in substances, would not truly be intuitive, since the hypostasis is what does all, to which all is attributed and which all desire to see.",
+    "claims": [
+      "The Trinity of Persons belongs to the primary object of beatific vision.",
+      "'God as he is' includes both essence and hypostasis; seeing the essence without the hypostasis would not be intuitive vision."
+    ],
+    "concepts": [
+      "primary and secondary object",
+      "hypostasis",
+      "intuitive cognition",
+      "beatific vision",
+      "Scotus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-d1e1014"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e1298": {
+    "summary": "Nor does Scotus's proof that deity alone is the ratio of visibility tell against this: that deity alone is the ratio of the beatific object is compatible with its beatifying only when seen as one and triune in Persons, since the beatific object requires both the ratio of beatifying and that which beatifies, as quo and quod, which are not two objects, primary and secondary, but integrate one object.",
+    "claims": [
+      "Deity is the ratio by which God beatifies, but the beatifying object includes that which beatifies, the triune God.",
+      "The ratio quo and the quod of the beatific object form one object, not a primary and a secondary."
+    ],
+    "concepts": [
+      "ratio quo",
+      "quod",
+      "beatific object",
+      "deity",
+      "Trinity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-d1e1269"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e1320": {
+    "summary": "Reply to Scotus's argument from the Father's priority of origin: the answer Scotus rejected is good: the Father is blessed from himself by comprehending deity, and so seeing it in three and as cause of all; the Son is blessed from the Father by comprehending the same. To the objection that each Person understands by the intellect as it is formally in himself, Cajetan grants the antecedent and denies the consequence in the relevant sense, since the proposition and its proof are ambiguous.",
+    "claims": [
+      "The Father is blessed from himself and the Son from the Father, both by comprehending the deity as triune."
+    ],
+    "concepts": [
+      "priority of origin",
+      "divine beatitude",
+      "comprehension",
+      "Persons"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-d1e1038",
+        "TAcCaj-d1e1282-d1e1057"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e1346": {
+    "summary": "Explaining for beginners: understanding requires not only intellect and intelligible but the formal inherence of both in the knower. So 'each knower understands the intelligible as it is in himself formally' can mean that 'as' denotes a condition without which it is not understood (union with the knower), which is true but concludes only that the Father understands deity only as existing in himself; or that 'as' denotes the terminus of understanding, which is most false, since a stone is understood according to its conditions outside the mind (weight), not only as in the knower. Only the false sense yields Scotus's conclusion; but the essence as object terminates the Father's intellect in its whole range as comprehended, not merely as it is formally in the Father.",
+    "claims": [
+      "'As it is in the knower' is true as a condition of understanding but false as the terminus of understanding.",
+      "The essence terminates the Father's understanding in its whole range as comprehended, not only as it is in the Father."
+    ],
+    "concepts": [
+      "intelligible object",
+      "condition and terminus",
+      "comprehension",
+      "divine intellect",
+      "Scotus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-d1e1320"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e1411": {
+    "summary": "Reply to Scotus's last proof: 'the intelligible is required no less than the intellect' is false, since for a vital operation like understanding the vital principle (the intellect) is required more than the non-vital one (the intelligible); and the inference is sophistical, switching 'no less' to 'not otherwise': even if no less, it is required otherwise, the intellect only as that by which, the intelligible as terminus, which to terminate perfectly must terminate as it is in the knower, in itself and in whatever it is, whereas the intellect suffices by formally inhering in the knower.",
+    "claims": [
+      "For a vital operation, the vital principle (intellect) is required more than the intelligible.",
+      "Intellect and intelligible are required in different ways, as principle and as terminus."
+    ],
+    "concepts": [
+      "intellect",
+      "intelligible object",
+      "vital operation",
+      "sophism",
+      "Scotus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-d1e1057",
+        "TAcCaj-d1e1282-d1e1346"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e1445": {
+    "summary": "Reply to Scotus's confirmation: deny that the Father would receive from the Son, and deny the second part in its absurd sense: God does not receive from creatures by understanding his essence as extending to them, because 'as' denotes a condition of the terminus. Aristotle (Metaph. XII) speaks of the object, not its condition: if God understood something outside his essence, he would be cheapened; Cajetan agrees. The Father, seeing his essence perfectly, comprehends it, and so sees it as in three Persons and as cause of all, and receives nothing except from the perfectly objected essence, which includes all its conditions ad intra (communicated to Son and Spirit) and ad extra (cause). Hence the Word, born from all in the Father's knowledge, is the Word of all things simply.",
+    "claims": [
+      "God's understanding his essence as communicated or as cause implies no receiving from Persons or creatures.",
+      "The Father's comprehension of his essence includes all its conditions, ad intra and ad extra.",
+      "The Word is the Word of all things simply, born from all in the Father's knowledge."
+    ],
+    "concepts": [
+      "divine intellect",
+      "comprehension",
+      "receptivity",
+      "Word",
+      "Scotus",
+      "Aristotle"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-d1e1101"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-Dd1e961": {
+    "summary": "Cajetan's long commentary on a.8 (whether explicit belief in the Trinity is necessary for salvation), having passed over a.7. On ad 3, 'cannot' in 'the divine goodness as seen by the blessed cannot be understood without the Trinity' is taken in the sense of natural power and also, Cajetan argues, of logical power, against Scotus (I Sent. d.1). Scotus holds that by God's absolute power the blessed could see the essence without the Persons, since an act can terminate at a primary object without a secondary one and deity alone is the ratio of visibility; that the Father, prior in origin to generating the Son, is already blessed; that each Person understands the essence as it is in itself; and that the Father would otherwise receive from the Son. Cajetan answers that God's own beatitude is comprehension of the deity as one and triune and cause of all; that creaturely beatitude is seeing God 'as he is', without abstraction of nature from supposit, as one who saw Socrates' humanity without the supposit would not see Socrates; and that the intellect would remain restless without seeing how God is triune. So the impossibility comes from the terms, not from a limit of divine power. The Trinity is part of the primary object, since 'as he is' covers essence and hypostasis, and the ratio quo and the quod form one object. He distinguishes 'as in the knower' as a condition of knowing from a terminus of knowing, denies that the intelligible is required no less than the intellect, and shows that understanding the essence as communicated or as cause of creatures implies no receiving.",
+    "claims": [
+      "No one can be truly blessed without seeing God as triune, by reason of the terms, not of any limit of divine power.",
+      "God's own beatitude is comprehension of the deity as one and triune and as cause of all things.",
+      "Seeing God as he is requires seeing the hypostases, not an abstraction of nature from supposit.",
+      "The Trinity of Persons belongs to the primary, not a secondary, object of the beatific act.",
+      "Understanding the divine essence as communicated to the Persons or as cause of creatures implies no receiving from them."
+    ],
+    "concepts": [
+      "beatific vision",
+      "Trinity",
+      "divine essence",
+      "Persons",
+      "absolute power",
+      "comprehension",
+      "intuitive cognition",
+      "hypostasis",
+      "Scotus",
+      "explicit faith"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1282-d1e966",
+        "TAcCaj-d1e1282-d1e975",
+        "TAcCaj-d1e1282-d1e1014",
+        "TAcCaj-d1e1282-d1e1038",
+        "TAcCaj-d1e1282-d1e1057",
+        "TAcCaj-d1e1282-d1e1101",
+        "TAcCaj-d1e1282-d1e1135",
+        "TAcCaj-d1e1282-d1e1183",
+        "TAcCaj-d1e1282-d1e1212",
+        "TAcCaj-d1e1282-d1e1228",
+        "TAcCaj-d1e1282-d1e1247",
+        "TAcCaj-d1e1282-d1e1269",
+        "TAcCaj-d1e1282-d1e1298",
+        "TAcCaj-d1e1282-d1e1320",
+        "TAcCaj-d1e1282-d1e1346",
+        "TAcCaj-d1e1282-d1e1411",
+        "TAcCaj-d1e1282-d1e1445"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e1508": {
+    "summary": "Rubric 'Commentaria Cardinalis Caietani' that heads Cajetan's commentary on a.9. A title encoded as a paragraph, with no argument.",
+    "claims": [],
+    "concepts": [
+      "commentary"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-Hd1e1506"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e1515": {
+    "summary": "On ad 1 of a.9, Cajetan notes that its end implies that acts of nature (eating, drinking, sleeping) and of natural free choice (willing to be happy, to live), insofar as they are voluntary and ordered to God by charity, are meritorious of eternal life in one who has charity; hence 'whether you eat or drink, do all for the glory of God' (1 Cor. 10:31).",
+    "claims": [
+      "Natural acts, when voluntary and ordered to God by charity, are meritorious of eternal life."
+    ],
+    "concepts": [
+      "merit",
+      "charity",
+      "natural acts",
+      "free choice"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-Dd1e1503"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e1537": {
+    "summary": "On the last reply of a.9, Cajetan notes three testimonies of the Christian faith: divine doctrine, found in Scripture and the Church; miracles; and the interior instinct of the Holy Spirit, which Aquinas puts first because God alone acts on the heart and the Spirit bears witness to our spirit (Rom. 8:16; Apoc. 2:17). These suffice to induce belief, that is, voluntary assent, and so do not by their sufficiency remove the believer's merit, as they do not remove the voluntariness of believing.",
+    "claims": [
+      "The three testimonies of the faith are divine doctrine in Scripture and the Church, miracles, and the interior instinct of the Holy Spirit.",
+      "The interior instinct of the Spirit is the first testimony because God alone acts on the heart.",
+      "The testimonies are sufficient to induce voluntary assent without removing its voluntariness or merit."
+    ],
+    "concepts": [
+      "motives of credibility",
+      "interior instinct of the Holy Spirit",
+      "miracles",
+      "Scripture",
+      "authority of the Church",
+      "voluntariness of faith",
+      "merit"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-Dd1e1503",
+        "TAcCaj-d1e1277-d1e1878"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-Dd1e1503": {
+    "summary": "Cajetan's commentary on a.9 (whether believing is meritorious). On ad 1 he draws the consequence that natural acts (eating, drinking, sleeping) and natural acts of free choice (willing happiness, life) are meritorious of eternal life in one who has charity, insofar as they are voluntary and ordered by charity to God (1 Cor. 10:31). On ad 3 he lists the three testimonies of the Christian faith: divine doctrine in Scripture and the Church, miracles, and the interior instinct of the Holy Spirit, which Aquinas ranks first because God alone acts on the heart; these sufficiently induce belief, that is, voluntary assent, and so do not take away the believer's merit or the voluntariness of believing.",
+    "claims": [
+      "Natural acts ordered by charity to God are meritorious of eternal life.",
+      "The testimonies of faith are divine doctrine in Scripture and the Church, miracles and the interior instinct of the Holy Spirit.",
+      "The interior instinct of the Spirit ranks first among the testimonies of faith.",
+      "The testimonies sufficiently induce voluntary assent but do not take away its voluntariness or merit."
+    ],
+    "concepts": [
+      "merit",
+      "charity",
+      "natural acts",
+      "motives of credibility",
+      "interior instinct of the Holy Spirit",
+      "miracles",
+      "voluntariness of faith"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1282-d1e1508",
+        "TAcCaj-d1e1282-d1e1515",
+        "TAcCaj-d1e1282-d1e1537"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e1569": {
+    "summary": "Rubric 'Commentaria Cardinalis Caietani' that heads Cajetan's commentary on a.10. A title encoded as a paragraph, with no argument.",
+    "claims": [],
+    "concepts": [
+      "commentary"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-Hd1e1567"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e1576": {
+    "summary": "On ad 2 of a.10, Cajetan distinguishes two orders of reasons that can support the authority of faith. Some proceed from premises of which one or both are believed, and show that what faith proposes is not impossible only to believers. Others proceed from natural light alone; these give no evidence of what is of faith, but do give evidence of its logical possibility: for example, the metaphysical definition of accident as a thing to which being in a subject is due shows not that an accident exists without a subject, nor that it has natural power to, but that its doing so implies no contradiction. Such demonstrations greatly help faith, and offering them is very meritorious, to remove the scorn of the worldly wise, to curb those who measure the possible by their own wit, and to strengthen the weak in faith.",
+    "claims": [
+      "Arguments from believed premises show the non-impossibility of the articles only to believers.",
+      "Arguments from natural light alone can make evident the logical possibility, but not the truth, of the articles.",
+      "Demonstrating the logical possibility of the articles is very useful to faith and meritorious."
+    ],
+    "concepts": [
+      "reason and faith",
+      "logical possibility",
+      "non-contradiction",
+      "accident without subject",
+      "Eucharist",
+      "apologetics"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-Dd1e1564"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-d1e1624": {
+    "summary": "On the last reply, Cajetan recalls the treatment of merit in I-II: persecutions of martyrs and philosophers' arguments against the faith do not increase merit unless they increase the will. Since they are great obstacles, and other things equal a virtue that prevails against great contraries is greater, Aquinas says they increase merit insofar as they show a readier and firmer will; being signs, not causes, of the increase, they increase it only ostensively.",
+    "claims": [
+      "Obstacles to faith increase merit only by increasing, or rather manifesting, the will.",
+      "Persecutions and contrary arguments are signs, not causes, of greater merit."
+    ],
+    "concepts": [
+      "merit",
+      "will in belief",
+      "martyrdom",
+      "virtue"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1282-Dd1e1564"
+      ]
+    }
+  },
+  "TAcCaj-d1e1282-Dd1e1564": {
+    "summary": "Cajetan's commentary on a.10 (whether reasons adduced for faith lessen its merit). On ad 2 he distinguishes arguments from premises of which one or both are believed, which show the articles not impossible only to believers, from arguments from natural light alone, which give no evidence of the articles themselves but can give evidence of their logical possibility, as metaphysics shows that an accident existing without a subject implies no contradiction; such demonstrations greatly help faith against the mockery and presumption of the worldly wise and strengthen the weak. On the last reply, persecutions and philosophers' arguments increase merit only by increasing the will, and only 'ostensively', as signs of a readier and firmer will, since overcoming great obstacles shows greater virtue.",
+    "claims": [
+      "Arguments from natural light alone can show the logical possibility of the articles but not their truth.",
+      "Showing the logical possibility of the articles is very useful to faith and meritorious.",
+      "Obstacles to faith increase merit only insofar as they manifest a readier and firmer will."
+    ],
+    "concepts": [
+      "reason and faith",
+      "logical possibility",
+      "demonstration",
+      "Eucharist",
+      "merit",
+      "will in belief",
+      "martyrdom"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1282-d1e1569",
+        "TAcCaj-d1e1282-d1e1576",
+        "TAcCaj-d1e1282-d1e1624"
+      ]
+    }
+  }
+}

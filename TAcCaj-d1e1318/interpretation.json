@@ -1,0 +1,109 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-02T19:35:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "268de27a1fef38c4ee33fe6e61981edeb1509a9a",
+    "generation_method": "hierarchical",
+    "description": "Thomas Cajetan, Commentary on Aquinas, Summa theologiae II-II q.9 (the gift of knowledge): interpretation of TAcCaj-d1e1318. The TEI holds only Cajetan's commentary, not Aquinas's text."
+  },
+  "TAcCaj-d1e1318": {
+    "summary": "Cajetan's short commentary on ST II-II q.9, on the gift of knowledge, given as a single note on the whole question (encoded under article 1). He defines the act of the gift: a judgement, from the habit of sanctifying grace, that takes creatures as its medium and what is to be believed or done as its object, judging by lower reasons (the proper causes of creatures). He then corrects a possible misreading of a.2 ad 3: the 'middle sciences' (optics, music, astronomy) are not more mathematical than natural, since not abstracting from sensible matter they are natural simply; they are counted with mathematics because they resemble it in demonstrating by measurement. The question completes the treatment of the gifts that perfect faith: understanding penetrates, knowledge judges through creatures.",
+    "claims": [
+      "The gift of knowledge judges what is to be believed and done through creatures as medium.",
+      "The middle sciences are natural sciences simply, counted with mathematics by likeness of method."
+    ],
+    "concepts": [
+      "gift of knowledge",
+      "judgement",
+      "lower reasons",
+      "sanctifying grace",
+      "middle sciences",
+      "subalternation"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1318-Dd1e103"
+      ]
+    }
+  },
+  "TAcCaj-d1e1318-Dd1e103": {
+    "summary": "Single comment on the whole of II-II q.9, encoded under article 1, with two notes: the act of the gift of knowledge is a judgement through creatures about what is to be believed and done, by lower reasons and from the habit of grace; and in a.2 ad 3 the middle sciences are said to be counted with mathematics, not to be more mathematical than natural.",
+    "claims": [
+      "The gift of knowledge judges by lower reasons, the proper causes of creatures."
+    ],
+    "concepts": [
+      "gift of knowledge",
+      "judgement",
+      "middle sciences"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1318-d1e108",
+        "TAcCaj-d1e1318-d1e115",
+        "TAcCaj-d1e1318-d1e144"
+      ]
+    }
+  },
+  "TAcCaj-d1e1318-d1e108": {
+    "summary": "Printed rubric 'Commentaria Cardinalis Caietani', marking where Cajetan's commentary on q.9 begins after Aquinas's text (not in this transcription). It is a heading encoded as a paragraph and has no argumentative content.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1318-Dd1e103"
+      ]
+    }
+  },
+  "TAcCaj-d1e1318-d1e115": {
+    "summary": "First note on the whole of q.9: the act of the gift of knowledge is a judgement that has creatures as medium and what is to be believed and done as object, issuing from a habit. It belongs to knowledge, from the habit of sanctifying grace, to judge what is and is not to be believed, what to do and avoid, according to lower reasons, which are the proper causes of creatures from which the judgement is made. This places the gift as judging the matter of faith from below, in contrast to wisdom's judgement by the highest cause.",
+    "claims": [
+      "The gift of knowledge judges what to believe and do with creatures as medium.",
+      "Its judgement proceeds by lower reasons, the proper causes of creatures, from the habit of grace."
+    ],
+    "concepts": [
+      "gift of knowledge",
+      "judgement",
+      "lower reasons",
+      "sanctifying grace",
+      "medium of judgement"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1318"
+      ]
+    }
+  },
+  "TAcCaj-d1e1318-d1e144": {
+    "summary": "Second note, on a.2 ad 3: Aquinas does not say the middle sciences are more mathematical than natural, which would be false, since not abstracting from sensible matter they are natural simply (Metaph. VI). He says they are counted rather with mathematics, being more like it: they are numbered with geometry and arithmetic among the liberal arts and resemble mathematics in demonstrating by measuring and quantifying. As a middle shares both extremes (form from mathematics, matter from physics), the Doctors' statements should be read charitably when they lean too far toward one side.",
+    "claims": [
+      "The middle sciences are natural sciences simply because they do not abstract from sensible matter.",
+      "They are classed with mathematics because they take their form and method from it."
+    ],
+    "concepts": [
+      "middle sciences",
+      "subalternation",
+      "natural science",
+      "mathematics",
+      "abstraction",
+      "liberal arts"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1318"
+      ]
+    }
+  }
+}

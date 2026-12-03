@@ -1,0 +1,1152 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-02T20:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "268de27a1fef38c4ee33fe6e61981edeb1509a9a",
+    "generation_method": "hierarchical",
+    "description": "Thomas Cajetan, Commentarius in Summa theologiae II-II q.4 (the virtue of faith): interpretation of TAcCaj-d1e1293."
+  },
+  "TAcCaj-d1e1293": {
+    "summary": "Cajetan's commentary on ST II-II q.4, on the virtue of faith (Aquinas's article text is not transcribed, except a stray piece of a.8 ad 3; Cajetan passes over a.1, the definition of faith). The commentary is organised around the relation of faith to the will and to charity, and around faith's status as a virtue and its certitude, chiefly against Scotus and Durand. On a.2 he distinguishes that believing depends on the will (true of every act of faith, which is positively voluntary) from that believing well, as a virtuous act simpliciter, depends on a will perfected by charity; Scotus's arguments confuse the two. Faith is reckoned a speculative habit but, more truly, a habit higher than both speculative and practical, containing both eminently. On aa.3–4 charity is the 'form' of faith in the moral sense, as the commanding virtue that gives the commanded act its end and mode, an extrinsic form; formed and unformed faith are numerically the same habit, and what belongs to the will's perfection (charity) does not vary faith in substance, while the will's act itself does belong per se to faith's subject. On a.5, against Durand, faith is not an intellectual virtue (it gives no evidence) but a theological virtue of the intellect, putting it at its supernatural ultimate in this life by determining it infallibly to supernatural truth; unformed faith differs from formed not in species but as the imperfect from the perfect, a virtue only secundum quid, because the act of believing depends per se on intellect and will and is virtuous simpliciter only if both are perfect; against Scotus, infused faith of itself cannot be deceived. On a.6 faith's unity comes from God as believed object; on a.7 faith is per se first among the virtues simpliciter. On a.8, against Durand, certitude in itself is measured by its cause: faith, resting on divine truth as medium, is more certain in itself than science and wisdom from natural light, though less certain to us; only the vision in heaven is most certain both in itself and to us.",
+    "claims": [
+      "Every act of believing depends on the will; believing virtuously simpliciter depends on a will perfected by charity.",
+      "Faith is, more truly, a habit higher than both speculative and practical, containing both eminently.",
+      "Charity is the form of faith as the commanding virtue that gives faith's act its end and mode, an extrinsic form.",
+      "Formed and unformed faith are the same habit, differing as perfect and imperfect state of virtue.",
+      "Faith is not an intellectual virtue, since it gives no evidence, but a theological virtue of the intellect, determining it infallibly to supernatural truth.",
+      "Unformed faith is a virtue only secundum quid; formed faith is a virtue simpliciter.",
+      "Infused faith of itself inclines to supernatural truth without possibility of deception.",
+      "Faith has its unity from God as the believed object.",
+      "Certitude in itself is measured by its cause: faith, resting on divine truth, is more certain in itself than natural science, though less certain to us."
+    ],
+    "concepts": [
+      "virtue of faith",
+      "will in belief",
+      "charity as form of faith",
+      "formed faith",
+      "unformed faith",
+      "theological virtue",
+      "intellectual virtue",
+      "evidence",
+      "certitude",
+      "infallibility of faith",
+      "speculative and practical habit",
+      "unity of faith",
+      "Scotus",
+      "Durand"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1293-Dd1e103",
+        "TAcCaj-d1e1293-Dd1e351",
+        "TAcCaj-d1e1293-Dd1e480",
+        "TAcCaj-d1e1293-Dd1e577",
+        "TAcCaj-d1e1293-Dd1e900",
+        "TAcCaj-d1e1293-Dd1e984",
+        "TAcCaj-d1e1293-Dd1e1060"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-d1e108": {
+    "summary": "Rubric 'Commentaria Cardinalis Caietani' that heads Cajetan's commentary on a.2, marking where Aquinas's article ends in the Leonine print. A title encoded as a paragraph, with no argument.",
+    "claims": [],
+    "concepts": [
+      "commentary"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1293-Hd1e106"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-d1e115": {
+    "summary": "Passing over a.1, Cajetan raises two doubts on a.2: how believing comes from two active principles, intellect and will (already treated in I-II against Scotus), and a second from Scotus (III Sent. d.23). To set it up he distinguishes two theses, both Aquinas's but not to be confused: that faith and its act depend on the will (the principle here), and that faith perfect in its act depends on a will perfected (the conclusion). The first says only that believing comes from the will, not from a will perfected by charity, and is most certain, since believing is positively voluntary, as we experience; the second says that believing well comes from a will perfected by charity.",
+    "claims": [
+      "That believing depends on the will differs from the claim that believing well depends on a will perfected by charity.",
+      "Believing is positively voluntary, as experience shows."
+    ],
+    "concepts": [
+      "will in belief",
+      "voluntariness of faith",
+      "charity",
+      "perfect act of faith",
+      "intellect and will"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1293-Dd1e103"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-d1e163": {
+    "summary": "Second preliminary: Scotus confuses the two theses, speaking of faith in the title of his question and of the act of believing in the body, yet bringing Aquinas's argument against himself with its major about a perfect act from two agents and the example of the saw. Whatever he meant, Cajetan will set out what can be objected from him.",
+    "claims": [
+      "Scotus confuses the dependence of believing on the will with the dependence of perfect believing on a perfected will."
+    ],
+    "concepts": [
+      "Scotus",
+      "will in belief",
+      "perfect act of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1293-d1e115"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-d1e183": {
+    "summary": "Scotus's three arguments that a perfect act of faith does not require the perfection of the will we call charity: the will moving the intellect suffices together with the intellect disposed by the habit of faith; as sharpness suffices for a saw to cut, the motive power suffices without anything added; and the difference between more and less perfect acts of believing can be reduced to a proportionately more or less perfect disposition of the intellect.",
+    "claims": [
+      "Scotus argues that the will together with the habit of faith in the intellect suffices for a perfect act of faith, without charity.",
+      "Scotus argues that degrees of perfection in believing reduce to the disposition of the intellect."
+    ],
+    "concepts": [
+      "Scotus",
+      "charity",
+      "habit of faith",
+      "perfect act of faith",
+      "will in belief"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1293-d1e163"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-d1e215": {
+    "summary": "Reply to Scotus's first argument: believing differs from believing virtuously. Though the will without a habit suffices for believing, believing virtuously, which alone the conclusion concerns, requires a will perfected by a habit, as the text proves.",
+    "claims": [
+      "The will without a habit suffices for believing, but believing virtuously requires a will perfected by charity."
+    ],
+    "concepts": [
+      "virtuous act",
+      "will in belief",
+      "charity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1293-d1e183"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-d1e228": {
+    "summary": "Reply to the second: cutting differs from cutting well; cutting well requires the perfection of both the instrument and the principal agent through art, as experience shows. Scotus shifts to cutting absolutely and to a non-principal motive power, as the mind is not, relative to artificial instruments.",
+    "claims": [
+      "Acting well requires the perfection of both instrument and principal agent."
+    ],
+    "concepts": [
+      "instrument and principal agent",
+      "art",
+      "perfection of virtue"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1293-d1e183"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-d1e246": {
+    "summary": "Reply to the third: Scotus equivocates on the perfection of the act of believing. He speaks of degrees of intensity within one species, as white and whiter; Cajetan speaks of the perfection by which virtue simpliciter differs from what is not virtue simpliciter, which is of another kind. The act of faith in the state of virtue simpliciter must come from both principles perfected; hence Aquinas begins the body with 'since faith is a virtue'.",
+    "claims": [
+      "The perfection at issue is not degree of intensity but the difference between virtue simpliciter and not.",
+      "The act of faith as virtuous simpliciter must come from both intellect and will perfected."
+    ],
+    "concepts": [
+      "perfection of virtue",
+      "degrees of intensity",
+      "virtue simpliciter",
+      "Scotus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1293-d1e183"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-d1e275": {
+    "summary": "General solution: an act of faith perfect so as to be virtuous simpliciter requires perfection in the intellect and will from which it comes, otherwise it is not perfectly virtuous; yet there can be an act of faith without charity, as will appear later.",
+    "claims": [
+      "An act of faith virtuous simpliciter requires perfection in both intellect and will.",
+      "There can be an act of faith without charity."
+    ],
+    "concepts": [
+      "virtuous act",
+      "charity",
+      "unformed faith",
+      "intellect and will"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1293-d1e215",
+        "TAcCaj-d1e1293-d1e228",
+        "TAcCaj-d1e1293-d1e246"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-d1e291": {
+    "summary": "On ad 3 of a.2, first: since the object of faith is God, the highest of all speculable things for his own sake, Aquinas makes faith a speculative habit by the nature of its object; and since the same object is the highest rule of works, he extends faith to action proportionately, as the object extends.",
+    "claims": [
+      "Faith is speculative by its object, God, the highest speculable.",
+      "Faith extends to action because God is also the highest rule of works."
+    ],
+    "concepts": [
+      "speculative and practical habit",
+      "object of faith",
+      "faith and works"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1293-Dd1e103"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-d1e313": {
+    "summary": "Second: Aquinas says this comparing practical and speculative. Speaking more truly, faith is a habit higher than both, containing both eminently, as the common sense relates to the proper senses, and so has both functions; but speaking with the many and comparing to these two, it is placed under the speculative. That this is Aquinas's mind appears from theology, virtually contained in the principles of faith, being such (ST I q.1), and from the gifts of the Holy Spirit flowing from faith; and the eminence of divine knowledge, of which faith is an impression in its own order, shows it to be true.",
+    "claims": [
+      "Faith is more truly a habit higher than both speculative and practical, containing both eminently.",
+      "Faith is an impression of divine knowledge in its own order, as theology is."
+    ],
+    "concepts": [
+      "speculative and practical habit",
+      "eminence",
+      "theology",
+      "gifts of the Holy Spirit",
+      "divine knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1293-d1e291"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-Dd1e103": {
+    "summary": "Cajetan's commentary on a.2 (whether faith is in the intellect as its subject), having passed over a.1. Setting aside how believing comes from two agents (treated in I-II), he takes up Scotus's (III Sent. d.23) objection to the claim that a perfect act of faith requires the will to be perfected by charity, after distinguishing two theses: that faith and believing depend on the will (true of every act, believing being positively voluntary) and that perfect faith depends on a perfect will (believing well). Scotus confuses them and argues that the will plus the intellect disposed by the habit suffices, that a mover needs nothing added (the saw), and that degrees of belief reduce to the intellect's disposition. Cajetan answers: believing differs from believing virtuously; cutting differs from cutting well, which needs art in the principal agent; and Scotus equivocates on perfection, the issue being not degree within a species but the perfection by which virtue simpliciter differs from what is not simply virtue. Yet faith without charity remains possible. On ad 3, faith is speculative because its object, God, is the highest speculable, and extends to action because God is the highest rule of works; more truly, faith is above both, containing them eminently like the common sense, as theology and the gifts flowing from faith show.",
+    "claims": [
+      "Every act of believing depends positively on the will; believing virtuously depends on a will perfected by charity.",
+      "A perfectly virtuous act of faith requires perfection in both intellect and will.",
+      "Faith without charity is still a real act of faith, though not virtuous simpliciter.",
+      "Faith is reckoned speculative by its object, but more truly is a habit above both speculative and practical, containing both eminently."
+    ],
+    "concepts": [
+      "will in belief",
+      "act of faith",
+      "charity",
+      "virtuous act",
+      "subject of faith",
+      "speculative and practical habit",
+      "Scotus",
+      "perfection of virtue"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1293-d1e108",
+        "TAcCaj-d1e1293-d1e115",
+        "TAcCaj-d1e1293-d1e163",
+        "TAcCaj-d1e1293-d1e183",
+        "TAcCaj-d1e1293-d1e215",
+        "TAcCaj-d1e1293-d1e228",
+        "TAcCaj-d1e1293-d1e246",
+        "TAcCaj-d1e1293-d1e275",
+        "TAcCaj-d1e1293-d1e291",
+        "TAcCaj-d1e1293-d1e313"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-d1e356": {
+    "summary": "Rubric 'Commentaria Cardinalis Caietani' that heads Cajetan's commentary on a.3. A title encoded as a paragraph, with no argument.",
+    "claims": [],
+    "concepts": [
+      "commentary"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1293-Hd1e354"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-d1e363": {
+    "summary": "On the title of a.3: terms are understood according to each art's subject matter. In morals, one virtue is called the form of another not as in nature form informs matter, as if one virtue or act were the subject of another, but by reference to command. What naturally commands another directs it to its own end and so informs the commanded act in two ways: by giving it the end from which it is specified, and the mode by which it fits that end (cutting for a house or ship differs in species and mode from cutting for fuel). So the commanding virtue is called the form of the commanded one, and in this sense it is asked whether charity is the form of faith.",
+    "claims": [
+      "In morals, one virtue is called the form of another because it commands it, giving its act an end and a mode.",
+      "Charity is the form of faith in the sense that it commands faith's act."
+    ],
+    "concepts": [
+      "charity as form of faith",
+      "commanded act",
+      "end",
+      "mode",
+      "moral form"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1293-Dd1e351"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-d1e413": {
+    "summary": "On ad 2: compared virtue to virtue, or act to act, charity and faith are extrinsic to each other, one in the will, the other in the intellect. Compared as the commanded act to the mode it receives from the commanding virtue, the form is intrinsic, as a mode of action is in the action; likewise compared as the act to the specific denomination it has from the commanding virtue's object, intrinsic in the way an extrinsic denomination can be called intrinsic. Since Aquinas compares virtue to virtue, he rightly calls charity an extrinsic form of faith and its act.",
+    "claims": [
+      "Charity is an extrinsic form of faith as virtue to virtue.",
+      "The mode and specific denomination faith's act receives from charity are in a way intrinsic to it."
+    ],
+    "concepts": [
+      "extrinsic form",
+      "charity as form of faith",
+      "mode of action",
+      "denomination"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1293-d1e363"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-d1e448": {
+    "summary": "On ad 3: the objection attacked charity's being the form of faith indirectly, by arguing that obedience is more the form of faith. Aquinas, attending to the main point, says that since charity forms not only faith but also obedience and every virtue preceding faith, charity is simply the form of faith, as the form of all, whatever is to be said of those virtues' informing faith (cf. a.7).",
+    "claims": [
+      "Charity is simply the form of faith because it forms all virtues, including obedience."
+    ],
+    "concepts": [
+      "charity as form of faith",
+      "obedience",
+      "form of the virtues"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1293-d1e363",
+        "TAcCaj-d1e1293-Dd1e984"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-Dd1e351": {
+    "summary": "Cajetan's commentary on a.3 (whether charity is the form of faith). Terms are to be understood by each art's subject matter: in morals one virtue is called the form of another not as form informs matter but because the commanding virtue directs the commanded act to its own end, giving it species from the end and a fitting mode; hence charity is called the form of faith. On ad 2, compared virtue to virtue, charity's form is extrinsic, being in the will while faith is in the intellect, though the mode and specific denomination the commanded act receives are intrinsic in the way a mode or extrinsic denomination can be. On ad 3, since charity forms obedience and every virtue prior to faith, it is simply the form of faith as the form of all.",
+    "claims": [
+      "Charity is the form of faith in the moral sense: as commanding virtue it gives faith's act its end and mode.",
+      "Compared as virtue to virtue, charity is an extrinsic form of faith.",
+      "Charity is simply the form of faith because it is the form of all virtues."
+    ],
+    "concepts": [
+      "charity as form of faith",
+      "commanded act",
+      "commanding virtue",
+      "end and mode",
+      "extrinsic form",
+      "obedience"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1293-d1e356",
+        "TAcCaj-d1e1293-d1e363",
+        "TAcCaj-d1e1293-d1e413",
+        "TAcCaj-d1e1293-d1e448"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-d1e485": {
+    "summary": "Rubric 'Commentaria Cardinalis Caietani' that heads Cajetan's commentary on a.4. A title encoded as a paragraph, with no argument.",
+    "claims": [],
+    "concepts": [
+      "commentary"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1293-Hd1e483"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-d1e492": {
+    "summary": "On the title of a.4, Cajetan applies the terms from a.3: formed faith is faith actuated by charity; unformed faith is faith in those outside charity. The question concerns one and the same numerical faith: whether it becomes formed from unformed when a Christian penitent gains charity, and unformed from formed when one in charity falls into mortal sin, such as theft or homicide, while remaining a believer.",
+    "claims": [
+      "Formed faith is faith actuated by charity; unformed faith is faith without charity.",
+      "The question is whether the same numerical habit of faith passes between these states."
+    ],
+    "concepts": [
+      "formed faith",
+      "unformed faith",
+      "charity",
+      "mortal sin",
+      "penance"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1293-Dd1e480",
+        "TAcCaj-d1e1293-d1e363"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-d1e514": {
+    "summary": "Doubt on the body of a.4, about the claim that what belongs to the will does not belong per se to faith. This seems to contradict earlier teaching: the per se subject of a habit belongs per se to it and varies it; the per se subject of faith is not the intellect absolutely but the intellect as moved by the will; so the will's motion belongs per se to faith and would vary it by corrupting it: remove 'moved by the will' and faith remains only equivocally. So the argument of the text seems to collapse.",
+    "claims": [
+      "Since the subject of faith is the intellect as moved by the will, the will seems to belong per se to faith."
+    ],
+    "concepts": [
+      "subject of faith",
+      "will in belief",
+      "per se and per accidens"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1293-d1e492",
+        "TAcCaj-d1e1293-d1e115"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-d1e547": {
+    "summary": "Reply: something can belong to the will by its substance or by its perfection. What belongs to the will's substance is its act; this belongs per se to faith's subject and would vary faith, as argued. What belongs to the will's perfection is the act's goodness and praiseworthiness, given here by charity; this is said not to belong per se to faith so as to vary it in substance, though it belongs in a way per se to faith as a virtue.",
+    "claims": [
+      "The will's act belongs per se to the subject of faith.",
+      "The perfection charity gives the will does not vary faith in substance, though it belongs to faith as virtue."
+    ],
+    "concepts": [
+      "will in belief",
+      "charity",
+      "substance and perfection",
+      "subject of faith",
+      "formed faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1293-d1e514"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-Dd1e480": {
+    "summary": "Cajetan's commentary on a.4 (whether unformed faith can become formed, and conversely). He explains the terms: formed faith is faith actuated by charity, unformed faith that of those outside charity; the question is whether one and the same habit becomes formed when a penitent gains charity and unformed when one in charity falls into mortal sin while remaining a believer. The doubt: Aquinas says what belongs to the will does not belong per se to faith, yet the per se subject of faith is the intellect as moved by the will, so the will's motion seems to belong per se to faith. Answer: something belongs to the will by its substance, its act, which does belong per se to faith's subject and would vary faith; or by its perfection, the goodness of the act given by charity, which does not belong per se to faith so as to vary it in substance, though it belongs to faith as virtue.",
+    "claims": [
+      "The same habit of faith is formed when charity is present and unformed when it is lost.",
+      "The will's act belongs per se to the subject of faith, but the will's perfection by charity does not vary faith in substance."
+    ],
+    "concepts": [
+      "formed faith",
+      "unformed faith",
+      "charity",
+      "mortal sin",
+      "subject of faith",
+      "will in belief"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1293-d1e485",
+        "TAcCaj-d1e1293-d1e492",
+        "TAcCaj-d1e1293-d1e514",
+        "TAcCaj-d1e1293-d1e547"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-d1e582": {
+    "summary": "Rubric 'Commentaria Cardinalis Caietani' that heads Cajetan's commentary on a.5. A title encoded as a paragraph, with no argument.",
+    "claims": [],
+    "concepts": [
+      "commentary"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1293-Hd1e580"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-d1e589": {
+    "summary": "First doubt on a.5, from Durand (III Sent. d.23 q.4 a.2), against faith being a virtue. Virtue is taken broadly, as a habit inclining to a good act, or strictly, as a habit placing a power at the ultimate perfection due to its act, the ultimate of the power; in the strict sense faith is not a virtue, since it does not give evident knowledge, by which the intellect's act is naturally perfected.",
+    "claims": [
+      "Durand holds that faith is not a virtue in the strict sense because it gives no evident knowledge."
+    ],
+    "concepts": [
+      "virtue of faith",
+      "evidence",
+      "ultimate of a power",
+      "Durand"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1293-Dd1e577"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-d1e613": {
+    "summary": "Second doubt, also from Durand: faith is not more a virtue with charity than without. From the act: assenting to supernatural truth is not intrinsically more perfect with charity, which adds nothing cognitive but only extrinsic perfection such as merit, and virtue is judged by intrinsic perfection, otherwise a meritorious opinion would be a virtue. From the relation: faith does not depend on charity as habit (being prior) nor as act (not intrinsically perfected by it). Against Aquinas's example: moral virtue and prudence are connected, faith and charity are not.",
+    "claims": [
+      "Durand argues that charity adds nothing intrinsic to faith's act of assent, only extrinsic merit.",
+      "Durand argues that faith does not depend on charity and is not connected with it as moral virtue with prudence."
+    ],
+    "concepts": [
+      "formed faith",
+      "unformed faith",
+      "charity",
+      "merit",
+      "connection of virtues",
+      "Durand"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1293-d1e589"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-d1e652": {
+    "summary": "Reply to the first doubt: Durand fails to distinguish intellectual virtue from virtue, even of the intellect. More is required for intellectual virtue; so it is freely granted that faith is not an intellectual virtue, since it gives no evidence in the speculative intellect in which it is. Yet it is a theological virtue of the intellect, placing it at the ultimate perfection it can have supernaturally in this life, because by its nature it determines the intellect infallibly to its supernatural true and good object and end, which is the ultimate of the power for this state. So faith is a virtue simpliciter, not in a broad sense.",
+    "claims": [
+      "Faith is not an intellectual virtue, because it gives no evidence.",
+      "Faith is a theological virtue of the intellect, placing it at its ultimate supernatural perfection in this life.",
+      "Faith by its nature determines the intellect infallibly to supernatural truth, and so is a virtue simpliciter."
+    ],
+    "concepts": [
+      "intellectual virtue",
+      "theological virtue",
+      "evidence",
+      "infallibility of faith",
+      "ultimate of a power",
+      "wayfarer"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1293-d1e589"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-d1e684": {
+    "summary": "Toward the second doubt: since unformed faith differs from formed neither in species nor in number, the distinction of non-virtue and virtue in it is not like that of a habit that is not a virtue from one that is (opinion from science), but like the same thing in and not in the state of virtue, the imperfect from itself perfect. Faith without charity is not in the state of virtue simpliciter; with charity it is. This is shown from the act: an act depending per se on two principles is perfect simpliciter only if both are perfect, and assenting to supernatural truth by believing depends on intellect and will; and from the subject: the per se subject of faith is the intellect as moved by the will, so the subject of perfect faith is the intellect as moved by a perfected will.",
+    "claims": [
+      "Unformed and formed faith are the same habit, differing as imperfect and perfect states of virtue.",
+      "An act depending per se on intellect and will is virtuous simpliciter only if both are perfect.",
+      "The subject of perfect faith is the intellect as moved by a will perfected by charity."
+    ],
+    "concepts": [
+      "formed faith",
+      "unformed faith",
+      "state of virtue",
+      "subject of faith",
+      "intellect and will",
+      "charity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1293-d1e613"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-d1e730": {
+    "summary": "Reply to Durand's first argument: believing from charity is intrinsically more perfect than believing without it. Charity adds nothing cognitive, but that does not prove the point, since believing is not an act of the intellect absolutely but of the intellect as moved by the will; so although, as regards the intellect, it is not more perfect simply, it is more perfect not accidentally, like an opinion in one who has charity, but per se, since it depends per se on the will. Though charity and its act are outside faith, what faith's act receives from charity's act constitutes it as a virtuous act, and what the subject receives constitutes it as subject of virtue simpliciter. Opinion differs, because good arises from an integral cause and opinion is not infallibly true, so it lacks more than the state of virtue.",
+    "claims": [
+      "Believing from charity is intrinsically and per se more perfect, because believing depends per se on the will.",
+      "What faith's act receives from charity constitutes it as a virtuous act.",
+      "A meritorious opinion is not a virtue, because opinion is not infallibly true."
+    ],
+    "concepts": [
+      "formed faith",
+      "charity",
+      "will in belief",
+      "virtuous act",
+      "opinion",
+      "merit"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1293-d1e613",
+        "TAcCaj-d1e1293-d1e684"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-d1e776": {
+    "summary": "Reply to the second: that faith's act does not intrinsically depend on charity is true absolutely, false as to perfect being: as temperance's act depends intrinsically on prudence for its perfect being, being an act of the concupiscible as subject to reason, so faith's act depends on charity for its perfect being simpliciter, being an act of the intellect as subject to the will. Mutual connection, which Durand invokes, is irrelevant: dependence is the cause, connection only accidental here.",
+    "claims": [
+      "Faith's act depends on charity for its perfect being as temperance's act depends on prudence.",
+      "Dependence, not mutual connection, explains why charity perfects faith."
+    ],
+    "concepts": [
+      "dependence of virtues",
+      "connection of virtues",
+      "prudence",
+      "temperance",
+      "charity",
+      "formed faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1293-d1e613",
+        "TAcCaj-d1e1293-d1e730"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-d1e809": {
+    "summary": "Qualification: unformed faith is a virtue secundum quid, always a principle of good acts within the range of the intellect since it is only of the true; but since it is not of the evident, it is not an intellectual virtue, but a theological virtue secundum quid; formed faith is one simpliciter.",
+    "claims": [
+      "Unformed faith is a theological virtue secundum quid, formed faith a virtue simpliciter.",
+      "Unformed faith is always of the true, but not of the evident."
+    ],
+    "concepts": [
+      "unformed faith",
+      "formed faith",
+      "theological virtue",
+      "intellectual virtue",
+      "evidence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1293-d1e730",
+        "TAcCaj-d1e1293-d1e776"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-d1e825": {
+    "summary": "Third doubt on a.5, from Scotus (III Sent. d.23): infused faith inclines no more against deception on the side of the habit than acquired faith, since not being deceived depends not on the habit but on whether the object is presented truly or falsely, as the habit of principles inclines naturally to the true and deception comes from objects falsely presented; both faiths incline naturally and give assent in the manner of nature.",
+    "claims": [
+      "Scotus holds that infused faith, like acquired faith, does not of itself exclude deception, which depends on how the object is presented."
+    ],
+    "concepts": [
+      "infused faith",
+      "acquired faith",
+      "deception",
+      "infallibility of faith",
+      "Scotus",
+      "habit of principles"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1293-Dd1e577"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-d1e854": {
+    "summary": "Cajetan replies 'not without astonishment at this man' that non-deception plainly belongs to the habit, as shown by the difference between intellectual habits that are virtues and those that are not: the former of themselves incline only to the true, to judging that what is, is, and cannot incline to the opposite; the latter are open to both, so are not virtues. True assent is from the merits of a habit inclining by its nature to such an act; deception, if it occurs, comes not from that habit nor from the object sufficiently presented, since the intellect can use the virtuous habit and not adhere to a false presentation, falsehood having no coercive force on the intellect as evident truth has. So infused faith inclines to supernatural truth undeceivably: assenting according to it we cannot be deceived. Part of the paragraph's text is out of order in the transcription.",
+    "claims": [
+      "Not being deceived belongs to a habit that is a virtue, which of itself inclines only to the true.",
+      "Falsehood has no coercive force on the intellect, unlike evident truth.",
+      "Infused faith inclines to supernatural truth so that assent according to it cannot be deceived."
+    ],
+    "concepts": [
+      "infallibility of faith",
+      "infused faith",
+      "intellectual virtue",
+      "deception",
+      "evidence",
+      "Scotus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1293-d1e825"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-Dd1e577": {
+    "summary": "Cajetan's commentary on a.5 (whether faith is a virtue), a key text for faith's status and certitude. Durand objects that faith is not a virtue strictly, the ultimate of a power, since it gives no evidence, the intellect's perfection; and that faith is no more a virtue with charity than without, since charity adds nothing cognitive, faith does not depend on charity, and faith and charity are not connected like prudence and moral virtue. Cajetan answers that faith is not an intellectual virtue, giving no evidence, but is a theological virtue of the intellect, placing it at the supernatural ultimate possible in this life by determining it infallibly to its supernatural true and good. Unformed and formed faith differ not as non-virtue habit from virtue (opinion and science) but as the same thing imperfect and perfect: the act of believing depends per se on intellect and will, and the subject is the intellect as moved by the will, so it is virtuous simpliciter only if both are perfect; what faith's act receives from charity constitutes it as virtuous, unlike a meritorious opinion. Dependence, not connection, is what matters (as temperance depends on prudence). Unformed faith is a virtue secundum quid, a theological, not intellectual, virtue. Against Scotus, who held that infused faith inclines no more than acquired faith against deception, he replies with astonishment that non-deception belongs to the habit: virtues incline only to the true, and falsehood has no coercive force on the intellect; so infused faith inclines to supernatural truth without possibility of deception.",
+    "claims": [
+      "Faith is not an intellectual virtue, since it gives no evidence, but a theological virtue of the intellect.",
+      "Faith puts the intellect at the supernatural ultimate possible in this life by determining it infallibly to supernatural truth.",
+      "Unformed and formed faith differ as the imperfect and perfect state of the same habit.",
+      "The act of believing is virtuous simpliciter only if both intellect and will are perfected.",
+      "What faith's act receives from charity is intrinsic to it as a virtuous act.",
+      "Unformed faith is a virtue secundum quid.",
+      "Infused faith of itself inclines to supernatural truth so that assent according to it cannot be deceived."
+    ],
+    "concepts": [
+      "virtue of faith",
+      "intellectual virtue",
+      "theological virtue",
+      "evidence",
+      "infallibility of faith",
+      "formed faith",
+      "unformed faith",
+      "charity",
+      "acquired faith",
+      "infused faith",
+      "Durand",
+      "Scotus"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1293-d1e582",
+        "TAcCaj-d1e1293-d1e589",
+        "TAcCaj-d1e1293-d1e613",
+        "TAcCaj-d1e1293-d1e652",
+        "TAcCaj-d1e1293-d1e684",
+        "TAcCaj-d1e1293-d1e730",
+        "TAcCaj-d1e1293-d1e776",
+        "TAcCaj-d1e1293-d1e809",
+        "TAcCaj-d1e1293-d1e825",
+        "TAcCaj-d1e1293-d1e854"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-d1e905": {
+    "summary": "Rubric 'Commentaria Cardinalis Caietani' that heads Cajetan's commentary on a.6. A title encoded as a paragraph, with no argument.",
+    "claims": [],
+    "concepts": [
+      "commentary"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1293-Hd1e903"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-d1e912": {
+    "summary": "On the title of a.6: the unity at issue is the per se and simple unity of a habit, that of the most specific species; generic unity is unity secundum quid, and numerical unity is accidental, through another, the subject.",
+    "claims": [
+      "The unity of faith in question is specific unity, not generic or numerical."
+    ],
+    "concepts": [
+      "unity of faith",
+      "specific unity",
+      "generic unity",
+      "numerical unity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1293-Dd1e900"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-d1e928": {
+    "summary": "Doubt from Scotus (III Sent. d.23) against the claim that infused faith has its unity from its first object, God: God does not move as object to knowing all credibles; and not all credibles are conceived in God as object so as to be deducible from him, though he contains all as their efficient cause.",
+    "claims": [
+      "Scotus denies that God as object unifies faith, since the credibles are neither moved to nor deducible from God as object."
+    ],
+    "concepts": [
+      "unity of faith",
+      "Scotus",
+      "God as object",
+      "deduction"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1293-d1e912"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-d1e952": {
+    "summary": "Reply: God moves objectively to believing all credibles, and all credibles are conceived in him as object ('you believe in God, believe also in me', John 14:1), since all things believed are reduced to God believed, who as believed moves to believing the rest as something of his (q.1 a.1). Nor must a unifying object contain all so that all may be deduced from it, since faith is not a deductive habit like science but a believing one. So God contains what is of faith not only as efficient cause but as object, which 'believed' signifies.",
+    "claims": [
+      "All things believed are reduced to God believed, who moves to believing the rest as something of his.",
+      "Faith is a believing, not a deductive, habit, so its object need not allow deduction."
+    ],
+    "concepts": [
+      "unity of faith",
+      "God as object",
+      "deduction",
+      "credere in Deum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1293-d1e928",
+        "TAcCaj-d1e1277-Dd1e103"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-Dd1e900": {
+    "summary": "Cajetan's commentary on a.6 (whether faith is one). The unity in question is per se and simpliciter, that of the most specific species, not generic or numerical. Against Scotus (III Sent. d.23), who denies that faith has its unity from God as first object because God does not move objectively to knowing all credibles and they cannot be deduced from him, Cajetan answers that all things believed are reduced to God believed, who as believed moves to believing the rest as something of his (John 14:1), and that a unifying object need not allow deduction, since faith is a believing, not a deductive, habit.",
+    "claims": [
+      "The unity of faith is specific unity.",
+      "Faith has its unity from God as believed object, to whom all credibles are reduced.",
+      "A unifying object of faith need not allow the credibles to be deduced from it, since faith is not deductive."
+    ],
+    "concepts": [
+      "unity of faith",
+      "specific unity",
+      "object of faith",
+      "God as object",
+      "deduction",
+      "Scotus"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1293-d1e905",
+        "TAcCaj-d1e1293-d1e912",
+        "TAcCaj-d1e1293-d1e928",
+        "TAcCaj-d1e1293-d1e952"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-d1e989": {
+    "summary": "Rubric 'Commentaria Cardinalis Caietani' that heads Cajetan's commentary on a.7. A title encoded as a paragraph, with no argument.",
+    "claims": [],
+    "concepts": [
+      "commentary"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1293-Hd1e987"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-d1e996": {
+    "summary": "On the title of a.7: 'among the virtues' covers only the theological and moral virtues under discussion; intellectual virtues such as science and art are not in question.",
+    "claims": [
+      "The question of faith's priority concerns only theological and moral virtues."
+    ],
+    "concepts": [
+      "order of virtues",
+      "intellectual virtue",
+      "moral virtue",
+      "theological virtue"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1293-Dd1e984"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-d1e1012": {
+    "summary": "Doubt about how the title fits the body: either the article concerns moral virtues as Christian or as human. If Christian, the second part, on virtues preceding faith, which makes one a Christian, is superfluous; if human, justice, temperance and the like can plainly precede faith directly.",
+    "claims": [],
+    "concepts": [
+      "order of virtues",
+      "Christian virtue",
+      "acquired virtue"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1293-d1e996"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-d1e1030": {
+    "summary": "Reply: the article concerns virtues simpliciter, dispositions of the perfect to what is absolutely best, God as object of heavenly beatitude, not virtues generically (I-II). Among these Aquinas rightly distinguishes that faith is per se prior, while some others, having the ratio of virtue imperfectly as disposing somehow to the absolutely best, precede accidentally by removing what hinders. So nothing is superfluous and the theological treatment of the virtues is formal.",
+    "claims": [
+      "Virtues simpliciter are dispositions to God as object of beatitude.",
+      "Faith is per se first among them; some imperfect virtues precede it accidentally by removing obstacles."
+    ],
+    "concepts": [
+      "virtues simpliciter",
+      "priority of faith",
+      "removing obstacles",
+      "beatitude"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1293-d1e1012"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-Dd1e984": {
+    "summary": "Cajetan's commentary on a.7 (whether faith is first among the virtues). 'Among the virtues' means only the theological and moral virtues, not intellectual ones like science and art. To the doubt whether the article means Christian or human moral virtues (in the first case the part on virtues preceding faith is superfluous, in the second justice and temperance can plainly precede faith), he answers that it concerns virtues simpliciter, dispositions of the perfect to the absolutely best, God as object of heavenly beatitude: faith is per se first, while some virtues, imperfectly having the ratio of virtue, precede accidentally by removing obstacles.",
+    "claims": [
+      "The article concerns virtues simpliciter, ordered to God as object of beatitude.",
+      "Faith is per se first among the virtues simpliciter.",
+      "Some virtues precede faith accidentally, by removing obstacles."
+    ],
+    "concepts": [
+      "order of virtues",
+      "priority of faith",
+      "virtues simpliciter",
+      "moral virtue",
+      "removing obstacles"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1293-d1e989",
+        "TAcCaj-d1e1293-d1e996",
+        "TAcCaj-d1e1293-d1e1012",
+        "TAcCaj-d1e1293-d1e1030"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-d1e1065": {
+    "summary": "Rubric 'Commentaria Cardinalis Caietani' that heads Cajetan's commentary on a.8. A title encoded as a paragraph, with no argument.",
+    "claims": [],
+    "concepts": [
+      "commentary"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1293-Hd1e1063"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-d1e1072": {
+    "summary": "Doubt from Durand (III Sent. d.24) against Aquinas's distinction between certitude in itself and to us, as applied: faith is more certain in itself than understanding, wisdom and science, these more certain to us. First argument: the distinction has place in objects (Metaph. II), not in habits and acts, for a habit is a disposition of the knower toward the object, so a habit or act is more certain only if through it the object is more certain to the knower, though it may be nobler by its object alone; the certitude of an act or habit is assessed by the mode it gives the knower, not by the object, as De anima's prologue distinguishes certitude from nobility of object, otherwise every nobler science would be more certain. The paragraph is partly garbled.",
+    "claims": [
+      "Durand argues that the distinction between certitude in itself and to us applies to objects, not to habits.",
+      "Durand argues that the certitude of a habit is measured by the mode it gives the knower, not by its object."
+    ],
+    "concepts": [
+      "certitude",
+      "certitude in itself",
+      "certitude to us",
+      "nobility of object",
+      "Durand"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1293-Dd1e1060"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-d1e1116": {
+    "summary": "Durand's second argument: the more certain is what is less mixed with doubt; but understanding and the like are less mixed with doubt; so they are more certain.",
+    "claims": [
+      "Durand argues that what is less mixed with doubt is more certain, so science is more certain than faith."
+    ],
+    "concepts": [
+      "certitude",
+      "doubt",
+      "Durand"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1293-d1e1072"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-d1e1123": {
+    "summary": "Durand's third argument: the knowledge of the blessed is more certain than our faith, not on the side of the object, which is the same, but on the side of the mode by which the intellect reaches God; so knowing God is more certain than believing God, contrary to the text.",
+    "claims": [
+      "Durand argues that the greater certitude of the blessed comes from the mode of knowing, so knowing God is more certain than believing."
+    ],
+    "concepts": [
+      "certitude",
+      "beatific vision",
+      "mode of knowing",
+      "Durand"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1293-d1e1072"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-d1e1135": {
+    "summary": "Reply: Durand would not understand Aquinas's terms and so errs at the foundation. Aquinas defined certitude in itself not by the object but by the cause, rightly, since for everything being more certain in itself comes from its cause: separate substances are most certain in themselves from their formal cause; habits and acts have certitude from their causes. Faith is more certain not by objective certitude but by the certitude of the medium that causes faith and its act (this last phrase stands displaced at the end of d1e1172), and man is much more certain of what he hears from God, who cannot be deceived, than of what he sees by his own reason, which can. The paragraph's text is interleaved in the transcription with Aquinas's ad 3.",
+    "claims": [
+      "Certitude in itself is measured by the cause, not by the object.",
+      "Faith is more certain in itself by the certitude of its medium, divine truth.",
+      "Man is more certain of what he hears from God than of what he sees by his own fallible reason."
+    ],
+    "concepts": [
+      "certitude in itself",
+      "cause of certitude",
+      "divine truth as medium",
+      "natural reason",
+      "testimony"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1293-d1e1072",
+        "TAcCaj-d1e1293-d1e1172"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-d1e1172": {
+    "summary": "Not Cajetan's commentary but Aquinas's own text, a.8 ad 3 (the only Aquinas lemma in these items), transcribed in the middle of the commentary: the perfection of understanding and science exceeds the knowledge of faith in greater manifestation but not in more certain adherence, because the certitude of understanding and science as gifts proceeds from the certitude of faith, as that of conclusions from principles; as intellectual virtues they rest on the natural light of reason, which falls short of the certitude of God's word on which faith rests. The paragraph ends with words that belong to Cajetan's preceding paragraph ('…is said in itself, but from the certitude of the medium which causes faith and its act'). A segmentation error.",
+    "claims": [
+      "Understanding and science exceed faith in manifestation but not in certainty of adherence.",
+      "The certitude of the gifts of understanding and science derives from the certitude of faith.",
+      "The natural light of reason falls short of the certitude of God's word."
+    ],
+    "concepts": [
+      "certitude",
+      "manifestation",
+      "adherence",
+      "gifts of the Holy Spirit",
+      "natural light",
+      "word of God"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1293-Dd1e1060",
+        "TAcCaj-d1e1293-d1e1135"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-d1e1205": {
+    "summary": "Reply to Durand's first argument: the distinction applies not only to objects but to habits and acts. Their certitude is sometimes assessed by the object, as art and prudence, about the contingent, are less certain than science and understanding, about the necessary; sometimes by the cause; and it need not always be assessed by the mode of knowing the knower actually has, by which certitude to us is assessed. So infused faith, by the merits of its medium, divine truth, is apt to certify more than natural light, though because of the excellence of the credibles we are not so certified. Through a more certain habit or act the object becomes more certain in the same way: in itself if in itself, to us if to us.",
+    "claims": [
+      "The certitude of habits is assessed sometimes by the object and sometimes by the cause.",
+      "The mode of knowing actually had measures certitude to us.",
+      "Infused faith by its medium, divine truth, is apt to certify more than natural light, though we are less certified because of the excellence of the credibles."
+    ],
+    "concepts": [
+      "certitude in itself",
+      "certitude to us",
+      "divine truth as medium",
+      "natural light",
+      "art",
+      "prudence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1293-d1e1072",
+        "TAcCaj-d1e1293-d1e1135"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-d1e1244": {
+    "summary": "Reply to the second argument, which Aquinas himself raises first: the answer is in the text: the more certain in itself is less mixed with doubt in itself, the more certain to us less mixed with doubt to us; and the more certain in itself can be more mixed with doubt to us, as happens with faith.",
+    "claims": [
+      "What is more certain in itself can be more mixed with doubt to us, as faith is."
+    ],
+    "concepts": [
+      "certitude",
+      "doubt",
+      "certitude in itself",
+      "certitude to us"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1293-d1e1116"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-d1e1260": {
+    "summary": "Reply to the third: knowing God is more certain than believing God, other things equal; but here they are not equal, since knowing God (in this life) is from natural light, believing God from divine truth as its proper medium; so believing God is more certain in itself than knowing God by metaphysical demonstrations. In heaven, knowing God is through the divine essence immediately, and so is most certain both in itself and to us.",
+    "claims": [
+      "Believing God is more certain in itself than knowing God by metaphysical demonstration.",
+      "The knowledge of God in heaven, through the divine essence, is most certain both in itself and to us."
+    ],
+    "concepts": [
+      "certitude",
+      "metaphysics",
+      "natural light",
+      "divine truth as medium",
+      "beatific vision"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1293-d1e1123"
+      ]
+    }
+  },
+  "TAcCaj-d1e1293-Dd1e1060": {
+    "summary": "Cajetan's commentary on a.8 (whether faith is more certain than science and the other intellectual virtues). Durand (III Sent. d.24) attacks Aquinas's distinction between certitude in itself (where faith is more certain than understanding, wisdom and science) and to us (where these are more certain): the distinction applies to objects, not habits, whose certitude is the mode they give the knower; the more certain is the less mixed with doubt; and the knowledge of the blessed is more certain than our faith not by the object but by the mode, so knowing God is more certain than believing. Cajetan replies that Durand misunderstood the terms: certitude in itself is measured by the cause, and habits and acts have certitude from their causes, sometimes from their objects (art and prudence are less certain than science), sometimes from their cause. Faith, resting on divine truth as its medium, is apt to certify more than natural light, though, owing to the excellence of the credibles, we are less certified; man is more certain of what he hears from God, who cannot be deceived, than of what he sees by his own fallible reason. More certain in itself can be more mixed with doubt to us. Knowing God is more certain than believing, other things equal, but here they are not equal: believing rests on divine truth, metaphysical knowledge on natural light; only heavenly knowledge through the divine essence is most certain both in itself and to us. A stray piece of Aquinas's ad 3 is transcribed in the middle of the commentary.",
+    "claims": [
+      "Certitude in itself is measured by the cause, certitude to us by the mode of knowing the knower actually has.",
+      "Faith, resting on divine truth as its medium, is more certain in itself than science and wisdom from natural light.",
+      "Because of the excellence of the credibles, faith is less certain to us.",
+      "Man is more certain of what he hears from God than of what he sees by his own reason.",
+      "What is more certain in itself can be more mixed with doubt to us.",
+      "Only the vision in heaven is most certain both in itself and to us."
+    ],
+    "concepts": [
+      "certitude",
+      "certitude in itself",
+      "certitude to us",
+      "divine truth as medium",
+      "natural light",
+      "doubt",
+      "beatific vision",
+      "metaphysics",
+      "Durand"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1293-d1e1065",
+        "TAcCaj-d1e1293-d1e1072",
+        "TAcCaj-d1e1293-d1e1116",
+        "TAcCaj-d1e1293-d1e1123",
+        "TAcCaj-d1e1293-d1e1135",
+        "TAcCaj-d1e1293-d1e1172",
+        "TAcCaj-d1e1293-d1e1205",
+        "TAcCaj-d1e1293-d1e1244",
+        "TAcCaj-d1e1293-d1e1260"
+      ]
+    }
+  }
+}

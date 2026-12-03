@@ -1,0 +1,86 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-02T19:25:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "268de27a1fef38c4ee33fe6e61981edeb1509a9a",
+    "generation_method": "hierarchical",
+    "description": "Thomas Cajetan, Commentary on Aquinas, Summa theologiae II-II q.7 (the effects of faith: fear and purification of heart): interpretation of TAcCaj-d1e1308. The TEI holds only Cajetan's commentary, not Aquinas's text."
+  },
+  "TAcCaj-d1e1308": {
+    "summary": "Cajetan's very brief commentary on ST II-II q.7, on the effects of faith (fear, purification of the heart). He finds no doubt in either article and, in a single note under the article 1 division, points out that a.1 explains the fear with which the blessed heavenly powers are said to tremble (from the vision of God's excellence and horror at being equal to him) and that in a.2 the purity faith brings is purity from fault. There is no separate division for article 2.",
+    "claims": [
+      "The 'trembling' of the blessed powers is reverential fear from seeing God's excellence.",
+      "The purity of heart that faith causes is purity from fault."
+    ],
+    "concepts": [
+      "effects of faith",
+      "fear",
+      "reverence",
+      "purity of heart",
+      "fault"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1308-Dd1e103"
+      ]
+    }
+  },
+  "TAcCaj-d1e1308-Dd1e103": {
+    "summary": "Commentary covering both articles of II-II q.7, though encoded under article 1: Cajetan says neither article raises a doubt and adds two brief notes, on the fear with which the blessed powers tremble (a.1) and on the purity of heart from faith as purity from fault (a.2).",
+    "claims": [
+      "The purity of heart caused by faith is purity from fault."
+    ],
+    "concepts": [
+      "fear",
+      "purity of heart",
+      "effects of faith"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1308-d1e108",
+        "TAcCaj-d1e1308-d1e115"
+      ]
+    }
+  },
+  "TAcCaj-d1e1308-d1e108": {
+    "summary": "Printed rubric 'Commentaria Cardinalis Caietani', marking where Cajetan's commentary on q.7 begins after Aquinas's text (not in this transcription). It is a heading encoded as a paragraph and has no argumentative content.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1308-Dd1e103"
+      ]
+    }
+  },
+  "TAcCaj-d1e1308-d1e115": {
+    "summary": "Cajetan states that neither article of q.7 raises a doubt. On a.1 he notes that it explains the fear with which the heavenly powers, though blessed, are said to tremble: from the vision of divine excellence and from shrinking from the evil of claiming equality with God. On a.2 he notes that the purity there discussed is only purity from fault, which is attributed to faith. The last sentence has OCR errors ('es qua' for 'de qua', 'dei' probably for 'fidei').",
+    "claims": [
+      "The blessed angels' trembling is a fear of reverence arising from seeing God's excellence.",
+      "Faith purifies the heart from fault."
+    ],
+    "concepts": [
+      "fear",
+      "reverence",
+      "angels",
+      "purity of heart",
+      "fault",
+      "effects of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1308"
+      ]
+    }
+  }
+}

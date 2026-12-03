@@ -1,0 +1,630 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-02T19:30:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "268de27a1fef38c4ee33fe6e61981edeb1509a9a",
+    "generation_method": "hierarchical",
+    "description": "Thomas Cajetan, Commentary on Aquinas, Summa theologiae II-II q.8 (the gift of understanding): interpretation of TAcCaj-d1e1313. The TEI holds only Cajetan's commentary, not Aquinas's text."
+  },
+  "TAcCaj-d1e1313": {
+    "summary": "Cajetan's commentary on ST II-II q.8, on the gift of understanding and its relation to faith. a.1: the six things under which understanding 'reads within' (accidents, words, figures, sensibles, effects, causes) cover everything hidden, including the four senses of Scripture. a.2: the distinction between what is of faith directly and what secondarily is within the material object of faith; some secondary matters (Christ's deeds as human, morals) can be perfectly understood; understanding of the things of faith is imperfect, but one can understand perfectly that nothing apparent contradicts faith, since truth does not contradict truth. a.3: the gift extends to both speculative and practical, confirming Cajetan's thesis that faith and theology are higher than practical and speculative. a.4: faith, even formed, does not by itself give the right practical estimation of God as end loved through charity; the gift adds it, because the light of faith participates the divine light imperfectly; all believers understand negatively (they doubt nothing contrary), not positively. a.5–6: faith reaches only assent; the gift is required for that estimation, though the judgement itself belongs to wisdom, knowledge or counsel; Aquinas retracts his I-II distinction of the gifts. a.7–8: faith does not universally precede understanding, meaning any perception the gift perfects, not the gift itself. The question sets out Cajetan's view of how the gifts complete faith in the graced believer.",
+    "claims": [
+      "Faith of itself reaches only assent; the gift of understanding adds penetration and, in the graced, right practical estimation of God as end.",
+      "Understanding of the things of faith in via is imperfect, but one can perfectly understand that nothing apparent contradicts faith.",
+      "Faith and theology are a higher habit than either practical or speculative knowledge.",
+      "Every believer understands negatively that nothing contradicts faith, since one who doubts in faith is an unbeliever."
+    ],
+    "concepts": [
+      "gift of understanding",
+      "faith",
+      "senses of Scripture",
+      "material object of faith",
+      "imperfect understanding",
+      "right estimation of the end",
+      "light of faith",
+      "wisdom",
+      "theology as practical and speculative"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1313-Dd1e103",
+        "TAcCaj-d1e1313-Dd1e160",
+        "TAcCaj-d1e1313-Dd1e304",
+        "TAcCaj-d1e1313-Dd1e345",
+        "TAcCaj-d1e1313-Dd1e533",
+        "TAcCaj-d1e1313-Dd1e582",
+        "TAcCaj-d1e1313-Dd1e646"
+      ]
+    }
+  },
+  "TAcCaj-d1e1313-Dd1e103": {
+    "summary": "Commentary on II-II q.8 a.1 (whether understanding is a gift of the Holy Spirit): Cajetan tells the reader to retain the six things in and under which the gift 'reads within' (accidents, words, figures or likenesses, sensibles, effects, causes), which together cover everything hidden that understanding can penetrate for faith, including the literal, moral, allegorical and anagogical senses of Scripture. The gift extends to all that wisdom, knowledge and counsel judge, and to all that faith assents to.",
+    "claims": [
+      "The gift of understanding extends to penetrating everything hidden that bears on faith."
+    ],
+    "concepts": [
+      "gift of understanding",
+      "intus legere",
+      "senses of Scripture"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1313-d1e108",
+        "TAcCaj-d1e1313-d1e115"
+      ]
+    }
+  },
+  "TAcCaj-d1e1313-d1e108": {
+    "summary": "Printed rubric 'Commentaria Cardinalis Caietani', marking where Cajetan's commentary on article 1 begins after Aquinas's text (which is not in this transcription). It is a heading encoded as a paragraph and has no argumentative content.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1313-Dd1e103"
+      ]
+    }
+  },
+  "TAcCaj-d1e1313-d1e115": {
+    "summary": "Note on a.1: retain the six things under which the gift of understanding reads within, which seem to comprehend all it can penetrate for faith, since whatever is hidden lies hidden in accidents, words, figures or likenesses, sensibles, effects or causes. Under accidents we grasp substances; under words the literal sense; under figures the moral, allegorical and anagogical senses (and the literal under parable); intelligibles from sensibles; effects in causes and conversely. Nothing is left out: the gift extends to penetrating all things, all that wisdom, knowledge and counsel judge or apply, and all that faith assents to.",
+    "claims": [
+      "Whatever is hidden lies in accidents, words, figures, sensibles, effects or causes, and the gift of understanding penetrates all of them.",
+      "The gift of understanding covers everything faith assents to and everything the other intellectual gifts judge."
+    ],
+    "concepts": [
+      "gift of understanding",
+      "intus legere",
+      "four senses of Scripture",
+      "penetration",
+      "sign and signified"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1313-Dd1e103"
+      ]
+    }
+  },
+  "TAcCaj-d1e1313-Dd1e160": {
+    "summary": "Commentary on II-II q.8 a.2 (whether understanding is compatible with faith), with three notes. The distinction between what falls under faith directly and secondarily is a division within the material object of faith, not between formal and material object. Some secondary matters can be understood perfectly: the apostles saw the crucified Jesus and his miracles, the Virgin knew she bore a child as a virgin, and morals are shown by natural reason, though as acts of the God-man they remain believed. Imperfect understanding concerns the things of faith, which are not seen; but regarding external things, we can understand perfectly that no apparent contrariety to faith is true, because truth does not contradict truth and every apparent contradiction comes from a false concept or can be dissolved by grasping the quiddity of the thing. One and the same understanding is imperfect of the things of faith and perfect of their non-contradiction by appearances.",
+    "claims": [
+      "The direct/secondary distinction divides the material object of faith.",
+      "Some things secondarily of faith can be perfectly understood, as human events or moral truths.",
+      "We can understand perfectly that no apparent argument against faith is true, since truth does not contradict truth."
+    ],
+    "concepts": [
+      "material object of faith",
+      "primary and secondary credibles",
+      "imperfect understanding",
+      "truth does not contradict truth",
+      "apologetics",
+      "quiddity"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1313-d1e165",
+        "TAcCaj-d1e1313-d1e172",
+        "TAcCaj-d1e1313-d1e192",
+        "TAcCaj-d1e1313-d1e242"
+      ]
+    }
+  },
+  "TAcCaj-d1e1313-d1e165": {
+    "summary": "Printed rubric 'Commentaria Cardinalis Caietani', marking where Cajetan's commentary on article 2 begins after Aquinas's text (which is not in this transcription). It is a heading encoded as a paragraph and has no argumentative content.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1313-Dd1e160"
+      ]
+    }
+  },
+  "TAcCaj-d1e1313-d1e172": {
+    "summary": "First note on a.2: the distinction made in the text 'on the side of faith' is not between the formal and material object of faith but a distinction within the material object: among the matters of faith some fall under it directly and per se, others secondarily as ordered to these.",
+    "claims": [
+      "The distinction between what is directly and secondarily of faith is a division within its material object."
+    ],
+    "concepts": [
+      "material object of faith",
+      "formal object of faith",
+      "primary and secondary credibles"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1313-Dd1e160"
+      ]
+    }
+  },
+  "TAcCaj-d1e1313-d1e192": {
+    "summary": "Second note: the text grants that some things secondarily of faith can be perfectly understood, in morals and in history: the apostles saw Jesus of Nazareth crucified and his miracles, the Virgin saw herself giving birth as a virgin, and the moral content of Scripture is shown by natural reason. These count as secondary insofar as they were acts of a man; as acts of the God-man they are not perfectly understood in via, and the Virgin and apostles held by faith that she bore God and that God was crucified. We are bound to believe both what they believed and what they saw. They are secondary because ordered to faith in the Trinity and the Incarnation.",
+    "claims": [
+      "Historical events of Christ's life, taken as human acts, could be seen and perfectly understood; as acts of the God-man they are believed.",
+      "Moral truths contained in Scripture are demonstrable by natural reason.",
+      "We must believe what the apostles saw as well as what they believed."
+    ],
+    "concepts": [
+      "primary and secondary credibles",
+      "historical faith",
+      "Incarnation",
+      "natural reason",
+      "morals",
+      "perfect understanding"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1313-d1e172"
+      ]
+    }
+  },
+  "TAcCaj-d1e1313-d1e242": {
+    "summary": "Third note: the 'imperfect' understanding in the text can refer to the things of faith or to external things. Of the things of faith it is imperfect, since it gives no vision of them, and this is what the text means. Of external things it is perfect: since the truth of what is knowable does not really contradict the truth of faith and is within reach of natural intellect, we can perfectly see that any apparent contradiction is not true, either because it comes from a false concept of creatures, whose falsity we can detect, or, if from a true concept, by grasping the quiddity of the knowable, since truth is not contrary to truth and the quiddity solves all difficulties. So we can see perfectly that nothing accessible outside faith blocks the credibility of the faith and that it gives no reason to abandon it. The same understanding is imperfect of the things of faith and perfect of their non-contradiction by appearances. The paragraph ends on a comma.",
+    "claims": [
+      "Understanding of the things of faith is imperfect because it gives no vision of them.",
+      "We can perfectly understand that every apparent contradiction of faith is false, since truth does not contradict truth.",
+      "Apparent conflicts arise from false concepts of creatures or are resolved by grasping their quiddity."
+    ],
+    "concepts": [
+      "imperfect understanding",
+      "truth does not contradict truth",
+      "credibility",
+      "apologetics",
+      "quiddity",
+      "natural reason"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1313-d1e172"
+      ]
+    }
+  },
+  "TAcCaj-d1e1313-Dd1e304": {
+    "summary": "Commentary on II-II q.8 a.3 (whether understanding is speculative or also practical): Cajetan urges close attention to the reason in ad 2, that a cognitive power is nobler the more it extends to, and notes that the text speaks literally of practical and speculative; this confirms what he said earlier (on ST I q.1 a.4), that faith and theology are a higher habit than either practical or speculative knowledge, as will be made clearer on the gift of wisdom.",
+    "claims": [
+      "Faith and theology are a habit higher than practical or speculative knowledge."
+    ],
+    "concepts": [
+      "theology as practical and speculative",
+      "gift of understanding",
+      "nobility of cognitive powers"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1313-d1e309",
+        "TAcCaj-d1e1313-d1e318"
+      ]
+    }
+  },
+  "TAcCaj-d1e1313-d1e309": {
+    "summary": "Printed rubric 'Commentaria Cardinalis Caietani', marking where Cajetan's commentary on article 3 begins after Aquinas's text (which is not in this transcription). It is a heading encoded as a paragraph and has no argumentative content.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1313-Dd1e304"
+      ]
+    }
+  },
+  "TAcCaj-d1e1313-d1e318": {
+    "summary": "Note on a.3: mark the doctrine and especially the reason at the end of ad 2, that a cognitive power is nobler the more things it extends to. The text speaks literally of practical and speculative, and this shows how rightly Cajetan said (on ST I q.1 a.4) that faith and theology are a higher habit than practical and speculative; this will be confirmed and expressed more clearly in the treatment of the gift of wisdom.",
+    "claims": [
+      "A cognitive power is nobler the more it extends to.",
+      "Faith and theology are a higher habit than the practical and the speculative, embracing both."
+    ],
+    "concepts": [
+      "theology as practical and speculative",
+      "faith and theology",
+      "nobility of habits",
+      "gift of wisdom"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1313-Dd1e304",
+        "TAcCaj-d1e51"
+      ]
+    }
+  },
+  "TAcCaj-d1e1313-Dd1e345": {
+    "summary": "Commentary on II-II q.8 a.4 (whether the gift of understanding is in all who have grace). First doubt: why is the gift needed, if faith gives the supernatural knowledge required for a right will? Cajetan answers that faith by itself does not suffice: the gift adds the right practical estimation of God as the end loved through charity; formed faith does this only through the gift, because the light of faith participates the divine light imperfectly and must be multiplied by another light, as is shown by the fact that formed and unformed faith differ only on the side of the will. Second doubt, on ad 2: how do all believers understand that the articles are to be believed and never departed from? Positive understanding, seeing that nothing apparent contradicts faith, is not common to all; but negative understanding, not understanding or doubting anything contrary, is, since one who doubts in faith is an unbeliever. Alternatively, Aquinas speaks of the act of the gift in those with formed faith only.",
+    "claims": [
+      "Faith, even formed, does not by itself yield right practical estimation of God as end; the gift of understanding adds it.",
+      "The light of faith is an imperfect participation of divine light and needs the further light of the gift.",
+      "Formed and unformed faith differ only on the side of the will.",
+      "Every believer understands negatively that nothing contradicts the faith; one who doubts in faith is an unbeliever."
+    ],
+    "concepts": [
+      "gift of understanding",
+      "formed faith",
+      "light of faith",
+      "right estimation of the end",
+      "positive and negative understanding",
+      "doubt in faith"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1313-d1e350",
+        "TAcCaj-d1e1313-d1e357",
+        "TAcCaj-d1e1313-d1e377",
+        "TAcCaj-d1e1313-d1e399",
+        "TAcCaj-d1e1313-d1e437",
+        "TAcCaj-d1e1313-d1e461",
+        "TAcCaj-d1e1313-d1e507"
+      ]
+    }
+  },
+  "TAcCaj-d1e1313-d1e350": {
+    "summary": "Printed rubric 'Commentaria Cardinalis Caietani', marking where Cajetan's commentary on article 4 begins after Aquinas's text (which is not in this transcription). It is a heading encoded as a paragraph and has no argumentative content.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1313-Dd1e345"
+      ]
+    }
+  },
+  "TAcCaj-d1e1313-d1e357": {
+    "summary": "Dubium on a.4: Aquinas argues that the gift of understanding is necessary in those who have grace because the intellect must have knowledge of supernatural truth. This seems worthless, since faith supplies the supernatural knowledge needed for a right will, and no other gift is needed.",
+    "claims": [
+      "(Objection) Faith alone provides the supernatural knowledge needed for a right will."
+    ],
+    "concepts": [
+      "gift of understanding",
+      "faith",
+      "supernatural knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1313-Dd1e345"
+      ]
+    }
+  },
+  "TAcCaj-d1e1313-d1e377": {
+    "summary": "Reply: rectitude of faith by itself does not suffice for a right will; what is required is rectitude of faith with the gift serving it. The gift adds right practical estimation of God as end loved through charity (as a.5 says). If one says formed faith does this, the answer is that formed faith does it not by itself immediately but through the gift of understanding.",
+    "claims": [
+      "The gift of understanding adds to faith the right practical estimation of God as end loved by charity.",
+      "Formed faith achieves that estimation only through the gift."
+    ],
+    "concepts": [
+      "gift of understanding",
+      "formed faith",
+      "right estimation of the end",
+      "practical knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1313-d1e357",
+        "TAcCaj-d1e1313-Dd1e533"
+      ]
+    }
+  },
+  "TAcCaj-d1e1313-d1e399": {
+    "summary": "Why formed faith does not suffice by itself: because the light of faith participates the divine light imperfectly. What is one in the higher is participated dividedly below, so if the light of faith is to produce right practical estimation in an intellect moved by a perfect will, it must be as it were multiplied by the light of the gift. A sign: formed faith differs from unformed not on the side of the intellect but of the will; since unformed faith lacks this estimation and the estimation belongs to the intellect, another light, the gift's, is fittingly added. ('lamen' is an OCR error for 'lumen'.)",
+    "claims": [
+      "The light of faith is an imperfect, divided participation of the divine light.",
+      "Formed and unformed faith differ only on the side of the will, so the intellectual perfection of right estimation must come from another light."
+    ],
+    "concepts": [
+      "light of faith",
+      "participation",
+      "formed faith",
+      "unformed faith",
+      "gift of understanding"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1313-d1e377"
+      ]
+    }
+  },
+  "TAcCaj-d1e1313-d1e437": {
+    "summary": "Second dubium (II.) on a.4 ad 2: how is it true that all who have faith understand that the articles are to be believed and that one must never deviate from them? Neither is understood by all the faithful, whether perfect or imperfect understanding (in the sense of a.2) is meant: not perfect, plainly; not imperfect either, since not all believers understand that external appearances do not contradict the faith, which is scarcely achieved even by theologians.",
+    "claims": [
+      "(Objection) Not all believers understand that nothing apparent contradicts faith."
+    ],
+    "concepts": [
+      "gift of understanding",
+      "imperfect understanding",
+      "simple faithful",
+      "theologians"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1313-Dd1e345",
+        "TAcCaj-d1e1313-Dd1e160"
+      ]
+    }
+  },
+  "TAcCaj-d1e1313-d1e461": {
+    "summary": "First reply: the text speaks of imperfect understanding, which is common to all believers if rightly interpreted. Understanding that appearances do not contradict faith happens positively, when the intellect penetrates the external term and sees no contrariety to faith (belonging to faith insofar as it uses the science of creatures and theology in its service, not common to all); or negatively, when, through absence of any obstacle, the intellect does not understand anything as contrary. The latter is common to every believer and attributed to faith, since by the gift of faith every believer neither understands nor even doubts anything contrary: one who doubts in faith is an unbeliever, not a believer.",
+    "claims": [
+      "Positive understanding that nothing contradicts faith belongs to theologians; negative understanding belongs to every believer.",
+      "One who doubts in faith is an unbeliever."
+    ],
+    "concepts": [
+      "positive and negative understanding",
+      "doubt in faith",
+      "simple faithful",
+      "theology in the service of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1313-d1e437"
+      ]
+    }
+  },
+  "TAcCaj-d1e1313-d1e507": {
+    "summary": "Second reply: Aquinas speaks of the understanding that is the act of the gift, consisting in right estimation of the end held through charity: as the graced person understands God as end and object of heavenly beatitude to be pursued, so he understands that what faith proposes is to be believed and not departed from (as Valerian, Cecilia's husband, said, 'nothing could be more truly believed'). This is not common to all believers but only to those with formed faith, of whom alone the article speaks.",
+    "claims": [
+      "The gift of understanding's act, right estimation of the end through charity, belongs only to those with formed faith."
+    ],
+    "concepts": [
+      "gift of understanding",
+      "formed faith",
+      "right estimation of the end",
+      "charity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1313-d1e437"
+      ]
+    }
+  },
+  "TAcCaj-d1e1313-Dd1e533": {
+    "summary": "Commentary on II-II q.8 a.5 (whether the gift of understanding is found in those without grace), on ad 3: how can faith 'import only assent' when it was said that faith makes one see the credibles under the common ratio of credibility? Cajetan answers that 'only' excludes not every other act but the further act at issue, right practical estimation of the last end, which every graced person has: faith reaches as far as assent and does not pass on to that estimation.",
+    "claims": [
+      "Faith reaches only to assent and not to right practical estimation of the last end."
+    ],
+    "concepts": [
+      "assent",
+      "credibility",
+      "right estimation of the end",
+      "gift of understanding"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1313-d1e538",
+        "TAcCaj-d1e1313-d1e545",
+        "TAcCaj-d1e1313-d1e561"
+      ]
+    }
+  },
+  "TAcCaj-d1e1313-d1e538": {
+    "summary": "Printed rubric 'Commentaria Cardinalis Caietani', marking where Cajetan's commentary on article 5 begins after Aquinas's text (which is not in this transcription). It is a heading encoded as a paragraph and has no argumentative content.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1313-Dd1e533"
+      ]
+    }
+  },
+  "TAcCaj-d1e1313-d1e545": {
+    "summary": "Dubium on a.5 ad 3, on the words 'faith imports only assent to what is proposed': it was said earlier that faith makes one see what is believed under the common ratio of credibility, so faith does more than assent. ('oclinh' is an OCR error for 'occurrit'.)",
+    "claims": [
+      "(Objection) Faith also makes one see the credibles as credible, so it is not only assent."
+    ],
+    "concepts": [
+      "assent",
+      "credibility",
+      "evident credibility"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1313-Dd1e533",
+        "TAcCaj-d1e1277"
+      ]
+    }
+  },
+  "TAcCaj-d1e1313-d1e561": {
+    "summary": "Reply: 'only' excludes not every other act but the further act in question, right practical estimation of the last end. Faith goes as far as assent alone and does not pass on to the right practical estimation of God that everyone in grace has. So the objection does not touch the text.",
+    "claims": [
+      "Faith extends to assent but not to the practical estimation of God as end that grace gives."
+    ],
+    "concepts": [
+      "assent",
+      "right estimation of the end",
+      "grace"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1313-d1e545"
+      ]
+    }
+  },
+  "TAcCaj-d1e1313-Dd1e582": {
+    "summary": "Commentary on II-II q.8 a.6 (whether the gift of understanding is distinct from the other gifts), taking aa.5 and 6 together. Doubt: a.5 denies the gift to those without grace because of right estimation of the last end, while a.6 assigns that estimation, a judgement, to wisdom. Cajetan answers that Aquinas did not call the estimation the act of understanding but said that without it the gift is not had: as to perception any judgement belongs to understanding, as to judging it belongs to wisdom, knowledge or counsel, as formed assent belongs to formed faith. He also notes that in a.6 Aquinas retracts his distinction of the gifts in I-II.",
+    "claims": [
+      "Every judgement belongs to understanding as to perception and to wisdom, knowledge or counsel as to judging.",
+      "In II-II q.8 a.6 Aquinas retracts his I-II distinction of the gifts."
+    ],
+    "concepts": [
+      "gift of understanding",
+      "gift of wisdom",
+      "judgement",
+      "perception",
+      "distinction of the gifts",
+      "retractation"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1313-d1e587",
+        "TAcCaj-d1e1313-d1e594",
+        "TAcCaj-d1e1313-d1e614",
+        "TAcCaj-d1e1313-d1e636"
+      ]
+    }
+  },
+  "TAcCaj-d1e1313-d1e587": {
+    "summary": "Printed rubric 'Commentaria Cardinalis Caietani', marking where Cajetan's commentary on article 6 begins after Aquinas's text (which is not in this transcription). It is a heading encoded as a paragraph and has no argumentative content.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1313-Dd1e582"
+      ]
+    }
+  },
+  "TAcCaj-d1e1313-d1e594": {
+    "summary": "Dubium on aa.5 and 6 together, which seem to conflict: in a.5 the gift of understanding is denied to those without grace on account of right estimation of the last end, while in a.6 that estimation is assigned not to understanding but to wisdom, since judgement about the highest cause belongs to wisdom, and estimation is a kind of judgement. ('lYogudibedn' is a garble, perhaps for 'repugnare videntur' or similar.)",
+    "claims": [
+      "(Objection) Right estimation of the end, being a judgement, belongs to wisdom, not understanding."
+    ],
+    "concepts": [
+      "gift of understanding",
+      "gift of wisdom",
+      "judgement",
+      "estimation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1313-Dd1e582",
+        "TAcCaj-d1e1313-Dd1e533"
+      ]
+    }
+  },
+  "TAcCaj-d1e1313-d1e614": {
+    "summary": "Reply: Aquinas did not say the estimation is the act of the gift of understanding, but that without it the gift is not had, which is true. That estimation and any other judgement belong to the gift of understanding as to perception, and to wisdom, knowledge or counsel as to judging, just as formed assent belongs to formed faith.",
+    "claims": [
+      "As to perception every judgement pertains to understanding; as to judging it pertains to wisdom, knowledge or counsel."
+    ],
+    "concepts": [
+      "perception",
+      "judgement",
+      "gift of understanding",
+      "gift of wisdom",
+      "formed faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1313-d1e594"
+      ]
+    }
+  },
+  "TAcCaj-d1e1313-d1e636": {
+    "summary": "Note on a.6: Aquinas here retracts his distinction of the gifts set out in I-II, as Cajetan also noted there.",
+    "claims": [
+      "Aquinas revised in II-II q.8 a.6 his I-II account of the distinction of the gifts."
+    ],
+    "concepts": [
+      "distinction of the gifts",
+      "retractation",
+      "development of Aquinas's thought"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1313-Dd1e582"
+      ]
+    }
+  },
+  "TAcCaj-d1e1313-Dd1e646": {
+    "summary": "Commentary covering II-II q.8 aa.7–8 (encoded under the article 8 division; there is no division for article 7): nothing needs writing except a warning to beginners about a.8 ad 2, 'faith cannot universally precede understanding'. If 'understanding' meant the gift, this would be an error, since faith precedes the gift by nature and sometimes in time, the gift being a perfection of understanding regarding the last end proper to those in grace. Aquinas means by 'understanding' every act of perception that the gift is apt to perfect, whether it precedes or follows the gift; hence 'universally'.",
+    "claims": [
+      "Faith precedes the gift of understanding by nature and sometimes in time.",
+      "Some understanding that the gift can perfect necessarily precedes faith."
+    ],
+    "concepts": [
+      "gift of understanding",
+      "order of faith and understanding",
+      "perception",
+      "beginners"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1313-d1e651",
+        "TAcCaj-d1e1313-d1e658"
+      ]
+    }
+  },
+  "TAcCaj-d1e1313-d1e651": {
+    "summary": "Printed rubric 'Commentaria Cardinalis Caietani', marking where Cajetan's commentary on articles 7 and 8 begins after Aquinas's text (which is not in this transcription). It is a heading encoded as a paragraph and has no argumentative content.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1313-Dd1e646"
+      ]
+    }
+  },
+  "TAcCaj-d1e1313-d1e658": {
+    "summary": "On aa.7 and 8 Cajetan has nothing to write except to warn beginners against an error from a.8 ad 2, 'faith cannot universally precede understanding'. Taken of the gift of understanding it would be false, since faith precedes the gift by nature and sometimes in time; the gift concerns not every act of understanding but its perfection, at least regarding the last end, which is proper to those in grace. Aquinas means by understanding every act of perceiving that the gift is apt to perfect, which is why he added 'universally': the gift is apt to perfect every intellectual perception bearing on faith, whether that perception precedes or follows the gift. A stray '|' appears in the text.",
+    "claims": [
+      "Faith precedes the gift of understanding by nature and sometimes in time.",
+      "The gift perfects every intellectual perception bearing on faith, whether prior or posterior to it."
+    ],
+    "concepts": [
+      "gift of understanding",
+      "priority of faith",
+      "perception",
+      "perfection of understanding"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1313-Dd1e646"
+      ]
+    }
+  }
+}

@@ -1,0 +1,537 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-02T20:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "268de27a1fef38c4ee33fe6e61981edeb1509a9a",
+    "generation_method": "hierarchical",
+    "description": "Thomas Cajetan, Commentaria in Summam theologiae II-II q.12 (de apostasia): interpretation of TAcCaj-d1e1334."
+  },
+  "TAcCaj-d1e1334": {
+    "summary": "Cajetan's commentary on ST II-II q.12 (apostasy). In a.1 he narrows apostasy to criminal retreat from faith, sacred orders or religious profession: abandoning tonsure or minor orders is at most venial, and is not apostasy; a religious who leaves without intending to abandon religion is a fugitive, while one who intends to abandon it is an apostate even in habit; passing to a laxer order is not apostasy. Outward idolatry from fear is a mortal sin against the confession of faith, though not against faith. In a.2 he separates the theologian's question (apostasy deserves loss of dominion) from the canonist's (any excommunication carries that penalty), and requires a judge's declaration before subjects are released from an apostate prince, rejecting the canonists' exception for notorious facts, since private persons should not act where public authority still tolerates. The TEI gives only Cajetan's commentary, not Aquinas's text.",
+    "claims": [
+      "Apostasy is a criminal retreat from faith, sacred orders or religious profession, requiring the intention to abandon.",
+      "External acts of unbelief from fear sin against the confession of faith.",
+      "Loss of dominion by an apostate prince requires a judicial declaration before subjects are released."
+    ],
+    "concepts": [
+      "apostasy",
+      "religious life",
+      "clerical state",
+      "confession of faith",
+      "dominion",
+      "excommunication",
+      "declaratory sentence"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1334-Dd1e103",
+        "TAcCaj-d1e1334-Dd1e468"
+      ]
+    }
+  },
+  "TAcCaj-d1e1334-Dd1e103": {
+    "summary": "Cajetan's commentary on q.12 a.1 (apostasy). He first denies that leaving the clerical state after tonsure or minor orders is apostasy: of the three clerical debts, renouncing the status of minister is mortal (contempt of sacrament or sacramental), but ceasing to exercise the orders without contempt is not damnable, and laying aside habit and tonsure, a matter of positive law without precept or vow, is at most venial, since such clerics may lawfully marry. Apostasy requires criminal (mortal) retreat and concerns only sacred orders and religious profession. He then refines apostasy from religion: transferring to a laxer order is not apostasy, and a religious who leaves without intending to abandon religion is a fugitive, not an apostate, while one who intends to abandon it is an apostate even in habit. Finally, signs of unbelief made from fear, like Marcellinus's incense, are mortal sins against the confession of faith, though not against faith itself.",
+    "claims": [
+      "Leaving minor orders or tonsure is not apostasy; apostasy from orders concerns sacred orders and religious profession.",
+      "Apostasy requires a criminal retreat and the intention to abandon the state.",
+      "Transferring to a laxer order is not apostasy.",
+      "External idolatry from fear is a mortal sin against the confession of faith, not against faith."
+    ],
+    "concepts": [
+      "apostasy",
+      "clerical state",
+      "religious life",
+      "confession of faith",
+      "fear",
+      "intention"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1334-d1e108",
+        "TAcCaj-d1e1334-d1e115",
+        "TAcCaj-d1e1334-d1e144",
+        "TAcCaj-d1e1334-d1e179",
+        "TAcCaj-d1e1334-d1e204",
+        "TAcCaj-d1e1334-d1e215",
+        "TAcCaj-d1e1334-d1e278",
+        "TAcCaj-d1e1334-d1e313",
+        "TAcCaj-d1e1334-d1e326",
+        "TAcCaj-d1e1334-d1e335",
+        "TAcCaj-d1e1334-d1e362",
+        "TAcCaj-d1e1334-d1e425"
+      ]
+    }
+  },
+  "TAcCaj-d1e1334-d1e108": {
+    "summary": "Rubric printed as running text ('Commentaria Cardinalis Caietani') marking the start of Cajetan's commentary on ST II-II q.12 a.1 (whether apostasy pertains to unbelief). A heading encoded as a paragraph; it carries no argument.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1334-Hd1e106"
+      ]
+    }
+  },
+  "TAcCaj-d1e1334-d1e115": {
+    "summary": "Cajetan raises a doubt about apostasy from orders: does someone in minor orders or with only the first tonsure sin by abandoning the clerical state? Three arguments say yes: every apostasy is a sin (the text) and indeed mortal, given Prov. 6 'an apostate is a useless man'; he goes against the 'Dominus pars hereditatis meae' he professed at tonsure; and many authorities are cited for it.",
+    "claims": [
+      "Arguments are proposed that leaving the clerical state after tonsure or minor orders is a mortal sin of apostasy."
+    ],
+    "concepts": [
+      "apostasy from orders",
+      "minor orders",
+      "tonsure",
+      "clerical state"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1334-Dd1e103"
+      ]
+    }
+  },
+  "TAcCaj-d1e1334-d1e144": {
+    "summary": "Begins the solution: abandoning the state and exercise of the clerical or minor orders is a retreat from a good that was supererogatory before tonsure but owed after it, since the one called into the Lord's lot becomes a debtor as God's minister. Such retreat is not good or indifferent in kind but 'ill-sounding': not intrinsically evil like a lie, which no necessity can license, but evil taken by itself while capable of being made honest by some circumstance, as when the peace of a kingdom required a cleric to marry twice (bigamy).",
+    "claims": [
+      "After tonsure or minor orders, persevering in the clerical state is owed, not merely supererogatory.",
+      "Leaving the clerical state is evil taken by itself but not intrinsically evil, and can become licit by necessity."
+    ],
+    "concepts": [
+      "clerical state",
+      "debt",
+      "supererogation",
+      "intrinsically evil acts",
+      "circumstances"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1334-d1e115"
+      ]
+    }
+  },
+  "TAcCaj-d1e1334-d1e179": {
+    "summary": "Since the nature of a sin follows the kind of debt violated, Cajetan distinguishes three debts of such clerics: to be ministers of God, to exercise their ministries, and to bear the signs of ministry (habit and tonsure). Withdrawing from the first is mortal sin, since they were consecrated to it by the sacrament of orders or quasi-consecrated by the sacramental of tonsure, and retreat from it can only come from contempt of the sacrament or sacramental, neither of which is repeated.",
+    "claims": [
+      "The gravity of the sin of leaving the clerical state depends on which debt is violated.",
+      "Clerics owe ministry, its exercise, and the signs of ministry.",
+      "Renouncing the status of God's minister is mortal sin, implying contempt of the sacrament or sacramental."
+    ],
+    "concepts": [
+      "clerical obligations",
+      "sacrament of orders",
+      "tonsure as sacramental",
+      "contempt",
+      "mortal sin"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1334-d1e144"
+      ]
+    }
+  },
+  "TAcCaj-d1e1334-d1e204": {
+    "summary": "Withdrawing from the second debt (exercise of ministry) without contempt is not damnable, as daily experience shows: many such clerics never exercise their acts without remorse or reproach of conscience.",
+    "claims": [
+      "Not exercising minor orders, without contempt, is not mortal sin."
+    ],
+    "concepts": [
+      "exercise of ministry",
+      "contempt",
+      "conscience"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1334-d1e179"
+      ]
+    }
+  },
+  "TAcCaj-d1e1334-d1e215": {
+    "summary": "Withdrawing from the third debt (habit and tonsure) is not mortal, since this obligation is of positive law, confirmed by neither precept nor vow, nor punished. Cajetan argues from the decretals: such clerics may lawfully marry and even keep clerical privilege if they wear habit and tonsure; marriage puts them in a state where they serve God less fully and must engage in secular business, which would bring the tonsure into disrepute; hence the law does not compel clerics in minor orders who do not wish to remain clerics to keep habit and tonsure. Though it might seem not even venial, given that marriage is licit, he judges that laying aside habit and tonsure, like involvement in secular affairs, is allowed by the indulgence under which venial sins are permitted.",
+    "claims": [
+      "The obligation to wear clerical habit and tonsure is of positive law, without precept, vow or penalty.",
+      "Clerics in minor orders may lawfully marry, and the law does not compel them to keep habit and tonsure.",
+      "Laying aside habit and tonsure is at most venial, permitted by indulgence."
+    ],
+    "concepts": [
+      "clerical habit",
+      "tonsure",
+      "positive law",
+      "clerical marriage",
+      "venial sin",
+      "canon law"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1334-d1e179"
+      ]
+    }
+  },
+  "TAcCaj-d1e1334-d1e278": {
+    "summary": "Reply to the first argument: such retreat is not apostasy, since apostasy requires a criminal retreat, which this is not, lacking mortal sin. Aquinas, though listing clericature among the ways of union with God, names as species of apostasy only religion and sacred order, implying that apostates are only those who abandon sacred orders or religious profession. Confirmed by the decretals on apostates, which attach crime, infamy and coercive punishment to apostasy, none of which apply here.",
+    "claims": [
+      "Apostasy requires a criminal retreat, involving mortal sin.",
+      "Abandoning minor orders or tonsure is not apostasy.",
+      "Apostasy from orders concerns sacred (major) orders and religious profession."
+    ],
+    "concepts": [
+      "apostasy",
+      "sacred orders",
+      "religious profession",
+      "crime",
+      "canon law"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1334-d1e115",
+        "TAcCaj-d1e1334-d1e215"
+      ]
+    }
+  },
+  "TAcCaj-d1e1334-d1e313": {
+    "summary": "Reply to the second argument: one who leaves the clerical state does not pursue the Lord's lot he began and so sins venially, but not mortally, since he is bound to persevere by neither precept nor vow.",
+    "claims": [
+      "Leaving the clerical state after tonsure is venial, not mortal, sin, since no precept or vow binds."
+    ],
+    "concepts": [
+      "venial sin",
+      "precept",
+      "vow",
+      "clerical state"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1334-d1e115"
+      ]
+    }
+  },
+  "TAcCaj-d1e1334-d1e326": {
+    "summary": "Reply to the third argument: Cajetan knows no authentic authority for the contrary, and Richard (of Middleton), who is cited on Sent. IV d.24, does not in fact say it.",
+    "claims": [
+      "No authentic authority holds that leaving minor orders is mortal sin.",
+      "The citation of Richard of Middleton for that view is mistaken."
+    ],
+    "concepts": [
+      "authority",
+      "citation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1334-d1e115"
+      ]
+    }
+  },
+  "TAcCaj-d1e1334-d1e335": {
+    "summary": "A further note on a.1: since apostasy from religion is retreat from religion as such, and leaving religion differs from leaving this religion, one who passes from his order into a laxer one is not an apostate and does not incur the penalties against apostates. If, however, he passes without licence from a mendicant order to a monastic one (except the Carthusians), he is excommunicated, not for apostasy, but for the transfer itself, under Martin IV's statute.",
+    "claims": [
+      "Transferring to a laxer religious order is not apostasy from religion.",
+      "Unlicensed transfer from a mendicant to a monastic order (except the Carthusians) incurs excommunication under Martin IV's statute, not as apostasy."
+    ],
+    "concepts": [
+      "apostasy from religion",
+      "religious transfer",
+      "mendicant orders",
+      "excommunication"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1334-Dd1e103"
+      ]
+    }
+  },
+  "TAcCaj-d1e1334-d1e362": {
+    "summary": "Doubt: is a religious who leaves without his superior's permission and without placing himself under another obedience properly an apostate, as Innocent seems to hold? Cajetan distinguishes. If he leaves (even keeping the habit) with the intention of no longer being a religious, he is a true apostate, and wearing the habit does not excuse him from apostasy or its censures. If he leaves or wanders not intending to abandon religion but because of a superior's rigor or a desire to wander, he is a fugitive and vagabond, not an apostate, since apostasy consists in retreat from religion and requires consent to it; he sins by disobedience and rebellion, like one who stays in the cloister but refuses to obey. Innocent's view holds in the first case, which Cajetan thinks is all he meant.",
+    "claims": [
+      "A religious who leaves intending to abandon religious life is an apostate, even if he keeps the habit.",
+      "A religious who leaves without intending to abandon religion is a fugitive, not an apostate.",
+      "Apostasy requires consent to retreat from religion; mere disobedience is not apostasy."
+    ],
+    "concepts": [
+      "apostasy from religion",
+      "fugitive religious",
+      "intention",
+      "obedience",
+      "religious habit"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1334-d1e335"
+      ]
+    }
+  },
+  "TAcCaj-d1e1334-d1e425": {
+    "summary": "On the reply to the second objection: an exterior act is called faithful or unfaithful only by denomination from the interior act, as a sign of health is called healthy. Whoever performs signs of unbelief out of fear, as Pope Marcellinus is said to have offered incense to idols, sins mortally even if the fear would move the most constant man, since no fear excuses from what is evil in itself, like sacrifice to idols. Such a person does not sin by interior unbelief but by exterior unbelief, opposed not to faith but to the confession of faith; he is not a heretic or idolater in mind but is an idolater by exterior act and subject to divine and human law against idolaters, though the law should be applied more mildly because of the fear.",
+    "claims": [
+      "Exterior acts are called faithful or unfaithful by denomination from interior acts.",
+      "Performing signs of unbelief out of fear is mortal sin, since fear does not excuse intrinsically evil acts.",
+      "Such an act is opposed to the confession of faith, not to faith itself.",
+      "One who sacrifices to idols from fear is an idolater by exterior act and subject to the law against idolaters, though to be treated more mildly."
+    ],
+    "concepts": [
+      "exterior act",
+      "confession of faith",
+      "fear",
+      "idolatry",
+      "intrinsically evil acts",
+      "Marcellinus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1334-Dd1e103"
+      ]
+    }
+  },
+  "TAcCaj-d1e1334-Dd1e468": {
+    "summary": "Cajetan's commentary on q.12 a.2 (whether an apostate prince loses dominion). He distinguishes the crime, which the theologian treats, from the Church's sentence, which the canonist treats: apostasy of itself deserves loss of dominion, since one who breaks faith with God loses others' fidelity, but in canon law the same penalty follows any excommunication. On whether subjects are released before a declaration, he holds that a judge's declaration of the crime or excommunication is required and suffices. Against Panormitanus he rejects the exception for notorious facts: a declaration gives authoritative, not only clear, manifestation, so with a notorious heretical prince subjects may but are not bound to act while the Church tolerates him, and the continuance of the censure must be notorious.",
+    "claims": [
+      "Apostasy of itself merits loss of dominion, though canon law attaches the same penalty to any excommunication.",
+      "Subjects are released from an apostate prince only after a judge's declaration of the crime or excommunication.",
+      "Notoriety equals a declaration in clarity, not authority; private persons are not bound to act before the Church does."
+    ],
+    "concepts": [
+      "dominion",
+      "apostasy",
+      "excommunication",
+      "declaratory sentence",
+      "notoriety",
+      "heretical prince",
+      "theology and canon law"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1334-d1e473",
+        "TAcCaj-d1e1334-d1e480",
+        "TAcCaj-d1e1334-d1e515",
+        "TAcCaj-d1e1334-d1e561",
+        "TAcCaj-d1e1334-d1e584",
+        "TAcCaj-d1e1334-d1e593",
+        "TAcCaj-d1e1334-d1e613",
+        "TAcCaj-d1e1334-d1e644",
+        "TAcCaj-d1e1334-d1e668",
+        "TAcCaj-d1e1334-d1e710"
+      ]
+    }
+  },
+  "TAcCaj-d1e1334-d1e473": {
+    "summary": "Rubric printed as running text ('Commentaria Cardinalis Caietani') marking the start of Cajetan's commentary on ST II-II q.12 a.2 (whether a prince loses dominion over subjects through apostasy). A heading encoded as a paragraph; it carries no argument.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1334-Hd1e471"
+      ]
+    }
+  },
+  "TAcCaj-d1e1334-d1e480": {
+    "summary": "Doubt on a.2: is dominion lost through excommunication for any just cause, or only through excommunication for apostasy from the faith? For the first: the canons Nos sanctorum (cited by Aquinas) and Iuratos say absolutely that excommunication releases from the oath of fealty until the lord makes satisfaction, and canonists even ask whether it releases from repaying a loan. For the second: Aquinas seems to say something special of apostasy, holding in the reply to the third objection that apostasy differs from other crimes.",
+    "claims": [
+      "Canon law says excommunication as such releases subjects from fealty.",
+      "Aquinas seems to treat apostasy as a special case for the loss of dominion."
+    ],
+    "concepts": [
+      "dominion",
+      "excommunication",
+      "oath of fealty",
+      "apostasy",
+      "canon law"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1334-Dd1e468"
+      ]
+    }
+  },
+  "TAcCaj-d1e1334-d1e515": {
+    "summary": "Reply: two things are involved, the crime and the Church's sentence. The theologian treats the crime directly and the sentence only secondarily, so Aquinas's special claim concerns the demerit of the crime: apostasy from faith deserves this penalty in its own right, since it separates wholly from God and equity requires that one who breaks faith with God should lose the fidelity of others. That does not mean the penalty is incurred for apostasy alone, and an argument from authority is not valid negatively. On the side of the Church's sentence, since the canons impose the same penalty on all excommunicated persons for any cause, there is nothing special in apostasy.",
+    "claims": [
+      "The theologian treats the demerit of the crime directly, the Church's sentence secondarily.",
+      "Apostasy of itself deserves loss of dominion, since breaking faith with God merits losing others' fidelity.",
+      "The Church may impose the same penalty for other crimes, and in fact does so for any excommunication.",
+      "An argument from authority is not valid negatively."
+    ],
+    "concepts": [
+      "dominion",
+      "apostasy",
+      "demerit",
+      "ecclesiastical sentence",
+      "theology and canon law"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1334-d1e480"
+      ]
+    }
+  },
+  "TAcCaj-d1e1334-d1e561": {
+    "summary": "On the text's words that once someone is denounced by sentence as excommunicated for apostasy his subjects are ipso facto released from dominion and oath, Cajetan raises two doubts: whether denunciation is required for the subjects' release; and if so, whether a denunciation of the penalty itself (loss of dominion and the right to fealty) is needed, or whether a denunciation of the censure (that he is excommunicated) suffices.",
+    "claims": [
+      "Whether a judicial denunciation is required, and of what, before subjects are released from an apostate prince's dominion is open."
+    ],
+    "concepts": [
+      "denunciation",
+      "excommunication",
+      "dominion",
+      "oath of fealty"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1334-d1e480"
+      ]
+    }
+  },
+  "TAcCaj-d1e1334-d1e584": {
+    "summary": "The reason for each doubt comes from the text: it mentions denunciation (for the first) and only denunciation of the censure (for the second).",
+    "claims": [],
+    "concepts": [
+      "denunciation",
+      "censure"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1334-d1e561"
+      ]
+    }
+  },
+  "TAcCaj-d1e1334-d1e593": {
+    "summary": "Argument on the other side: either a declaration is required for incurring penalties fixed by law latae sententiae or not. If not, no denunciation need be awaited, and anyone who knows the prince did something for which he remains excommunicated is released; if so, a declaration of excommunication is not enough, but a declaration that he has incurred the consequent penalties is required. The paragraph ends on a comma.",
+    "claims": [
+      "If a declaration is not needed, private knowledge suffices for release; if it is needed, the penalty itself must be declared."
+    ],
+    "concepts": [
+      "declaratory sentence",
+      "latae sententiae penalties",
+      "dominion"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1334-d1e561"
+      ]
+    }
+  },
+  "TAcCaj-d1e1334-d1e613": {
+    "summary": "Solution, offered though the question belongs to canonists, to instruct the simple and spare timorous consciences: since as a rule penalties other than ecclesiastical censures require a judge's declaration for their execution (c. Cum secundum, de haereticis in VI), and a judge's sentence on the crime suffices, it must be held that a declaration or denunciation is required, and that a declaration of the crime or of the excommunication to which the law attaches the penalty suffices, because the accessory is understood as declared in its principal.",
+    "claims": [
+      "A judge's declaration is required before subjects are released from an excommunicated prince's dominion.",
+      "A declaration of the crime or excommunication suffices, since the attached penalty is declared with it as accessory."
+    ],
+    "concepts": [
+      "declaratory sentence",
+      "dominion",
+      "ecclesiastical penalties",
+      "scruples",
+      "canon law"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1334-d1e561",
+        "TAcCaj-d1e1334-d1e593"
+      ]
+    }
+  },
+  "TAcCaj-d1e1334-d1e644": {
+    "summary": "Cajetan said 'as a rule' because Panormitanus excepts the case of a notorious fact, where no declaration is needed, and Felinus supports this. Cajetan finds the exception dangerous: as long as the judge tolerates a notorious fact, private persons are implicitly to tolerate it too, and it would be a perverse order if private persons had to do what the superior fears to attempt, as would happen if, with a prince notoriously heretical, the Church kept silent while wanting subjects to disobey him.",
+    "claims": [
+      "The canonists' exception for notorious facts is dangerous.",
+      "Private persons should not act against a prince where the Church's authority tolerates him."
+    ],
+    "concepts": [
+      "notoriety",
+      "declaratory sentence",
+      "heretical prince",
+      "public authority",
+      "obedience"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1334-d1e613"
+      ]
+    }
+  },
+  "TAcCaj-d1e1334-d1e668": {
+    "summary": "Further: a declaratory sentence is required not only because of uncertainty of fact or law (otherwise evident but non-notorious facts would need no declaration, which is false) but for authoritative manifestation, so that what public authority began by law it completes by a judge. Either a declaratory sentence is required, or notoriety is equivalent to it; the latter is true for clarity of knowledge but not, Cajetan believes, for authority. He distinguishes 'can' and 'must': when a fact is so notorious that no evasion is possible, execution may be carried out, but subjects are not bound to it as long as the judge tolerates, so that notoriety has the effect of a declaratory sentence as to manifestation but not as to authority.",
+    "claims": [
+      "A declaratory sentence is needed for authoritative manifestation, not only to remove uncertainty.",
+      "Notoriety equals a declaratory sentence in clarity but not in authority.",
+      "With an evident notorious fact, subjects may execute the penalty but are not bound to while the judge tolerates."
+    ],
+    "concepts": [
+      "declaratory sentence",
+      "notoriety",
+      "public authority",
+      "execution of penalties"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1334-d1e644",
+        "TAcCaj-d1e1334-d1e613"
+      ]
+    }
+  },
+  "TAcCaj-d1e1334-d1e710": {
+    "summary": "Final note: for this penalty the continuance of the censure must be notorious, since the text says the release lasts 'as long as he is excommunicated'. The lemma quotation is garbled in the transcription ('usque ad Rete « hs quandiu excommunicatus est').",
+    "claims": [
+      "The release of subjects requires notorious continuance of the excommunication."
+    ],
+    "concepts": [
+      "excommunication",
+      "notoriety",
+      "dominion"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1334-d1e668"
+      ]
+    }
+  }
+}

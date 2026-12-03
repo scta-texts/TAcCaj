@@ -1,0 +1,3590 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-02T23:19:49Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "268de27a1fef38c4ee33fe6e61981edeb1509a9a",
+    "generation_method": "hierarchical",
+    "description": "Interpretation of Thomas Cajetan's commentary on Aquinas, Summa theologiae I q.1 (sacra doctrina), aa.1-10. The transcription (Leonine edition, Rome 1888, vol. 4) contains only Cajetan's commentary, not Aquinas's text: each paragraph is Cajetan commenting, with Aquinas's title, conclusions and arguments ('littera') reported in Cajetan's own words."
+  },
+  "TAcCaj-d1e51-d1e106": {
+    "summary": "Rubric 'Commentaria Cardinalis Caietani' opening Cajetan's commentary on article 1 (whether, besides the philosophical disciplines, another doctrine is necessary). It is a heading of the printed edition, not an argument, encoded as a paragraph; Aquinas's article text itself is not transcribed.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e101",
+        "TAcCaj-d1e51-Hd1e104"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e113": {
+    "summary": "Cajetan's notes on the terms of Aquinas's title. 'Necessary' is taken as necessary for an end, not absolutely. 'Physical disciplines' means not natural philosophy as one science (objectively) but every knowledge acquirable by the natural light of the agent intellect (effectively), as opposed to the supernatural. The title deliberately says 'another doctrine', not 'science', 'opinion' or 'faith': a point Cajetan says will matter in the doubt that follows.",
+    "claims": [
+      "'Necessary' in the title means necessary for an end (V Metaph.).",
+      "'Physical disciplines' are all knowledges acquirable by the light of the agent intellect, opposed to the supernatural.",
+      "Aquinas says 'doctrine' rather than science, opinion or faith on purpose."
+    ],
+    "concepts": [
+      "necessity for an end",
+      "physical disciplines",
+      "natural light of the agent intellect",
+      "natural vs supernatural",
+      "doctrina"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e101",
+        "TAcCaj-d1e51-d1e214",
+        "TAcCaj-d1e51-d1e253"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e148": {
+    "summary": "Cajetan states the two conclusions of Aquinas's body of the article: a doctrine received by revelation is necessary for human salvation about the many things that exceed human reason; and it is necessary also about those things concerning God that natural reason can investigate. The paragraph is badly garbled by OCR ('humanam o. esse', 'esse dini', 'Woestgari' for 'humanam salutem esse', 'esse instrui', 'investigari').",
+    "claims": [
+      "Revelation is necessary for salvation regarding truths exceeding reason.",
+      "Revelation is necessary also regarding truths about God that reason can reach."
+    ],
+    "concepts": [
+      "revelation",
+      "salvation",
+      "truths exceeding reason",
+      "naturally knowable truths about God"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e101"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e166": {
+    "summary": "Before proving the conclusions, Cajetan grounds their distinctness and sufficiency in two distinctions. From Contra Gentiles I: knowable things about God are either demonstrable (God is one, immortal) or knowable only by revelation (Trinity, promised beatitude, Incarnation, Redemption); the first conclusion concerns the latter, the second the former. From V Metaphysics: the necessary for an end is necessary for being or for well-being; the first conclusion uses the first sense, the second the second.",
+    "claims": [
+      "Truths about God divide into demonstrable truths and truths knowable only by revelation.",
+      "The first conclusion concerns revealed-only truths and necessity for being; the second concerns demonstrable truths and necessity for well-being."
+    ],
+    "concepts": [
+      "demonstrabilia",
+      "revelabilia",
+      "necessity ad esse vs ad bene esse",
+      "Trinity",
+      "Incarnation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e101",
+        "TAcCaj-d1e51-d1e148"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e198": {
+    "summary": "Cajetan casts the proof of the first conclusion as a syllogism: whoever is ordered to God as an end unknown to natural reason, yet to be reached by his own intention and action, needs a supernatural teaching to know that end and direct his acts to it; man is such; so man needs revealed doctrine. The minor is proved from Isaiah 64 ('eye has not seen').",
+    "claims": [
+      "A being ordered to an end unknown by natural reason but to be attained by its own action needs supernatural instruction.",
+      "Man is ordered to God as such an end."
+    ],
+    "concepts": [
+      "supernatural end",
+      "revealed doctrine",
+      "ordering of action to the end"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e101",
+        "TAcCaj-d1e51-d1e148"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e214": {
+    "summary": "Cajetan raises the first doubt: what does 'sacred doctrine' mean here, faith or theology? If faith, the same question would be asked twice (II-II q.2 a.3 asks whether believing something supernatural is necessary for salvation), and 'sacred doctrine' would be equivocal between this article and the following ones, which clearly do not mean faith. If theology, it would follow that faith without theology does not suffice for salvation, which is false, since man can direct his intentions to the supernatural end through faith alone.",
+    "claims": [
+      "If 'sacred doctrine' meant faith, Aquinas would ask the same question twice and use the term equivocally across q.1.",
+      "If it meant theology as opposed to faith, faith without theology would not suffice for salvation, which is false."
+    ],
+    "concepts": [
+      "sacra doctrina",
+      "faith",
+      "theology",
+      "sufficiency of faith for salvation",
+      "equivocation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e101",
+        "TAcCaj-d1e51-d1e253"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e253": {
+    "summary": "Cajetan's solution: 'sacred doctrine' here means neither faith as distinguished from theology nor theology as distinguished from faith, but knowledge revealed by God, formally or virtually, under the aspect of teaching and discipline, abstracting from the aspects of 'believed' and 'known'. The knowledge needed for salvation, as received from God teaching (John 6:45, 'everyone who has heard from the Father and learned comes to me'), is doctrine; so in an article asking about revealed doctrine beyond the philosophical disciplines one must not descend to any of these determinations.",
+    "claims": [
+      "Sacred doctrine in a.1 is revealed knowledge as teaching, abstracting from belief and science.",
+      "It abstracts also from being revealed formally (in itself) or virtually (in its principles)."
+    ],
+    "concepts": [
+      "sacra doctrina as disciplina",
+      "revealed knowledge",
+      "formal vs virtual revelation",
+      "abstraction from creditum and scitum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e101",
+        "TAcCaj-d1e51-d1e214",
+        "TAcCaj-d1e51-d1e113"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e290": {
+    "summary": "Cajetan draws the consequences of his solution. Here the question is about doctrine, in II-II about believing, so nothing is asked twice; and 'sacred doctrine' is univocal between a.1 and a.2. What is shown necessary is theology as abstracting from faith and science, not theology as opposed to faith. 'Faith suffices, so theology is not required' fails: theology in this sense is included in faith as animal in man; and, following Augustine (De Trinitate XIV), this knowledge not only nourishes and defends faith but begets it, since faith, though infused as an inclination, comes from hearing (Rom 10) as to its content. So every adult believer who believes explicitly is not a theologian simply, but shares in theology in a qualified way, as to its principles.",
+    "claims": [
+      "Sacred doctrine is used univocally in aa.1 and 2.",
+      "Theology in this broad sense is included in faith, as animal in man.",
+      "Theology (Augustine) begets, nourishes, defends and strengthens faith, since faith comes from hearing as to what is believed.",
+      "A believer is not a theologian simply but participates in theology secundum quid, as to its principles."
+    ],
+    "concepts": [
+      "faith ex auditu",
+      "theology begetting faith",
+      "participation in theology",
+      "univocity of sacra doctrina",
+      "infused inclination to believe"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e101",
+        "TAcCaj-d1e51-d1e214",
+        "TAcCaj-d1e51-d1e253"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e336": {
+    "summary": "On the first conclusion's ground, Cajetan notes that Scotus (Ordinatio prol. q.1) agrees with the conclusion and the argument but not with the reason why the end is naturally hidden. For Cajetan (and Thomas) the end is hidden because it is supernatural: however perfectly the soul's nature were known, it would never be known under the aspect by which it is ordered to that end, which lies beyond the range of nature. Scotus holds the end is natural to the soul, though attained supernaturally, and hidden only because in this life the soul is not known to us under the special aspect by which it is ordered to it.",
+    "claims": [
+      "Thomists: the ultimate end is naturally unknown because it is supernatural.",
+      "Scotus: the end is natural to the soul though supernaturally attained, and unknown because the soul is not known to us in this life under the relevant aspect."
+    ],
+    "concepts": [
+      "supernatural end",
+      "natural desire",
+      "Scotus",
+      "knowledge of the soul pro statu isto"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e101",
+        "TAcCaj-d1e51-d1e198"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e369": {
+    "summary": "Cajetan reports Scotus's three proofs that the end is natural: from Augustine (De praedestinatione sanctorum: to be able to have faith and charity belongs to the nature of men, to have them to the grace of the faithful); from natural appetite (man naturally desires the end called supernatural); and from the nature of potency: a potency compared to its act is natural, violent or neutral, and supernaturality concerns only the agent that impresses an act, not the relation of potency to act; since the soul inclines to every perfection, above all the fruition of God, it is naturally ordered to the vision of God.",
+    "claims": [
+      "Scotus argues the beatific end is natural from Augustine, from natural appetite, and from the division of potencies into natural, violent and neutral.",
+      "For Scotus supernaturality lies only in the relation to the agent, not of potency to act."
+    ],
+    "concepts": [
+      "natural end",
+      "natural appetite for beatitude",
+      "natural, violent, neutral potency",
+      "supernaturality",
+      "vision of God"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e101",
+        "TAcCaj-d1e51-d1e336"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e422": {
+    "summary": "Cajetan's basis for answering Scotus: in us a potency is natural, violent or obediential, both relative to act and to agent; there is no neutral potency in nature (artefacts aside), as a separate question on neutral potency will show. Obediential potency is a thing's aptitude for whatever God ordains to be done in it, and by it the soul is in potency to the promised beatitude and the supernatural end.",
+    "claims": [
+      "Potency is natural, violent or obediential; there is no neutral potency in natural things.",
+      "The soul is in obediential potency to the supernatural end."
+    ],
+    "concepts": [
+      "obediential potency",
+      "neutral potency",
+      "supernatural end",
+      "potency to act and to agent"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e101",
+        "TAcCaj-d1e51-d1e369"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e446": {
+    "summary": "Cajetan answers Scotus's three proofs. Augustine said the ability to have faith belongs to the nature of men, not that it is natural: the first names the subject of the potency, the second its mode; obediential potency to faith and charity is in human nature because it is intellectual, not in a lion. The second argument's antecedent (man naturally desires the supernatural end) is denied. In the third, the neutral member and the negative part are denied: supernaturality also appears comparing potency to act, since some acts, like grace and glory, are supernatural by their genus.",
+    "claims": [
+      "'Naturae hominum' names the subject of the potency, not its natural mode.",
+      "Man does not naturally desire the supernatural end.",
+      "Some acts (grace, glory) are supernatural in kind, so supernaturality exists in the relation of potency to act."
+    ],
+    "concepts": [
+      "obediential potency",
+      "natural desire",
+      "grace and glory",
+      "naturae vs naturalis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e101",
+        "TAcCaj-d1e51-d1e369",
+        "TAcCaj-d1e51-d1e422"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e483": {
+    "summary": "Proof of the second conclusion: the teaching by which men come more commonly, quickly and safely to knowledge of demonstrable divine truths is necessary; revealed teaching is such (as Contra Gentiles I.4 argues at length). The paragraph then runs straight into section XII on the reply to the second objection (the TEI merges two numbered sections): the objection was that every being is knowable by the philosophical disciplines, since only the true is known and the true is convertible with being, so nothing is left for revealed doctrine.",
+    "claims": [
+      "Revelation is needed even for demonstrable truths so they reach more people, sooner and without error.",
+      "The second objection: all being is knowable by philosophy, so revealed doctrine is unnecessary."
+    ],
+    "concepts": [
+      "necessity ad bene esse",
+      "demonstrable truths about God",
+      "convertibility of being and truth"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e101",
+        "TAcCaj-d1e51-d1e148",
+        "TAcCaj-d1e51-d1e166",
+        "TAcCaj-d1e51-d1e514"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e514": {
+    "summary": "Cajetan says the objection's antecedent can be answered by two distinctions: every being is knowable by philosophy as to what can be abstracted from sensibles, not as to everything knowable in it; or every being is knowable by philosophy insofar as it can be lit up by the agent intellect, not in every way. Aquinas chose the second reply, to solve the objection from what is proper to the article, the light of revelation, and because the first was already given in the body.",
+    "claims": [
+      "All beings are philosophically knowable only as abstractable from sense, or only as illumined by the agent intellect.",
+      "Aquinas uses the second answer, from the diverse light of knowing."
+    ],
+    "concepts": [
+      "ratio cognoscibilis",
+      "light of revelation",
+      "abstraction from sensibles",
+      "agent intellect"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e101",
+        "TAcCaj-d1e51-d1e483"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e549": {
+    "summary": "Scotus objects to Aquinas's reply to the second objection: it shows only that the same things are known by theology and by the sciences in different ways, as astronomy and physics both know the earth is round. That saves the distinction of theology from the sciences, not its necessity, since a conclusion known by one science makes the other unnecessary for it.",
+    "claims": [
+      "Scotus: diversity of mode of knowing proves only distinction, not necessity, of theology."
+    ],
+    "concepts": [
+      "necessity of theology",
+      "diversity of modes of knowing",
+      "astronomy and physics example"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e101",
+        "TAcCaj-d1e51-d1e514"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e580": {
+    "summary": "Cajetan replies that a diversity in the mode of knowing, i.e. in the formal aspect of the object, brings with it diversity of the things knowable: always if the aspect is adequate (though some conclusions may coincide), at least in many truths if inadequate (see a.3). So by speaking of a different ratio cognoscibilis Aquinas implicitly asserted that there are other things knowable, as he had explicitly in the first conclusion; Scotus's antecedent is denied.",
+    "claims": [
+      "A diversity of the formal object as known entails diversity of knowable truths.",
+      "Aquinas's reply implicitly includes a diversity of things knowable."
+    ],
+    "concepts": [
+      "ratio formalis obiecti",
+      "modus sciendi",
+      "diversity of knowables",
+      "formal object"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e101",
+        "TAcCaj-d1e51-d1e549",
+        "TAcCaj-d1e51-Dd1e1509"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e614": {
+    "summary": "On the astronomy example: examples need not match in all respects, but following it, astronomy coincides with physics in some conclusion by another light, not in all; likewise theology, by another light, considers both the same truths as other sciences and other truths about the same things. Like astronomy, it is therefore not only distinct but necessary.",
+    "claims": [
+      "Theology, by its own light, considers some truths of the sciences and other truths besides, so it is both distinct and necessary."
+    ],
+    "concepts": [
+      "light of a science",
+      "necessity of theology",
+      "coincidence of conclusions"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e101",
+        "TAcCaj-d1e51-d1e549",
+        "TAcCaj-d1e51-d1e580"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-Dd1e101": {
+    "summary": "Cajetan's commentary on ST I q.1 a.1 (whether another doctrine besides the philosophical disciplines is necessary). After glossing the title and stating Aquinas's two conclusions (revelation is necessary for truths beyond reason, and useful-necessary for demonstrable truths about God), Cajetan settles what 'sacred doctrine' means: neither faith nor theology as opposed to each other, but revealed knowledge as teaching, abstracting from belief and science; theology so taken is included in faith and begets it, and the believer shares in theology secundum quid. Against Scotus he defends that the ultimate end is naturally hidden because supernatural, with the soul in obediential (not natural or neutral) potency to it. He then defends Aquinas's reply to the second objection against Scotus: a diverse light of knowing entails diverse knowables, so theology is necessary as well as distinct.",
+    "claims": [
+      "Sacred doctrine in a.1 is revealed knowledge as teaching, abstracting from faith and science.",
+      "Theology so taken is contained in faith and begets it; every believer partakes in theology secundum quid.",
+      "The ultimate end is supernatural; the soul is in obediential potency to it, against Scotus.",
+      "Diversity of formal object as known entails diversity of knowables, so theology is necessary, not merely distinct."
+    ],
+    "concepts": [
+      "sacra doctrina",
+      "faith and theology",
+      "supernatural end",
+      "obediential potency",
+      "formal object",
+      "necessity of revelation"
+    ],
+    "_metadata": {
+      "level": "article",
+      "input_ids": [
+        "TAcCaj-d1e51-d1e106",
+        "TAcCaj-d1e51-d1e113",
+        "TAcCaj-d1e51-d1e148",
+        "TAcCaj-d1e51-d1e166",
+        "TAcCaj-d1e51-d1e198",
+        "TAcCaj-d1e51-d1e214",
+        "TAcCaj-d1e51-d1e253",
+        "TAcCaj-d1e51-d1e290",
+        "TAcCaj-d1e51-d1e336",
+        "TAcCaj-d1e51-d1e369",
+        "TAcCaj-d1e51-d1e422",
+        "TAcCaj-d1e51-d1e446",
+        "TAcCaj-d1e51-d1e483",
+        "TAcCaj-d1e51-d1e514",
+        "TAcCaj-d1e51-d1e549",
+        "TAcCaj-d1e51-d1e580",
+        "TAcCaj-d1e51-d1e614"
+      ],
+      "generation_method": "descendant_summaries"
+    }
+  },
+  "TAcCaj-d1e51-d1e646": {
+    "summary": "Rubric 'Commentaria Cardinalis Caietani' opening the commentary on article 2 (whether sacred doctrine is a science). A heading of the printed edition encoded as a paragraph; Aquinas's text is not transcribed.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e641",
+        "TAcCaj-d1e51-Hd1e644"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e653": {
+    "summary": "Cajetan fixes the terms of the title. 'Science' is taken properly, as the intellectual virtue of VI Ethics: a habit of conclusions acquirable by demonstration from principles. Since subjects are such as their predicates allow, 'sacred doctrine' here means revealed doctrine as regards its conclusions, not the whole (principles are not objects of science), though taken absolutely as in a.1 with a relation to conclusions added. The question is whether sacred doctrine, shown necessary, has the character of science in its conclusions or only of opinion.",
+    "claims": [
+      "Science here means the demonstrative habit of conclusions (VI Ethics).",
+      "The question concerns sacred doctrine as to its conclusions, not its principles."
+    ],
+    "concepts": [
+      "scientia proprie dicta",
+      "habit of conclusions",
+      "demonstration",
+      "sacra doctrina quoad conclusiones"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e641",
+        "TAcCaj-d1e51-d1e253"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e695": {
+    "summary": "Cajetan divides the body of the article: after the affirmative conclusion it gives one distinction, then qualifies the conclusion, then draws a corollary.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e641",
+        "TAcCaj-d1e51-d1e704",
+        "TAcCaj-d1e51-d1e873",
+        "TAcCaj-d1e51-d1e891"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e704": {
+    "summary": "The distinction from Posterior Analytics I: a science is either subalternating or subalternated. The subalternating science proceeds from self-evident propositions; the subalternated from principles known not by themselves but by the light of the higher science, as music from arithmetic and perspective from geometry.",
+    "claims": [
+      "Subalternating sciences proceed from self-evident principles; subalternated ones from principles known by a higher science."
+    ],
+    "concepts": [
+      "subalternation",
+      "subalternating science",
+      "subalternated science",
+      "per se nota"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e641",
+        "TAcCaj-d1e51-d1e695"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e718": {
+    "summary": "Cajetan argues that the difference Aquinas gives between subalternating and subalternated science flows from the very nature of science and is the essential difference from which all difficulties must be solved. It belongs to science as such to have conclusions visible in something else, the principles; neither kind sees its conclusions in themselves. The subalternating science sees them in its principles immediately, the subalternated one mediately, through the habit of the higher science. Other conditions (that one gives the quia and the other the propter quid, or that the subject adds an accidental difference) are consequent or belong to certain subalternations, not to subalternation as such.",
+    "claims": [
+      "Science as such has conclusions visible in principles, not in themselves.",
+      "The essential difference: subalternating science sees conclusions in self-evident principles immediately, the subalternated mediately through the higher habit.",
+      "Quia/propter quid and the accidental difference of subject are consequent conditions, not essential to subalternation."
+    ],
+    "concepts": [
+      "evidence in alio",
+      "subalternation",
+      "habitus principiorum",
+      "quia vs propter quid",
+      "essential vs consequent conditions"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e641",
+        "TAcCaj-d1e51-d1e704"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e775": {
+    "summary": "From this Cajetan draws six corollaries. (1) Every science is science by its continuation with a higher habit, since only thus does it have evidence of conclusions; demonstration is what continues. (2) A subalternated science is science by continuation or continuability with the higher science. (3) The per se habit of the subalternated science's proximate principles is the subalternating science. (4) The two are not opposed by object or subject but by the condition of the middle term. (5) So they can coexist in the same subject. (6) The proximate principles of the subalternated science can be held by two habits, the higher science and faith (as the letter puts faith in the corollary and higher light in the distinction): the higher science per se, faith per accidens, by reason of the subject, as in a perspectivist who is not a geometer.",
+    "claims": [
+      "Every science is science by continuation with a higher habit.",
+      "A subalternated science is science by continuability with the higher science.",
+      "The per se habit of its principles is the higher science; faith is their habit only per accidens.",
+      "Subalternating and subalternated science can coexist in one subject."
+    ],
+    "concepts": [
+      "continuatio",
+      "continuability",
+      "per se vs per accidens habit",
+      "faith as habit of principles",
+      "compossibility"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e641",
+        "TAcCaj-d1e51-d1e718",
+        "TAcCaj-d1e51-d1e891"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e840": {
+    "summary": "Cajetan adds that in the essential condition of subalternation two things concur: the lack of evidence of the principles in themselves, together with their evidence in another; and the mediation of proximate principles that causes that lack. The first is formal and always required, the second material. If the inevidence-with-visibility-in-another could exist without mediation, there would still be subalternation. Hence subalternated principles need not have a propter quid; it suffices that they be inevident in themselves and visible in another.",
+    "claims": [
+      "The formal element of subalternation is inevidence in itself with evidence in another; mediation of principles is material.",
+      "Subalternated principles need not have a propter quid."
+    ],
+    "concepts": [
+      "formal vs material condition",
+      "inevidence",
+      "subalternation without discourse",
+      "propter quid"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e641",
+        "TAcCaj-d1e51-d1e718"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e873": {
+    "summary": "Cajetan states Aquinas's qualified conclusion: sacred doctrine is a science subalternated to the science of God and the blessed. Proof: a habit acquired from principles known by the light of God's and the blessed's science is a science subalternated to it; sacred doctrine is such.",
+    "claims": [
+      "Sacred doctrine is a science subalternated to the science of God and the blessed."
+    ],
+    "concepts": [
+      "subalternation of theology",
+      "scientia Dei et beatorum",
+      "theology as science"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e641",
+        "TAcCaj-d1e51-d1e695"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e891": {
+    "summary": "The corollary: sacred doctrine believes the principles revealed to it by God, as music believes the principles handed to it by the arithmetician.",
+    "claims": [
+      "Sacred doctrine believes its principles, revealed by God, as a subalternated art believes those of the higher art."
+    ],
+    "concepts": [
+      "belief in principles",
+      "subalternated art",
+      "revelation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e641",
+        "TAcCaj-d1e51-d1e873"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e902": {
+    "summary": "Cajetan begins the disputed part: the conclusion has two parts, that theology is a science and that it is subalternated to God's science. Against the first, Durandus, Aureoli and Gregory of Rimini (reported by Capreolus) argue from the conditions of science in Posterior Analytics I and Ethics VI: from the object (science is of necessary things, theology of contingents like Incarnation and predestination); from principles (science proceeds from self-evident principles, and the habit of principles is higher than that of conclusions); from certitude (the knower knows that he knows; science is an intellectual virtue; and if theology knows only on the supposition that the articles are true, it is, says Aureoli, a science of inferences, not of things); from the mode (Scotus: Scripture is not taught syllogistically, and we assent to everything equally, not to one because of another); and from the subject (Scotus: faith and science cannot coexist).",
+    "claims": [
+      "Objections against theology as science come from its contingent object, its non-evident principles, its lack of certitude, its non-syllogistic mode and the incompatibility of faith and science.",
+      "Aureoli: a conditional theology is only a science of consequences, not of things."
+    ],
+    "concepts": [
+      "theology as science",
+      "contingency",
+      "certitude",
+      "Aureoli",
+      "Durandus",
+      "Gregory of Rimini",
+      "Scotus",
+      "faith and science incompatible"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e641",
+        "TAcCaj-d1e51-d1e873"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e964": {
+    "summary": "Against the second part (subalternation) objections attack two things: that our theology differs from the theology of God and the blessed; and that, whatever the distinction, it meets the conditions of subalternation.",
+    "claims": [],
+    "concepts": [
+      "subalternation",
+      "theology of the blessed"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e641",
+        "TAcCaj-d1e51-d1e873",
+        "TAcCaj-d1e51-d1e980",
+        "TAcCaj-d1e51-d1e1004"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e980": {
+    "summary": "Against the first point, Scotus argues: God's science can only be formally one, since deity is one formal aspect, so none is subalternated to it; and of the same truths there cannot be both a subalternating and a subalternated science, since one begins where the other ends, and these are about the same truths. Aureoli puts the same point as: the subject of a subalternated science adds to that of the subalternating; our theology's subject adds nothing.",
+    "claims": [
+      "Scotus: deity is one formal aspect, so the science of God is one and nothing is subalternated to it.",
+      "Scotus: two sciences of the same truths cannot be related by subalternation.",
+      "Aureoli: the subalternated subject must add something, and ours adds nothing."
+    ],
+    "concepts": [
+      "unity of the science of God",
+      "deitas",
+      "subalternation conditions",
+      "Scotus",
+      "Aureoli"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e641",
+        "TAcCaj-d1e51-d1e964"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e1004": {
+    "summary": "Against the second point, Scotus argues: a subalternated science depends causally on the higher, but our theology does not depend on the science of the blessed, which is neither its object, power, subject nor light; and subalternating and subalternated sciences coexist in one subject, but these cannot, or the same man would be both wayfarer and comprehensor.",
+    "claims": [
+      "Scotus: our theology does not depend causally on the theology of the blessed.",
+      "Scotus: the two theologies cannot coexist in one subject."
+    ],
+    "concepts": [
+      "causal dependence",
+      "viator and comprehensor",
+      "compossibility"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e641",
+        "TAcCaj-d1e51-d1e964",
+        "TAcCaj-d1e51-d1e775"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e1026": {
+    "summary": "Durandus's further objection: the subalternating science gives the propter quid, the subalternated the quia; but theological truths have no propter quid, or if they do (Christ was incarnated for our salvation), we and the blessed give the same one.",
+    "claims": [
+      "Durandus: theology lacks the quia/propter quid relation to the science of the blessed."
+    ],
+    "concepts": [
+      "quia vs propter quid",
+      "Durandus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e641",
+        "TAcCaj-d1e51-d1e964"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e1042": {
+    "summary": "Cajetan's first preliminary: our theology can be considered in itself or as it is in us wayfarers. In itself it is beyond doubt a science subalternated to the blessed science as to evidence, since it proceeds from principles evident in themselves by the light of the blessed; the first group of objections only show it is not science in us, the second that it is not wholly subalternated. As it is in us, the difficulties arise, and some read Aquinas as holding it a science only equivocally and subalternated only secundum quid.",
+    "claims": [
+      "Theology in itself is a science subalternated to the blessed science as to evidence.",
+      "The objections concern theology as it is in wayfarers.",
+      "Some read Aquinas as making wayfarer theology a science only equivocally and subalternated only in a qualified sense."
+    ],
+    "concepts": [
+      "theology secundum se vs in nobis",
+      "viatores",
+      "subalternation quoad evidentiam"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e641",
+        "TAcCaj-d1e51-d1e902",
+        "TAcCaj-d1e51-d1e964"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e1084": {
+    "summary": "Cajetan interprets Aquinas differently, chiefly on the second point. On the first, both can be said of our theology in wayfarers: it is not science (lacking the perfect character of science, since one who cannot resolve into evident principles does not truly know); and it is imperfect science, imperfect science being still within science. The letter affirms the second, and to avoid misunderstanding answered with a qualification: Aquinas proved not that it is a science but that it is a subalternated science, the qualification indicating its imperfection in this state.",
+    "claims": [
+      "Wayfarer theology is not perfect science, since it cannot resolve into evident principles.",
+      "It is imperfect science, which is still science; Aquinas's qualified answer signals this."
+    ],
+    "concepts": [
+      "imperfect science",
+      "resolution into evident principles",
+      "theology in via"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e641",
+        "TAcCaj-d1e51-d1e1042"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e1124": {
+    "summary": "On the second point Cajetan holds that the letter means subalternation simply, both because the distinction preceding the conclusion is of subalternation simply and because subalternation as to evidence arises from the nature of science. So our theology in itself is truly science and simply subalternated; in us wayfarers it is science imperfectly but subalternated simply.",
+    "claims": [
+      "Our theology in itself is science simply and simply subalternated.",
+      "In wayfarers it is imperfect science but still simply subalternated."
+    ],
+    "concepts": [
+      "subalternation simpliciter",
+      "imperfect science",
+      "theology in via"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e641",
+        "TAcCaj-d1e51-d1e1084",
+        "TAcCaj-d1e51-d1e718"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e1144": {
+    "summary": "A warning to novices: do not confuse theology in itself (the science deity is apt to produce, which God has of himself) with our theology in itself. 'Our' theology, if 'our' means human nature, divides into that of the blessed and of wayfarers; if it means wayfarers, as here, it can be taken in itself or as in us. Aquinas's letter supports this: the corollary speaks of our theology as in us, who believe the principles; the conclusion speaks of it in itself, as arising from principles known by the higher light.",
+    "claims": [
+      "Theology in itself (God's) differs from our theology in itself.",
+      "Aquinas's conclusion concerns our theology in itself, the corollary our theology as in believers."
+    ],
+    "concepts": [
+      "theologia secundum se",
+      "theologia nostra",
+      "theology of the blessed vs wayfarers"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e641",
+        "TAcCaj-d1e51-d1e873",
+        "TAcCaj-d1e51-d1e891",
+        "TAcCaj-d1e51-d1e1042"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e1181": {
+    "summary": "Cajetan's second preliminary: what is ours is transferred to God without imperfection; so 'science' is transferred to God's knowledge as to evidence and certitude, not discursive imperfection, and 'subalternating' as to the evidence of the lower science's principles and the causality of that knowledge, not as demonstrating them. Theology's principles need not be conclusions of the blessed's theology, only evident propositions in it. Hence theology meets the essential condition of subalternated science: its per se habit of principles is divine science, faith only per accidens; it is opposed to blessed science only by evidence and inevidence; the two can coexist. Science and faith differ: the divine light absolutely is the formal reason of this knowledge as scientific, the divine light obscured the reason of faith's assent. So the habit of principles (faith) will not remain in heaven, but the science acquired from them will (Jerome).",
+    "claims": [
+      "Subalternation to God's science requires only that theology's principles be evident to God and the blessed, not that they be conclusions there.",
+      "Divine science is the per se habit of theology's principles; faith is that habit per accidens.",
+      "The formal reason of theology is divine light absolutely; of faith, divine light obscured.",
+      "Faith will not remain in heaven, but acquired theological science will."
+    ],
+    "concepts": [
+      "analogical transfer to God",
+      "evidence and certitude",
+      "faith per accidens",
+      "lumen divinum obumbratum",
+      "persistence of theology in patria"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e641",
+        "TAcCaj-d1e51-d1e1042",
+        "TAcCaj-d1e51-d1e775",
+        "TAcCaj-d1e51-d1e840"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e1255": {
+    "summary": "Transition: Cajetan will answer one by one, for novices, the objections against the first part (that theology is a science).",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e641",
+        "TAcCaj-d1e51-d1e902"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e1264": {
+    "summary": "To the first objection (contingent object): the Incarnation and similar things, contingent in themselves, are necessary as they fall under this science, as things known by God are necessary (q.14).",
+    "claims": [
+      "Contingent truths are necessary as they fall under divine knowledge and this science."
+    ],
+    "concepts": [
+      "contingency",
+      "necessity of the known",
+      "divine knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e641",
+        "TAcCaj-d1e51-d1e902"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e1275": {
+    "summary": "To the second (principles): this science proceeds from self-evident, i.e. evident, principles mediately, which suffices (Topics I: demonstration is from self-evident things or from what has gained credence through them). The per se habit of its principles is higher than it; faith, the per accidens habit, can be called higher in adherence though not in evidence.",
+    "claims": [
+      "Mediate evidence of principles suffices for science.",
+      "Faith exceeds theology in firmness of adherence, not in evidence."
+    ],
+    "concepts": [
+      "mediate evidence",
+      "adherence vs evidence",
+      "habit of principles"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e641",
+        "TAcCaj-d1e51-d1e902",
+        "TAcCaj-d1e51-d1e1181"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e1294": {
+    "summary": "To the third (certitude): the theologian knows that he knows, not conditionally but subalternately, knowing not only inferences but conclusions inferred from principles evident in the higher science. The inevidence shows only that this knowing is imperfect unless continued with the higher science, which Cajetan teaches. Likewise subalternated science not yet continued with the higher is not yet an intellectual virtue but its beginning, and belongs to the same species, science.",
+    "claims": [
+      "The theologian knows subalternately, not merely hypothetically.",
+      "Theology in via is an inchoate intellectual virtue of the species science."
+    ],
+    "concepts": [
+      "certitude of theology",
+      "subalternate knowing",
+      "inchoate virtue",
+      "Aureoli's objection"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e641",
+        "TAcCaj-d1e51-d1e902"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e1318": {
+    "summary": "To the fourth (Scotus's argument from mode): Scripture contains demonstrations virtually, and deducing conclusions from the articles generates a habit distinct from faith. We do not assent to all equally: to the articles for no other reason, to conclusions, the only objects of this science, because of the articles. If everything were proposed simply to be believed, our theology would be science in itself but faith for us; but in fact the articles are proposed to be believed and the rest as derived, and unproved conclusions do not receive equal assent, which is why so many opinions are tolerated about them. So theology is science in itself and for us, though imperfect.",
+    "claims": [
+      "Theology is a habit distinct from faith, generated by deducing conclusions from the articles.",
+      "We assent to articles for their own sake and to conclusions because of the articles.",
+      "Diversity of opinion on unproved conclusions shows that assent is not equal.",
+      "Theology is science both in itself and for us, though imperfect."
+    ],
+    "concepts": [
+      "theological conclusions",
+      "habit distinct from faith",
+      "modes of assent",
+      "Scotus",
+      "diversity of opinion"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e641",
+        "TAcCaj-d1e51-d1e902"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e1364": {
+    "summary": "To the last (faith and science of the same thing): faith and science are not posited of the same object at once, since faith concerns the articles and theology the conclusions.",
+    "claims": [
+      "Faith is of the articles, theology of conclusions; they are not about the same thing."
+    ],
+    "concepts": [
+      "faith and science",
+      "articles of faith",
+      "conclusions"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e641",
+        "TAcCaj-d1e51-d1e902"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e1373": {
+    "summary": "To Scotus's first objection against subalternation: an adequate science of God can only be one, but inadequate ones can be many, and theology is such. Better: the antecedent is false, for unity of science requires unity both of the formal aspect of the object as thing and as object (a.3). Deity is the one formal aspect as thing for both theologies, but as object God is presented to the blessed as clearly seen and to our theology, taken absolutely, as revealed, abstracting from clarity and obscurity.",
+    "claims": [
+      "Unity of science requires unity of the formal aspect both as thing and as object.",
+      "Deity is the same ratio ut res for both theologies, but the ratio ut obiectum differs: God clearly seen vs God revealed."
+    ],
+    "concepts": [
+      "ratio formalis obiecti ut res",
+      "ratio formalis ut obiectum",
+      "Deus revelatus",
+      "Deus clare visus",
+      "unity of science"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e641",
+        "TAcCaj-d1e51-d1e980",
+        "TAcCaj-d1e51-Dd1e1509"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e1410": {
+    "summary": "To Scotus's second: our theology and that of the blessed are not about the same truths; the articles of faith belong to the theology of the blessed, not ours.",
+    "claims": [
+      "Our theology and the blessed's are not about the same truths: the articles, principles believed by us, are objects of the blessed's theology."
+    ],
+    "concepts": [
+      "articles of faith",
+      "theology of the blessed"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e641",
+        "TAcCaj-d1e51-d1e980"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e1421": {
+    "summary": "To Aureoli's form of the argument: the subject of our theology can be granted to add to that of the blessed, taking subject as the aggregate of thing and object, namely God revealed, revelation adding an accidental difference. If one insists on an addition in the subject as thing, the premise is denied universally, though it holds in some cases. Posterior Analytics I teaches only that one science descends into another if subject is under subject simply or in some way, which holds here: the formal subject as thing is the same, and as object of ours is under the object of theirs.",
+    "claims": [
+      "The subject of our theology, God revealed, adds an accidental difference to that of the blessed.",
+      "Subalternation does not universally require an addition in the subject as thing."
+    ],
+    "concepts": [
+      "subject as thing and as object",
+      "Deus revelatus",
+      "Aureoli",
+      "subalternation conditions"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e641",
+        "TAcCaj-d1e51-d1e980",
+        "TAcCaj-d1e51-d1e1373"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e1459": {
+    "summary": "To the remaining objections on the second point: this science depends on the theology of the blessed as on its light, and the two can coexist in one subject; it does not follow that one is at once wayfarer and comprehensor, but that one is a comprehensor holding the science acquired on the way, now in another mode, without discourse and perfected by continuation with the blessed science. ('ut alumine' is a misprint for 'ut a lumine'.)",
+    "claims": [
+      "Our theology depends on the blessed science as on a light.",
+      "A comprehensor can keep the theology acquired as a wayfarer, perfected."
+    ],
+    "concepts": [
+      "dependence as on light",
+      "viator and comprehensor",
+      "persistence of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e641",
+        "TAcCaj-d1e51-d1e1004"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e1479": {
+    "summary": "To Durandus: theological conclusions do have a propter quid, whatever about the principles; if we and the blessed give the same propter quid, it is not in the same way, for they see it evidently, we without evidence. If principles are required to have a propter quid, it suffices that they be evident in the subalternating science, not in the subalternated. Every purely theological proposition has a propter quid in some way.",
+    "claims": [
+      "Theological conclusions have a propter quid.",
+      "The blessed hold it evidently, we inevidently.",
+      "Every purely theological proposition has some propter quid."
+    ],
+    "concepts": [
+      "propter quid",
+      "Durandus",
+      "evidence vs inevidence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e641",
+        "TAcCaj-d1e51-d1e1026",
+        "TAcCaj-d1e51-d1e840"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e1503": {
+    "summary": "Closing formula: the replies to all objections are now clear.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e641"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-Dd1e641": {
+    "summary": "Cajetan's commentary on ST I q.1 a.2 (whether sacred doctrine is a science), the core text for his theory of theology as subalternated science. He takes the question to be about revealed doctrine as to its conclusions, and argues that the essential mark of subalternation is having principles inevident in themselves but evident in a higher science; mediation and propter quid are only material or consequent. So theology is a science subalternated to the science of God and the blessed: divine science is the per se habit of its principles and faith only the per accidens habit in wayfarers, faith believing the principles as music believes arithmetic. Against Durandus, Aureoli, Gregory of Rimini and Scotus he distinguishes theology in itself (simply science, simply subalternated) from theology in us (imperfect, inchoate science, still simply subalternated), and answers each objection: contingents are necessary as known by God; mediate evidence suffices; the theologian knows subalternately, not merely conditionally; theology is a habit distinct from faith, for we assent to conclusions because of the articles; the two theologies share deity as ratio ut res but differ in ratio ut obiectum (God revealed vs God seen). Faith will pass away in heaven, but acquired theology remains.",
+    "claims": [
+      "Theology is a science subalternated to the science of God and the blessed.",
+      "Subalternation consists essentially in principles inevident in themselves but evident in a higher science.",
+      "In wayfarers theology is imperfect but genuine science, a habit distinct from faith.",
+      "Faith is only the per accidens habit of theology's principles; divine science is the per se habit.",
+      "Our theology and the blessed's share their object as thing but differ in their object as object."
+    ],
+    "concepts": [
+      "subalternation",
+      "theology as science",
+      "faith and science",
+      "certitude",
+      "theology in via",
+      "Deus revelatus",
+      "Scotus",
+      "Aureoli",
+      "Durandus"
+    ],
+    "_metadata": {
+      "level": "article",
+      "input_ids": [
+        "TAcCaj-d1e51-d1e646",
+        "TAcCaj-d1e51-d1e653",
+        "TAcCaj-d1e51-d1e695",
+        "TAcCaj-d1e51-d1e704",
+        "TAcCaj-d1e51-d1e718",
+        "TAcCaj-d1e51-d1e775",
+        "TAcCaj-d1e51-d1e840",
+        "TAcCaj-d1e51-d1e873",
+        "TAcCaj-d1e51-d1e891",
+        "TAcCaj-d1e51-d1e902",
+        "TAcCaj-d1e51-d1e964",
+        "TAcCaj-d1e51-d1e980",
+        "TAcCaj-d1e51-d1e1004",
+        "TAcCaj-d1e51-d1e1026",
+        "TAcCaj-d1e51-d1e1042",
+        "TAcCaj-d1e51-d1e1084",
+        "TAcCaj-d1e51-d1e1124",
+        "TAcCaj-d1e51-d1e1144",
+        "TAcCaj-d1e51-d1e1181",
+        "TAcCaj-d1e51-d1e1255",
+        "TAcCaj-d1e51-d1e1264",
+        "TAcCaj-d1e51-d1e1275",
+        "TAcCaj-d1e51-d1e1294",
+        "TAcCaj-d1e51-d1e1318",
+        "TAcCaj-d1e51-d1e1364",
+        "TAcCaj-d1e51-d1e1373",
+        "TAcCaj-d1e51-d1e1410",
+        "TAcCaj-d1e51-d1e1421",
+        "TAcCaj-d1e51-d1e1459",
+        "TAcCaj-d1e51-d1e1479",
+        "TAcCaj-d1e51-d1e1503"
+      ],
+      "generation_method": "descendant_summaries"
+    }
+  },
+  "TAcCaj-d1e51-d1e1514": {
+    "summary": "Rubric 'Commentaria Cardinalis Caietani' opening the commentary on article 3 (whether sacred doctrine is one science). A printed heading encoded as a paragraph.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e1509",
+        "TAcCaj-d1e51-Hd1e1512"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e1521": {
+    "summary": "Cajetan glosses the title's subject and predicate ('praelaustus' is an OCR garble, probably for 'praedicatum'): 'sacred doctrine' is the whole of theological science; 'one' means specific unity of a most specific species. The question is not whether theology is one simple quality, nor how science in general is one (by simplicity or by order), but whether it is one science in species or divisible into several, as mathematics into geometry and arithmetic, theology into sciences of God, of Christ, of morals.",
+    "claims": [
+      "The question concerns specific unity of theology, not whether it is a simple quality.",
+      "Theology is asked to be one species, not divisible like mathematics into several sciences."
+    ],
+    "concepts": [
+      "unity of science",
+      "species specialissima",
+      "unity of simplicity vs order"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e1509"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e1556": {
+    "summary": "Cajetan states and analyses Aquinas's argument: unity of power and habit follows unity of the formal aspect of the object (as in sight); all things considered in sacred doctrine share one formal aspect of its object, the light of divine revelation; so it is one science.",
+    "claims": [
+      "Unity of a habit follows the unity of the formal aspect of its object.",
+      "All things in sacred doctrine are considered under one formal aspect, the light of divine revelation."
+    ],
+    "concepts": [
+      "ratio formalis obiecti",
+      "unity of habit",
+      "lumen divinae revelationis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e1509"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e1576": {
+    "summary": "Cajetan distinguishes two formal aspects of a science's object: of the object as thing (ratio quae), the feature of the thing that first terminates the act, from which the subject's properties flow and which is the middle of the first demonstration (being in metaphysics, quantity in mathematics, mobility in physics); and of the object as object (ratio sub qua), its mode of immateriality, abstraction and definition (without any matter, with intelligible matter, with sensible but not individual matter).",
+    "claims": [
+      "The object of a science has a formal aspect as thing (quae) and as object (sub qua).",
+      "The ratio sub qua is the degree of abstraction from matter."
+    ],
+    "concepts": [
+      "ratio formalis quae",
+      "ratio formalis sub qua",
+      "degrees of abstraction",
+      "object as thing vs as object"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e1509",
+        "TAcCaj-d1e51-d1e1556"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e1608": {
+    "summary": "Cajetan grounds the two aspects in the two genera in which a science's object must be placed: being and the knowable (speculabile), as a sense object falls under passible quality and under the sensible. Differences of passible quality (color, sound) constitute things; differences of the sensible (visible, audible) are like properties and posit nothing in things; senses are divided by the division of the sensible as sensible. Likewise only that division of being that brings a proper division of the knowable as knowable diversifies speculative habits, and the knowable is divided by modes of abstraction (VI Metaph.): being divides into entity, quantity, mobility and deity, and correspondingly into knowable by the metaphysical, mathematical, physical and divine light. The divine light constitutes the theological knowable. The text has several OCR gaps ('ctum scientiae', 'a - sitatem', 'imp.)').",
+    "claims": [
+      "The object of science belongs to two genera, being and the knowable.",
+      "Only divisions of being that yield a division of the knowable as such diversify sciences.",
+      "The knowable divides into the metaphysical, mathematical, physical and divine lights; the divine light constitutes the theological knowable."
+    ],
+    "concepts": [
+      "genus entis",
+      "genus scibilis",
+      "speculabilitas as property",
+      "lumen metaphysicum, mathematicum, physicum, divinum",
+      "analogy of sense and sensible"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e1509",
+        "TAcCaj-d1e51-d1e1576"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e1717": {
+    "summary": "Conclusion of the analysis: the object of science has a quidditative formal aspect as thing and another that is quidditative to it as falling under the knowable. Since science is divided by the division of the knowable as such, and the differences of the knowable are the formal aspects of the object as object, the specific unity and diversity of sciences follows the unity and diversity of the rationes sub qua. That is Aquinas's argument: theology is one because all is considered under one ratio sub qua, the light of divine revelation, as divinely revealable.",
+    "claims": [
+      "Specific unity and diversity of sciences follow the formal aspect of the object as object (sub qua).",
+      "Theology is one because everything in it is considered as divinely revealable."
+    ],
+    "concepts": [
+      "ratio sub qua",
+      "specific unity of science",
+      "revelabile",
+      "scibile ut sic"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e1509",
+        "TAcCaj-d1e51-d1e1556",
+        "TAcCaj-d1e51-d1e1608"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e1776": {
+    "summary": "Cajetan announces three doubts on the argument so expounded: about the reasoning itself, about the antecedent, and about the proposition assumed to prove the consequence. They will be resolved in order.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e1509",
+        "TAcCaj-d1e51-d1e1556",
+        "TAcCaj-d1e51-d1e1789",
+        "TAcCaj-d1e51-d1e2032",
+        "TAcCaj-d1e51-d1e2050"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e1789": {
+    "summary": "First doubt: the argument seems equivocal, since the antecedent speaks of the formal aspect of the object as thing (color for sight), while the proof of the consequence subsumes the formal aspect as object (revealability).",
+    "claims": [
+      "The argument seems to equivocate between ratio ut res and ratio ut obiectum."
+    ],
+    "concepts": [
+      "equivocation",
+      "ratio ut res",
+      "ratio ut obiectum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e1509",
+        "TAcCaj-d1e51-d1e1556",
+        "TAcCaj-d1e51-d1e1776"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e1815": {
+    "summary": "Reply: the antecedent speaks indistinctly of either formal aspect, though it is illustrated by the aspect as thing because it is better known and because the two follow each other convertibly as subject and property. So revealability could be subsumed without equivocation.",
+    "claims": [
+      "The antecedent covers both formal aspects, which are convertible as subject and property."
+    ],
+    "concepts": [
+      "convertibility of the two formal aspects",
+      "revelabilitas"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e1509",
+        "TAcCaj-d1e51-d1e1789"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e1835": {
+    "summary": "Aquinas rightly subsumed the aspect as object rather than as thing: theology's ratio ut res was not yet assigned (that is a.7), whereas the other had been in aa.1–2; and the ratio ut res does not yield the most specific species of the object as such, hence not of the science.",
+    "claims": [
+      "The ratio ut res of theology, assigned in a.7, does not settle its specific unity; the ratio sub qua does."
+    ],
+    "concepts": [
+      "ratio ut res",
+      "species specialissima",
+      "order of q.1"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e1509",
+        "TAcCaj-d1e51-d1e1815",
+        "TAcCaj-d1e51-Dd1e3072"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e1856": {
+    "summary": "A greater difficulty: if the two aspects are convertible as subject and property, then since our theology and the blessed's share deity as ratio ut res, they share the ratio ut obiectum and are one species, and the subalternation of a.2 collapses, as Scotus argued, since nothing is subalternated to itself.",
+    "claims": [
+      "If the formal aspects are convertible, our theology and the blessed's would be one species and subalternation would fail."
+    ],
+    "concepts": [
+      "subalternation",
+      "convertibility",
+      "Scotus",
+      "unity of the two theologies"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e1509",
+        "TAcCaj-d1e51-d1e1815",
+        "TAcCaj-d1e51-Dd1e641"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e1895": {
+    "summary": "Reply: the convertibility holds of the ratio ut obiectum adequate to the ratio ut res, not of an inadequate one, which implies the ratio rei but is not implied by it. Deity corresponds to one adequate ratio ut obiectum, the divine light, but that light is one in genus, not species: it divides into evident divine light (theology of the blessed), revealing divine light abstracting from evidence and inevidence (our theology) and inevident divine light (faith). So with one ratio ut res stand specifically different rationes ut obiectum and specifically different habits.",
+    "claims": [
+      "Deity converts with the divine light taken generically, not with any of its species.",
+      "The divine light divides into evident (blessed), revealing (our theology) and inevident (faith).",
+      "Therefore our theology, the blessed's theology and faith are specifically distinct habits with the same ratio ut res."
+    ],
+    "concepts": [
+      "lumen divinum evidens",
+      "lumen revelans",
+      "lumen inevidens",
+      "faith",
+      "generic vs specific unity",
+      "adequate vs inadequate formal aspect"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e1509",
+        "TAcCaj-d1e51-d1e1856"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e1958": {
+    "summary": "The root of the reply: the two formal aspects are convertible as subject and property but not in degree of unity. In metaphysics being is one less than generically, yet its abstraction is one most-specifically; geometry and arithmetic have generic unity as things and atomic specific unity as objects. Conversely, in theology deity is one as an atomic species while the divine light is one generically. This fits, since the formal object of theology as thing is infinite, exceeding finite species while equal to a genus.",
+    "claims": [
+      "The two formal aspects need not share the same degree of unity.",
+      "In theology the ratio ut res (deity) is specifically one while the ratio ut obiectum (divine light) is generically one, because deity is infinite."
+    ],
+    "concepts": [
+      "degrees of unity",
+      "infinity of deity",
+      "metaphysics and mathematics compared"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e1509",
+        "TAcCaj-d1e51-d1e1895"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e2006": {
+    "summary": "Alternative answer: the formal aspect of the object can be assigned from the object's side, which converts with the ratio rei, or from the side of the deficient power, which implies the ratio rei but is not implied by it. Here deity and divine light convert, but deity and the divine light as thus (revealing) do not; revelation includes deity, so it could be subsumed under the ratio rei.",
+    "claims": [
+      "A formal aspect assigned from the side of a deficient power implies the ratio rei without converting with it."
+    ],
+    "concepts": [
+      "deficient power",
+      "revelation",
+      "ratio rei"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e1509",
+        "TAcCaj-d1e51-d1e1895"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e2032": {
+    "summary": "Second doubt, on the antecedent (unity of power and habit from the object): a vast question deserving separate treatment; enough that it comes from De anima II, where powers are distinguished by acts and acts by objects, and the same holds of habits.",
+    "claims": [
+      "Powers and habits are distinguished by acts and acts by objects."
+    ],
+    "concepts": [
+      "distinction of powers by objects",
+      "habits"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e1509",
+        "TAcCaj-d1e51-d1e1556",
+        "TAcCaj-d1e51-d1e1776"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e2050": {
+    "summary": "Third doubt, on the assumed proposition that all things in sacred doctrine agree in one formal aspect, divine revealability: it is attacked both in itself and as applied to infer theology's specific unity.",
+    "claims": [],
+    "concepts": [
+      "revelabilitas",
+      "unity of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e1509",
+        "TAcCaj-d1e51-d1e1556",
+        "TAcCaj-d1e51-d1e2067",
+        "TAcCaj-d1e51-d1e2089"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e2067": {
+    "summary": "Objections to the proposition in itself: Albert the Great (Summa theologiae I): revealability posits nothing in the revealed thing, so it is not a formal aspect. Aureoli: the divine light is to theology as the agent intellect to acquired sciences, so not a formal aspect; and God is like a teacher, so his revelation is not a formal aspect.",
+    "claims": [
+      "Albert: revealability adds nothing to the thing and so is no formal aspect.",
+      "Aureoli: divine light functions like the agent intellect or a teacher, not as a formal aspect of the object."
+    ],
+    "concepts": [
+      "revelabilitas",
+      "Albert the Great",
+      "Aureoli",
+      "agent intellect analogy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e1509",
+        "TAcCaj-d1e51-d1e2050"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e2089": {
+    "summary": "Aureoli's objection to the inference of unity: if God revealed philosophy and geometry together they would not be one science, so unity of revelation does not give unity of science.",
+    "claims": [
+      "Aureoli: revelation of diverse sciences does not unify them."
+    ],
+    "concepts": [
+      "Aureoli",
+      "unity of science",
+      "revelation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e1509",
+        "TAcCaj-d1e51-d1e2050"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e2107": {
+    "summary": "Cajetan's basis for the replies: the light of revelation relates to a science either as infusing cause to effect, which does not give unity, since God could infuse any sciences; or as the mode of knowing the object under which the revealed thing is attained, which does give unity. In geometry revealed to me, revelation would not be the ratio sub qua, since I would know it as geometers do. In theology both concur: it is had only by infusion, and its objects are known and assented to as under the divine light as their mode of knowability. Aquinas infers unity from the divine light as ratio sub qua, not as infusing.",
+    "claims": [
+      "Revelation as efficient cause does not unify a science; revelation as ratio sub qua does.",
+      "In theology revelation is both the cause and the formal mode of knowing of its objects."
+    ],
+    "concepts": [
+      "revelation as efficient cause",
+      "revelation as ratio sub qua",
+      "infused science",
+      "unity of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e1509",
+        "TAcCaj-d1e51-d1e2067",
+        "TAcCaj-d1e51-d1e2089"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e2155": {
+    "summary": "Replies: Albert equivocates, applying conditions of the ratio ut res and excluding the ratio ut obiectum. Aureoli's first fails, since the divine light acts like the agent intellect but also as ratio of the object as object. His second fails, since this teacher's illumination is not only infusion but the ratio sub qua of what is infused; nor can one teacher as such be the source of many sciences.",
+    "claims": [
+      "Revealability is a ratio ut obiectum, not ut res, so it need posit nothing in the thing.",
+      "The divine light is more than an agent cause: it is the formal aspect under which theology knows."
+    ],
+    "concepts": [
+      "Albert the Great",
+      "Aureoli",
+      "ratio ut obiectum",
+      "illumination"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e1509",
+        "TAcCaj-d1e51-d1e2067",
+        "TAcCaj-d1e51-d1e2107"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e2179": {
+    "summary": "To Aureoli's last: the inference fails, because the divine light infusing physics and mathematics together would act only as infusing, not as ratio of the object as object.",
+    "claims": [
+      "God's infusing several sciences would not make revelation their ratio sub qua."
+    ],
+    "concepts": [
+      "Aureoli",
+      "infusion"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e1509",
+        "TAcCaj-d1e51-d1e2089",
+        "TAcCaj-d1e51-d1e2107"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-Dd1e1509": {
+    "summary": "Cajetan's commentary on ST I q.1 a.3 (whether sacred doctrine is one science). He reads Aquinas's argument through the distinction between the formal aspect of the object as thing (ratio quae: deity) and as object (ratio sub qua: a mode of abstraction or light), grounded in the double genus of being and the knowable: sciences are specified by the knowable as such, so theology is one because everything in it is considered under the light of divine revelation. He removes the charge of equivocation and solves the difficulty that this would make our theology and the blessed's one science: the divine light is one only generically, dividing into evident light (the blessed's theology), revealing light (our theology) and inevident light (faith), so the same deity as thing stands under specifically distinct habits. Against Albert and Aureoli he distinguishes revelation as efficient cause (which does not unify a science) from revelation as ratio sub qua (which does), both of which concur in theology.",
+    "claims": [
+      "Sciences are specified by the formal aspect of the object as object (ratio sub qua).",
+      "Theology is one science because all its objects are considered as divinely revealable.",
+      "The divine light is generically one: evident in the blessed, revealing in our theology, inevident in faith.",
+      "Theology, the blessed's theology and faith are specifically distinct habits with the same object as thing.",
+      "Revelation unifies theology as ratio sub qua, not as efficient cause."
+    ],
+    "concepts": [
+      "unity of science",
+      "ratio quae and ratio sub qua",
+      "lumen divinae revelationis",
+      "faith vs theology",
+      "subalternation",
+      "Albert the Great",
+      "Aureoli"
+    ],
+    "_metadata": {
+      "level": "article",
+      "input_ids": [
+        "TAcCaj-d1e51-d1e1514",
+        "TAcCaj-d1e51-d1e1521",
+        "TAcCaj-d1e51-d1e1556",
+        "TAcCaj-d1e51-d1e1576",
+        "TAcCaj-d1e51-d1e1608",
+        "TAcCaj-d1e51-d1e1717",
+        "TAcCaj-d1e51-d1e1776",
+        "TAcCaj-d1e51-d1e1789",
+        "TAcCaj-d1e51-d1e1815",
+        "TAcCaj-d1e51-d1e1835",
+        "TAcCaj-d1e51-d1e1856",
+        "TAcCaj-d1e51-d1e1895",
+        "TAcCaj-d1e51-d1e1958",
+        "TAcCaj-d1e51-d1e2006",
+        "TAcCaj-d1e51-d1e2032",
+        "TAcCaj-d1e51-d1e2050",
+        "TAcCaj-d1e51-d1e2067",
+        "TAcCaj-d1e51-d1e2089",
+        "TAcCaj-d1e51-d1e2107",
+        "TAcCaj-d1e51-d1e2155",
+        "TAcCaj-d1e51-d1e2179"
+      ],
+      "generation_method": "descendant_summaries"
+    }
+  },
+  "TAcCaj-d1e51-d1e2196": {
+    "summary": "Rubric 'Commentaria Cardinalis Caietani' opening the commentary on article 4 (whether sacred doctrine is a practical science). A printed heading encoded as a paragraph.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e2191",
+        "TAcCaj-d1e51-Hd1e2194"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e2203": {
+    "summary": "Cajetan defines the title's terms: a speculative science is one whose proper end is only knowing; a practical science one whose proper end is operation, whether of appetite or of an executive power (Ethics II: we study not to know but to act).",
+    "claims": [
+      "A science is speculative or practical by its proper end, knowing or operating."
+    ],
+    "concepts": [
+      "speculative science",
+      "practical science",
+      "end of a science"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e2191"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e2223": {
+    "summary": "Cajetan states Aquinas's first conclusion in his own formulation: theology is neither purely practical nor purely speculative, but higher, comprehending eminently the character of both.",
+    "claims": [
+      "Theology is neither purely practical nor purely speculative but eminently contains both."
+    ],
+    "concepts": [
+      "eminence",
+      "speculative and practical"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e2191",
+        "TAcCaj-d1e51-d1e2232"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e2232": {
+    "summary": "Cajetan explains the sense of the conclusion: practical and speculative are not differences dividing science in general first. As sense divides first into common and proper sense and only proper sense into sight and hearing, science divides first into infinite and finite, and only finite science into speculative and practical. A finite formal aspect cannot ground both the rule of action and knowability for its own sake; an infinite one contains both in a higher way, what is dispersed below being united above. So, as there is a common sense above the proper senses, there is a science of a higher order containing both eminently. Aquinas's 'though in the physical sciences one is speculative and another practical, sacred doctrine, being one, comprehends both' means this. ('espitbendk' is an OCR garble for 'comprehendit'.)",
+    "claims": [
+      "Science divides first into infinite and finite; only finite science divides into speculative and practical.",
+      "An infinite formal aspect contains both practical and speculative conditions eminently.",
+      "Theology is a science of a higher order, like the common sense above the proper senses."
+    ],
+    "concepts": [
+      "infinite vs finite science",
+      "eminent containment",
+      "common sense analogy",
+      "higher-order science"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e2191",
+        "TAcCaj-d1e51-d1e2223"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e2303": {
+    "summary": "Aquinas's proof as Cajetan reconstructs it: sacred doctrine, being one, extends to what belongs to speculative and practical sciences, so it is higher and comprehends both. The antecedent follows from a.3 (one formal aspect common to the speculable and operable, divine revealability); the consequence holds because this science is like God's knowledge, by which he knows himself and his works with the same science.",
+    "claims": [
+      "Sacred doctrine extends to speculative and practical matters under one formal aspect.",
+      "It resembles God's knowledge, which knows himself and his works by one science."
+    ],
+    "concepts": [
+      "unity of formal aspect",
+      "imitation of divine science",
+      "revelabilitas"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e2191",
+        "TAcCaj-d1e51-Dd1e1509"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e2329": {
+    "summary": "First remark: the proof of the consequence is a priori, not an argument from likeness. Our theology is the impression and proper seal of divine science (both about God as God, ours derived from it by a small participation of its light), so the unity and height of the divine science entail those of ours. 'Sicut' in the letter means the assimilation of the proper copy to its exemplar.",
+    "claims": [
+      "Our theology is an impression and seal of divine science, sharing its light by participation.",
+      "The argument from God's knowledge is a priori, exemplar to copy, not a mere similitude."
+    ],
+    "concepts": [
+      "impressio scientiae divinae",
+      "participation",
+      "exemplar and exemplatum",
+      "a priori proof"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e2191",
+        "TAcCaj-d1e51-d1e2303"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e2358": {
+    "summary": "Second remark: the middle terms in the letter are ordered: this doctrine comprehends speculative and practical because, being one, it extends to all; because it considers all under one formal aspect; because it is a proper imitation of God's knowledge of himself and of other things.",
+    "claims": [
+      "Theology's eminent containment rests on unity, which rests on one formal aspect, which rests on imitating divine knowledge."
+    ],
+    "concepts": [
+      "order of middle terms",
+      "imitation of divine science"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e2191",
+        "TAcCaj-d1e51-d1e2303",
+        "TAcCaj-d1e51-d1e2329"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e2374": {
+    "summary": "Third remark: from the clause 'although in the sciences' another argument can be drawn. As affirmation causes affirmation, negation causes negation (Post. An. I): the diversity of formal aspects of the physical sciences makes them speculative or practical, so the non-diversity, i.e. unity, of theology's formal aspect makes it one science containing both.",
+    "claims": [
+      "Since diversity of formal aspect divides speculative from practical, unity of formal aspect makes theology both at once."
+    ],
+    "concepts": [
+      "argument from contraries",
+      "formal aspect",
+      "speculative and practical"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e2191",
+        "TAcCaj-d1e51-d1e2232"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e2400": {
+    "summary": "Aquinas's second conclusion: theology is more speculative than practical. Two proofs: it treats divine things more principally than human acts; and it treats human acts for the sake of contemplating God, since eternal beatitude consists in contemplation.",
+    "claims": [
+      "Theology is more speculative than practical, as it treats human acts for the sake of contemplating God."
+    ],
+    "concepts": [
+      "primacy of speculation",
+      "beatitude as contemplation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e2191"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e2416": {
+    "summary": "Cajetan defends his reading of the first conclusion as neither invented nor new but implicit in the body: 'being one, it extends' refers to specific unity, which makes something per se one. This excludes the crude reading of theology as an aggregate of practical and speculative parts, which would be one only by aggregation, under two formal aspects, composed of both rather than comprehending both, and would make the argument from God's knowledge pointless.",
+    "claims": [
+      "Theology contains practical and speculative not by aggregation but as a per se one higher science."
+    ],
+    "concepts": [
+      "aggregation",
+      "specific unity",
+      "per se unum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e2191",
+        "TAcCaj-d1e51-d1e2232",
+        "TAcCaj-d1e51-d1e2303"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e2450": {
+    "summary": "Confirmation from Aquinas elsewhere: in II-II (the reference 'qu. xzv, art. 2, ad r' is garbled, apparently q.45) he holds infused wisdom to be of a higher order than speculative and practical, for the same reason, that a higher reason extends to more while one, and because this belongs to dignity. Those who read 'comprehending both' otherwise are in darkness. The end of a.3 says the same: this doctrine relates to the other sciences as common sense to the proper senses, being of a higher order. Both reasons appear: one higher formal aspect and the imitation of divine science, which is one and simple, not an aggregate.",
+    "claims": [
+      "Aquinas's teaching on infused wisdom confirms that theology is of a higher order than speculative and practical.",
+      "Theology relates to other sciences as the common sense to the proper senses."
+    ],
+    "concepts": [
+      "infused wisdom",
+      "higher order",
+      "common sense analogy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e2191",
+        "TAcCaj-d1e51-d1e2416",
+        "TAcCaj-d1e51-Dd1e1509"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e2496": {
+    "summary": "The second conclusion (more speculative than practical) does not conflict: being eminently both is compatible with being formally both, as the sun is eminently and formally heating and drying and God eminently and formally knowing and willing. The comparison means only that speculative science is closer to theology's nature, as one might say the common sense is more like sight than hearing. And when Aquinas elsewhere calls it speculative simply and practical secundum quid, this is because 'speculative' names the more perfect difference: it is formally speculative, though eminently, and practical only in a qualified sense lest it be thought imperfect.",
+    "claims": [
+      "Theology is eminently and also formally both speculative and practical.",
+      "It is called speculative simply and practical secundum quid because speculative is the more perfect difference."
+    ],
+    "concepts": [
+      "eminent and formal containment",
+      "speculative simpliciter",
+      "practical secundum quid"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e2191",
+        "TAcCaj-d1e51-d1e2400",
+        "TAcCaj-d1e51-d1e2223"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e2546": {
+    "summary": "Whether the habit of theology, or of science generally, is one by simplicity of quality or by unity of order of intelligible species makes no difference: either way it must be of a higher grade than what constitutes speculative as opposed to practical science.",
+    "claims": [
+      "On either theory of the unity of a habit, theology is of a higher grade than speculative or practical science."
+    ],
+    "concepts": [
+      "unity of a habit",
+      "simplicity vs order"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e2191",
+        "TAcCaj-d1e51-d1e1521"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e2564": {
+    "summary": "Cajetan's second consequence: from the fact that conditions of speculative or practical science belong to theology one cannot infer it is speculative or practical as opposed to the other, only that it is either that or eminently contains it (likewise for affective). So Scotus's arguments (prol. q.4) that theology is practical, from the definition of practical science and from its object yielding rules of action, at most conclude that it is practical or eminently contains practicality. Disputants should use this reply and the distinction between what is precisely such and what is such but not precisely.",
+    "claims": [
+      "Conditions of practical science in theology do not prove it is a practical science as opposed to speculative.",
+      "Scotus's arguments for theology as practical conclude at most that it eminently contains practicality."
+    ],
+    "concepts": [
+      "Scotus",
+      "theology as practical",
+      "eminent containment",
+      "praecise talis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e2191",
+        "TAcCaj-d1e51-d1e2232"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e2610": {
+    "summary": "Closing note: a special question on praxis and the practical remains, to be treated separately.",
+    "claims": [],
+    "concepts": [
+      "praxis"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e2191"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-Dd1e2191": {
+    "summary": "Cajetan's commentary on ST I q.1 a.4 (whether sacred doctrine is practical). He interprets Aquinas's answer that theology is neither purely practical nor purely speculative as the claim that it is a science of a higher order: science divides first into infinite and finite and only finite science into speculative and practical, and theology, as the impression and seal of God's own knowledge and one under the single formal aspect of revealability, contains both eminently, as the common sense contains the proper senses. He rejects the reading of theology as an aggregate of two parts, confirms his reading from Aquinas on infused wisdom, and reconciles it with the second conclusion (theology is more speculative than practical): it is eminently and formally both, but speculative is the more perfect difference. Against Scotus he argues that practical features of theology prove only that it eminently contains practicality.",
+    "claims": [
+      "Theology is a higher-order science containing speculative and practical eminently.",
+      "Our theology is an impression of God's knowledge, which knows himself and creatures by one act.",
+      "Theology is more speculative than practical and called speculative simpliciter.",
+      "Scotus's arguments for theology as practical science fail to conclude."
+    ],
+    "concepts": [
+      "speculative and practical",
+      "eminence",
+      "higher-order science",
+      "impressio scientiae divinae",
+      "Scotus"
+    ],
+    "_metadata": {
+      "level": "article",
+      "input_ids": [
+        "TAcCaj-d1e51-d1e2196",
+        "TAcCaj-d1e51-d1e2203",
+        "TAcCaj-d1e51-d1e2223",
+        "TAcCaj-d1e51-d1e2232",
+        "TAcCaj-d1e51-d1e2303",
+        "TAcCaj-d1e51-d1e2329",
+        "TAcCaj-d1e51-d1e2358",
+        "TAcCaj-d1e51-d1e2374",
+        "TAcCaj-d1e51-d1e2400",
+        "TAcCaj-d1e51-d1e2416",
+        "TAcCaj-d1e51-d1e2450",
+        "TAcCaj-d1e51-d1e2496",
+        "TAcCaj-d1e51-d1e2546",
+        "TAcCaj-d1e51-d1e2564",
+        "TAcCaj-d1e51-d1e2610"
+      ],
+      "generation_method": "descendant_summaries"
+    }
+  },
+  "TAcCaj-d1e51-d1e2624": {
+    "summary": "Rubric 'Commentaria Cardinalis Caietani' opening the commentary on article 5 (whether sacred doctrine is nobler than the other sciences). A printed heading encoded as a paragraph.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e2619",
+        "TAcCaj-d1e51-Hd1e2622"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e2631": {
+    "summary": "The title is clear. Cajetan states Aquinas's two-membered conclusion: sacred doctrine, as speculative, is nobler than all speculative sciences, and as practical, than all practical ones. ('E pie is' is an OCR garble, probably for 'responsiva'.)",
+    "claims": [
+      "Sacred doctrine is nobler than all speculative sciences as speculative and than all practical ones as practical."
+    ],
+    "concepts": [
+      "dignity of theology",
+      "speculative and practical"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e2619"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e2644": {
+    "summary": "Why the qualifications 'as speculative' and 'as practical'? From a.4 theology has two features: it is of a higher order than the physical sciences, and it contains formally the conditions of speculative and practical science. By the first it is undoubtedly nobler, being of a higher order; the second could be doubted, so the answer addresses what was doubtful, leaving aside the obvious point that it is absolutely the noblest.",
+    "claims": [
+      "Theology is absolutely the noblest science because of its higher order.",
+      "The article addresses the doubtful point: its superiority as formally speculative and formally practical."
+    ],
+    "concepts": [
+      "higher order",
+      "formal vs eminent",
+      "dignity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e2619",
+        "TAcCaj-d1e51-Dd1e2191"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e2683": {
+    "summary": "Proof of the first part: among speculative sciences one is nobler by certitude and dignity of matter (De anima I); theology excels in both. It is more certain because grounded on the infallible divine light, others on fallible human light, though more certain in itself, not for us (as the reply to the first objection says). It is about things exceeding reason, and (Metaph. II, the owl's eye and the sun) what exceeds our intellect is most manifest in itself; so the proper features of intellectual substances, hidden by excellence, are nobler than what metaphysics abstracts from sensibles. Theology's matter is nobler not in the things (nothing is nobler than God) but in the conditions of things it treats.",
+    "claims": [
+      "Theology is more certain than other sciences in itself, by the infallible divine light, though not for us.",
+      "What exceeds our intellect is in itself most intelligible.",
+      "Theology's matter is nobler in the conditions of things it considers, not in the things themselves."
+    ],
+    "concepts": [
+      "certitude of theology",
+      "certitude secundum se vs quoad nos",
+      "divine light infallible",
+      "owl's eye",
+      "dignity of matter"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e2619",
+        "TAcCaj-d1e51-d1e2631"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e2732": {
+    "summary": "Proof of the second part: among practical sciences the nobler is that not ordered to a further end (as in politics and military art); theology's end is the ultimate end of all others, eternal beatitude.",
+    "claims": [
+      "Theology as practical is noblest because its end, eternal beatitude, is ultimate."
+    ],
+    "concepts": [
+      "ultimate end",
+      "beatitude",
+      "subordination of practical sciences"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e2619",
+        "TAcCaj-d1e51-d1e2631"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e2745": {
+    "summary": "Cajetan limits the major: it holds of subordinated practical sciences, not of disparate ones (to serve a higher art like the goldsmith's is nobler than to rule a lower one like the potter's). So Aquinas did not subsume absolutely that theology's end is not further ordered, but that the ends of other practical sciences are ordered to its end and that its end is ultimate.",
+    "claims": [
+      "The principle that the unsubordinated practical science is nobler holds only among subordinated sciences.",
+      "Other practical sciences are subordinated to theology's end."
+    ],
+    "concepts": [
+      "subordination of sciences",
+      "goldsmith and potter example"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e2619",
+        "TAcCaj-d1e51-d1e2732"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e2780": {
+    "summary": "First distinction to remember: the end of the work or of the operation versus the end of the operator. Eternal beatitude is not the end of every operator, since many work against it while working rightly according to their art, but it is the end of every reason of operating and every thing made, since all are ordered to the good of reason and thence to beatitude. So Aquinas carefully says 'the ends of the other sciences', not 'of those who know them'.",
+    "claims": [
+      "Beatitude is the end of all practical reasons and works, not of all agents."
+    ],
+    "concepts": [
+      "finis operis vs finis operantis",
+      "beatitude"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e2619",
+        "TAcCaj-d1e51-d1e2732"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e2806": {
+    "summary": "Second distinction: intrinsic and extrinsic end. Theology as practical has as extrinsic end beatitude, the vision of God, though its intrinsic end as such is operating. This does not weaken the argument, which concerns the proximate end, inner or outer: what ennobles a practical science is a proximate end, and theology treats our works as ordering us to the contemplation of God, while other sciences reach that end remotely. That theology as practical has the same proximate end as speculative, though extrinsically, holds because it is practical only secundum quid; if purely practical, speculation would be its remote end.",
+    "claims": [
+      "Theology as practical has beatitude as its proximate though extrinsic end.",
+      "Its practical side is practical only secundum quid, ordered to contemplation."
+    ],
+    "concepts": [
+      "intrinsic vs extrinsic end",
+      "proximate end",
+      "practical secundum quid",
+      "contemplation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e2619",
+        "TAcCaj-d1e51-d1e2732",
+        "TAcCaj-d1e51-Dd1e2191"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e2848": {
+    "summary": "The reply to the second objection uses two distinctions: receiving from a higher or from a lower source; and receiving either because of the receiver's deficiency or to remedy another's deficiency, here that of our intellect. (Theology borrows from philosophy not from need but for our weakness.)",
+    "claims": [
+      "Theology's borrowing from lower sciences is to remedy our intellect's deficiency, not its own."
+    ],
+    "concepts": [
+      "theology's use of philosophy",
+      "handmaid sciences",
+      "deficiency of our intellect"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e2619",
+        "TAcCaj-d1e51-Dd1e3755"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-Dd1e2619": {
+    "summary": "Cajetan's commentary on ST I q.1 a.5 (whether sacred doctrine is nobler than the other sciences). Taking for granted from a.4 that theology, being of a higher order, is absolutely the noblest science, he explains why Aquinas argues the doubtful point: it is nobler as speculative (more certain, through the infallible divine light, in itself though not for us; and about matters exceeding reason, which are most intelligible in themselves) and as practical (its end, beatitude, is the ultimate end to which all practical sciences are ordered). He limits the principle about subordinated practical sciences, distinguishes the end of the work from that of the worker and intrinsic from extrinsic proximate ends, and notes that theology's use of lower sciences remedies our intellect's deficiency.",
+    "claims": [
+      "Theology is more certain than all sciences secundum se, not quoad nos.",
+      "Theology as practical is noblest because its proximate end is beatitude.",
+      "Theology borrows from lower sciences for our deficiency, not its own."
+    ],
+    "concepts": [
+      "dignity of theology",
+      "certitude",
+      "beatitude",
+      "subordination of sciences",
+      "use of philosophy"
+    ],
+    "_metadata": {
+      "level": "article",
+      "input_ids": [
+        "TAcCaj-d1e51-d1e2624",
+        "TAcCaj-d1e51-d1e2631",
+        "TAcCaj-d1e51-d1e2644",
+        "TAcCaj-d1e51-d1e2683",
+        "TAcCaj-d1e51-d1e2732",
+        "TAcCaj-d1e51-d1e2745",
+        "TAcCaj-d1e51-d1e2780",
+        "TAcCaj-d1e51-d1e2806",
+        "TAcCaj-d1e51-d1e2848"
+      ],
+      "generation_method": "descendant_summaries"
+    }
+  },
+  "TAcCaj-d1e51-d1e2867": {
+    "summary": "Rubric 'Commentaria Cardinalis Caietani' opening the commentary on article 6 (whether this doctrine is wisdom). A printed heading encoded as a paragraph.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e2862",
+        "TAcCaj-d1e51-Hd1e2865"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e2874": {
+    "summary": "Cajetan glosses 'wisdom' as knowledge that orders and judges others, as their head (Ethics VI). ('liudicativa' is a misprint for 'iudicativa'.)",
+    "claims": [
+      "Wisdom is knowledge that orders and judges other knowledges."
+    ],
+    "concepts": [
+      "wisdom",
+      "ordering and judging"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e2862"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e2885": {
+    "summary": "Aquinas's conclusion: sacred doctrine is wisdom most of all among all human wisdoms, not only in a genus but simply.",
+    "claims": [
+      "Sacred doctrine is maximally wisdom among human wisdoms, in a genus and simply."
+    ],
+    "concepts": [
+      "wisdom simpliciter",
+      "wisdom in genere"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e2862"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e2894": {
+    "summary": "'Simply' qualifies human wisdom just as 'in a genus' does: sacred doctrine is maximally wisdom both compared with wisdoms in a genus and with human wisdom simply.",
+    "claims": [],
+    "concepts": [
+      "wisdom simpliciter",
+      "wisdom in genere"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e2862",
+        "TAcCaj-d1e51-d1e2885"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e2906": {
+    "summary": "Proof: sacred doctrine treats most properly of God as highest cause, so it is most of all wisdom; it treats of God not only as knowable through creatures but as known to himself alone.",
+    "claims": [
+      "Sacred doctrine treats of God most properly, as known to himself alone, hence as highest cause."
+    ],
+    "concepts": [
+      "highest cause",
+      "God as known to himself",
+      "proper knowledge of God"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e2862",
+        "TAcCaj-d1e51-d1e2885"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e2922": {
+    "summary": "On the antecedent: what is naturally hidden to us about God is more proper to God both in knowing and in being. So a science treating God by what is known to him alone treats him by his propria, hence most properly; and since by these propria the first and highest foundations of divine causality are had, it treats him most properly as highest cause.",
+    "claims": [
+      "What is hidden to us about God is most proper to him in knowing and in being.",
+      "Theology knows God ex propriis, hence also the foundations of his causality."
+    ],
+    "concepts": [
+      "propria Dei",
+      "divine causality",
+      "hiddenness of God"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e2862",
+        "TAcCaj-d1e51-d1e2906"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e2946": {
+    "summary": "A caution: 'as he is the highest cause' can be read two ways. If 'as' names God's formal aspect as subject of sacred doctrine, the premise is false, since (a.7) God as God, not as highest cause, is its subject. If it names a special aspect within the range of sacred doctrine's considerations, following deity, it is true: sacred doctrine considers God most properly and thereby also as highest cause, which pertains to wisdom.",
+    "claims": [
+      "God's being highest cause is not the formal subject of theology but a feature following deity within its scope."
+    ],
+    "concepts": [
+      "subject of theology",
+      "Deus ut Deus",
+      "highest cause"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e2862",
+        "TAcCaj-d1e51-d1e2906",
+        "TAcCaj-d1e51-Dd1e3072"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e2977": {
+    "summary": "Proof of the consequence: judgment of lower things is had through the higher cause; so whoever considers the highest cause of a genus is wise in that genus; so whoever considers the absolutely highest cause, God, is most wise; so a science considering God most properly as highest cause is most of all wisdom, in a genus and simply.",
+    "claims": [
+      "Judging through the highest cause makes one wise; considering God as highest cause makes one most wise."
+    ],
+    "concepts": [
+      "wisdom and judgment",
+      "highest cause",
+      "chain of consequences"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e2862",
+        "TAcCaj-d1e51-d1e2906"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e2999": {
+    "summary": "Cajetan reviews each step. The assumption is clear; the first consequence (wise in a genus) is shown from the wise man's office to judge and order, illustrated in building and in human life with scriptural authorities. The second follows by proportion, confirmed by Augustine. The third is self-evident: if considering God makes one wise simply, considering him from his propria makes one wise maximally, beyond the wise man simply, who stops at what is common. Metaphysics knows God only by common notions (being, true, good) or composites of them (pure act, first being).",
+    "claims": [
+      "Metaphysics knows God only through common notions or composites of them.",
+      "Theology exceeds metaphysics as wisdom because it knows God from his propria."
+    ],
+    "concepts": [
+      "metaphysics vs theology",
+      "common notions",
+      "propria Dei",
+      "wisdom simpliciter"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e2862",
+        "TAcCaj-d1e51-d1e2977"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e3051": {
+    "summary": "On the reply to the third objection, the praise of Hierotheus, Dionysius's teacher, as not only learning but 'suffering' divine things: the gift of wisdom is formally in the intellect but causally in the will; 'suffering' means being strongly affected, a habituated, connatural inclination of will to divine things.",
+    "claims": [
+      "The gift of wisdom is formally in the intellect and causally in the will.",
+      "Hierotheus's 'patiens divina' means a connatural affective inclination to divine things."
+    ],
+    "concepts": [
+      "gift of wisdom",
+      "patiens divina",
+      "connaturality",
+      "affect and intellect"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e2862"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-Dd1e2862": {
+    "summary": "Cajetan's commentary on ST I q.1 a.6 (whether sacred doctrine is wisdom). Wisdom is knowledge that orders and judges others; sacred doctrine is wisdom most of all, both in a genus and simply, because it treats God most properly, by what is known to him alone, and so as highest cause. Cajetan cautions that God as highest cause is not the formal subject of theology (that is God as God, a.7) but follows from deity, reviews each step of the argument, and contrasts theology, which knows God from his propria, with metaphysics, which knows him only through common notions. The gift of wisdom, by contrast, is formally intellectual but causally affective (Hierotheus 'suffering' divine things).",
+    "claims": [
+      "Sacred doctrine is the highest wisdom because it knows God from his propria.",
+      "Metaphysics knows God only by common notions; theology exceeds it.",
+      "God as highest cause is a consequence of the subject, not the formal subject of theology.",
+      "The gift of wisdom is formally in the intellect and causally in the will."
+    ],
+    "concepts": [
+      "wisdom",
+      "highest cause",
+      "metaphysics vs theology",
+      "propria Dei",
+      "gift of wisdom"
+    ],
+    "_metadata": {
+      "level": "article",
+      "input_ids": [
+        "TAcCaj-d1e51-d1e2867",
+        "TAcCaj-d1e51-d1e2874",
+        "TAcCaj-d1e51-d1e2885",
+        "TAcCaj-d1e51-d1e2894",
+        "TAcCaj-d1e51-d1e2906",
+        "TAcCaj-d1e51-d1e2922",
+        "TAcCaj-d1e51-d1e2946",
+        "TAcCaj-d1e51-d1e2977",
+        "TAcCaj-d1e51-d1e2999",
+        "TAcCaj-d1e51-d1e3051"
+      ],
+      "generation_method": "descendant_summaries"
+    }
+  },
+  "TAcCaj-d1e51-d1e3077": {
+    "summary": "Rubric 'Commentaria Cardinalis Caietani' opening the commentary on article 7 (whether God is the subject of this science). A printed heading encoded as a paragraph.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e3072",
+        "TAcCaj-d1e51-Hd1e3075"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e3084": {
+    "summary": "Cajetan glosses the title: 'subject' means formal subject and 'God' is taken formally, as God; the question is whether God as God is the formal subject of this science.",
+    "claims": [
+      "The question is whether God as God is the formal subject of theology."
+    ],
+    "concepts": [
+      "formal subject",
+      "Deus inquantum Deus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e3072"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e3097": {
+    "summary": "To grasp 'as God', Cajetan uses Scotus's analysis: as man can be taken quidditatively (rational animal), commonly (substance), per accidens (naturally tame) or relatively (noblest of animals), so God can be considered relatively (as highest cause, by any predicate referring outward), quasi per accidens (by attributes: wise, good, just), commonly (being, act), and compositely (pure act, first being). Prior to all these is God by his proper quiddity, which we name 'deity', first by nature and the foundation of the rest. So the question is whether God under the aspect of his proper quiddity is the formal subject, deity being the formal aspect of the subject as thing.",
+    "claims": [
+      "God can be considered relatively, by attributes, by common notions, or by his proper quiddity.",
+      "Deity, God's proper quiddity, is prior to and the foundation of all other considerations of God.",
+      "The question asks whether deity is the ratio formalis of theology's subject as thing."
+    ],
+    "concepts": [
+      "deitas",
+      "quidditative vs attributal consideration",
+      "Scotus",
+      "ratio formalis subiecti"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e3072",
+        "TAcCaj-d1e51-d1e3084"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e3165": {
+    "summary": "The body does two things: it gives the affirmative conclusion, God is the subject of this science; and it reports others' views.",
+    "claims": [
+      "God is the subject of this science."
+    ],
+    "concepts": [
+      "subject of theology"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e3072",
+        "TAcCaj-d1e51-d1e3734"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e3177": {
+    "summary": "First proof: the object of a power or habit is that under whose aspect all things are referred to it; so the subject of a science is that under whose aspect all things are considered in it; so the subject of this science is God.",
+    "claims": [
+      "The subject of a science is that under whose aspect all is considered in it."
+    ],
+    "concepts": [
+      "subject and object",
+      "ratio sub qua omnia considerantur"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e3072",
+        "TAcCaj-d1e51-d1e3165"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e3190": {
+    "summary": "Steps of the first proof: the antecedent is shown in the object of sight; the first consequence because subject is to science as object to power; the second because in sacred doctrine all is considered under the aspect of God, since all things either are God or are ordered to God as principle or end.",
+    "claims": [
+      "In sacred doctrine all things are considered as God or as ordered to God as principle or end."
+    ],
+    "concepts": [
+      "sub ratione Dei",
+      "principle and end"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e3072",
+        "TAcCaj-d1e51-d1e3177"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e3212": {
+    "summary": "On the first consequence: the proportion 'as object to power, so subject to science' need not hold in every respect, only for the formal aspect. Whether it holds for commonness (the subject being common to all per se subjects) is not at issue, though plainly not required, since God as God, a singular, is posited as the subject.",
+    "claims": [
+      "The subject of theology, God as God, is singular, so a subject need not be common."
+    ],
+    "concepts": [
+      "commonness of subject",
+      "singular subject",
+      "proportion of subject and object"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e3072",
+        "TAcCaj-d1e51-d1e3190"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e3251": {
+    "summary": "Nor does it conflict that Aquinas (In I Sent. prol. a.4) gave the subject of a science the condition of being common by predication: this is true as commonly happens, not necessarily (IV Metaph., the science of the healthy). Or commonness can be saved by predication in recto or in obliquo: God is predicated of all theological matters, which are God, of God, to God or from God. The first answer fits the letter.",
+    "claims": [
+      "Commonness of the subject is usual but not necessary.",
+      "God is predicated, directly or obliquely, of everything theological."
+    ],
+    "concepts": [
+      "commonness by predication",
+      "analogy of the healthy",
+      "Aquinas's Sentences commentary"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e3072",
+        "TAcCaj-d1e51-d1e3212"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e3282": {
+    "summary": "Doubt on the second consequence (all is considered under the aspect of God), simply and ad hominem. Simply, Gregory of Rimini: if God as deity were the subject of theology, ours or the blessed's, everything knowable of God through deity would fall under it, so everything and infinite truths, as in God's own knowledge of himself.",
+    "claims": [
+      "Gregory of Rimini: deity as subject would make theology extend to infinitely many truths."
+    ],
+    "concepts": [
+      "Gregory of Rimini",
+      "extension of theology",
+      "deitas"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e3072",
+        "TAcCaj-d1e51-d1e3190"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e3311": {
+    "summary": "Ad hominem: Aquinas himself (In I Sent. prol. a.4) says the subject of this science is divine being knowable by inspiration, and God only as principal subject.",
+    "claims": [
+      "Aquinas in the Sentences named ens divinum per inspirationem cognoscibile as theology's subject."
+    ],
+    "concepts": [
+      "ens divinum per inspirationem cognoscibile",
+      "Aquinas's Sentences commentary"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e3072",
+        "TAcCaj-d1e51-d1e3282"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e3323": {
+    "summary": "Reply to Gregory, first reason (proposed then rejected): theology, ours or the blessed's, is inadequate to its subject, and the conditional holds only of an adequate science; only God has adequate theology. But this seems worthless, since the formal subject and its science must correspond adequately, or sciences would not be distinguished by their subjects.",
+    "claims": [
+      "A science must correspond adequately to its formal subject, so 'inadequate theology' does not answer Gregory."
+    ],
+    "concepts": [
+      "adequacy of science to subject",
+      "distinction of sciences by subjects"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e3072",
+        "TAcCaj-d1e51-d1e3282"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e3347": {
+    "summary": "Second, accepted reason: the antecedent omits the ratio sub qua, on which depends the adequacy or limitation of what is knowable of the formal subject. God, though infinitely knowable by deity, is knowable within limits as God under the participated light of glory, and within fixed bounds under the light of grace. The conditional should read: if God as God under a light adequate to him were subject; and only the divine light itself is such. Our and the blessed's theology have God as God but under a diminished light, so the science extends as far as the light, measured not by the ratio ut res absolutely but as standing under the ratio ut obiectum.",
+    "claims": [
+      "The extent of a science is measured by the ratio sub qua, not by the ratio ut res alone.",
+      "Our and the blessed's theology have God as God for subject but under a diminished, participated light."
+    ],
+    "concepts": [
+      "ratio sub qua",
+      "lumen gloriae",
+      "lumen gratiae",
+      "limitation of knowledge",
+      "deitas"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e3072",
+        "TAcCaj-d1e51-d1e3282",
+        "TAcCaj-d1e51-Dd1e1509"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e3393": {
+    "summary": "To the ad hominem argument: in the Sentences Aquinas spoke opining, following the conditions others gave for a subject ('if we want to posit a subject in which all these conditions are saved'); here he determines assertively what he had already begun there (all is considered under the aspect of God). This is to be held simply, that taken as opinion.",
+    "claims": [
+      "The Summa's position is assertive; the Sentences' definition of the subject was opinative."
+    ],
+    "concepts": [
+      "development in Aquinas",
+      "assertive vs opinative"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e3072",
+        "TAcCaj-d1e51-d1e3311"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e3415": {
+    "summary": "Second proof: the subject of principles and of the whole science is the same; God is the subject of the principles, the articles of faith; so God is the subject of the whole science. The major because the whole science is virtually contained in the principles.",
+    "claims": [
+      "The articles of faith, of which God is subject, virtually contain all of theology."
+    ],
+    "concepts": [
+      "virtual containment",
+      "articles of faith as principles"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e3072",
+        "TAcCaj-d1e51-d1e3165"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e3431": {
+    "summary": "Doubt on the premise that the whole science is virtually contained in its principles: it seems to oppose Aquinas's doctrine. If so, it is contained in the subject of the principles; so there could not be one science of two disparate species, or of genus and species, according to what is proper to each. Yet for Aquinas the science of triangle, square and figure, even as to their propria, is one in species (I-II, Post. An. I).",
+    "claims": [
+      "Virtual containment of a science in its subject seems to exclude one science of several species, contrary to Aquinas."
+    ],
+    "concepts": [
+      "virtual containment",
+      "unity of science",
+      "genus and species"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e3072",
+        "TAcCaj-d1e51-d1e3415"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e3460": {
+    "summary": "The steps of the objection: principles are made from the subject's ratio; the subject of principles and science is the same; the science of an entirely disparate species is not virtually contained in another species or in the genus, as the properties of one species are not.",
+    "claims": [],
+    "concepts": [
+      "virtual containment",
+      "properties of species"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e3072",
+        "TAcCaj-d1e51-d1e3431"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e3479": {
+    "summary": "The objection must be answered simply, not only ad hominem, since virtual containment raises the problem in itself. Scotus (prol. q.3), holding that virtual containment of all truths of a science constitutes the formal subject, accepts the objection's conclusion, which Cajetan thinks false.",
+    "claims": [
+      "Scotus accepts that a science extends only as far as its subject virtually contains, which Cajetan rejects."
+    ],
+    "concepts": [
+      "Scotus",
+      "virtual containment",
+      "formal subject"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e3072",
+        "TAcCaj-d1e51-d1e3431"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e3501": {
+    "summary": "Two opinions on this containment. Scotus: the subject must primarily contain virtually, as sufficient cause, all truths of the science, because it contains the immediate propositions that contain the science, and because it is the adequate cause of the habit. On this view there are as many sciences as rationes of things not virtually contained in one another: one science of animal as such, another of ox as ox, another of lion as lion.",
+    "claims": [
+      "For Scotus the subject must be sufficient cause of all truths of its science.",
+      "On Scotus's view, sciences multiply with every formal ratio not contained in another."
+    ],
+    "concepts": [
+      "Scotus",
+      "virtual containment as sufficient cause",
+      "multiplication of sciences"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e3072",
+        "TAcCaj-d1e51-d1e3479"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e3547": {
+    "summary": "Aquinas's view: sciences are divided not as things absolutely but as knowable. The formal subject requires that by its aspect all things be attained by the science, and that it contain the whole science virtually, not as cause sufficient in itself (Scotus) but as first cause sufficient in its order; taken with what participates in it or is attributed to it, it becomes simply sufficient. A simply sufficient cause is the adequate cause (subject of its proper property); a cause sufficient in its order is complete in its rank though insufficient alone (the sun as cause of Socrates). So first principles contain all truths as first propositions, conclusions being known from them together with secondary, proximate premises.",
+    "claims": [
+      "The subject virtually contains its science as first cause in its order, not as adequate sufficient cause.",
+      "Taken with what participates in it, the subject is simply sufficient.",
+      "Conclusions follow from first principles together with proximate premises."
+    ],
+    "concepts": [
+      "virtual containment as first cause",
+      "causa sufficiens in suo ordine",
+      "participation",
+      "Aquinas vs Scotus on scientific subject"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e3072",
+        "TAcCaj-d1e51-d1e3501"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e3602": {
+    "summary": "Illustration from arithmetic: not all properties known in the science of number are contained adequately in number in itself, else the properties of two and three would not be known there; but number contains them as first root, and as distinct and participated in two and three it is their adequate subject. So principles with number as subject contain all truths as first causes, sufficient to infer all conclusions only with propositions about two or three as proximate causes. This holds in the order of the knowable, whatever about natural being.",
+    "claims": [
+      "Number contains the properties of particular numbers as their first root, not adequately.",
+      "Principles infer all conclusions only with proximate premises about species."
+    ],
+    "concepts": [
+      "arithmetic example",
+      "prima radix",
+      "virtual containment"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e3072",
+        "TAcCaj-d1e51-d1e3547"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e3646": {
+    "summary": "On this view one science in species can treat a genus and many species according to their propria.",
+    "claims": [
+      "One science can treat a genus and its species according to their propria."
+    ],
+    "concepts": [
+      "unity of science",
+      "genus and species"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e3072",
+        "TAcCaj-d1e51-d1e3547",
+        "TAcCaj-d1e51-d1e3431"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e3655": {
+    "summary": "What, then, limits one science? Sciences are limited by species of the knowable as such, not species of things; as many genera and species fall under one science as fall under one knowable species. The formal ratio of things that first grounds that knowable species, to which the constitutive mode of abstraction, definition or knowing first belongs, is the formal ratio of the subject and first root of all in the science.",
+    "claims": [
+      "Sciences are bounded by species of the knowable, not of things.",
+      "The formal subject is the ratio that first grounds the knowable species."
+    ],
+    "concepts": [
+      "limits of a science",
+      "scibile ut sic",
+      "formal subject"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e3072",
+        "TAcCaj-d1e51-d1e3547",
+        "TAcCaj-d1e51-Dd1e1509"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e3685": {
+    "summary": "That such virtual containment suffices for subject and principles is shown by the practice of mathematics and natural science, which treat properly the properties of many species (triangle, quadrangle) that cannot be adequately contained in the subject of geometry.",
+    "claims": [
+      "The practice of the sciences shows that adequate containment is not required."
+    ],
+    "concepts": [
+      "practice of sciences",
+      "geometry"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e3072",
+        "TAcCaj-d1e51-d1e3655"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e3703": {
+    "summary": "Reply to Scotus's two reasons: the first is answered. To the second (the subject as adequate cause of the habit contains it virtually): the subject can be taken in itself or as found in what participates in it, and containing as adequate or as first cause. The subject in itself contains the whole habit as first cause (as the sun contains the whole man as superior cause); the subject in itself and in participants contains the whole habit adequately. So the doubt is solved both simply and ad hominem.",
+    "claims": [
+      "The subject in itself contains its whole science as first cause; with its participants, adequately."
+    ],
+    "concepts": [
+      "Scotus",
+      "adequate vs first cause",
+      "participation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e3072",
+        "TAcCaj-d1e51-d1e3501",
+        "TAcCaj-d1e51-d1e3547"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e3734": {
+    "summary": "On the body's second part, the three other assignments of the subject: Peter Lombard's (things and signs), Hugh of St Victor's (works of restoration) and Grosseteste's (the whole Christ). Cajetan notes Aquinas's modesty: he excuses them as attending to the matter, not the formal subject, and reduces all to his own formal subject, saying all are treated in relation to God.",
+    "claims": [
+      "Other assignments of theology's subject concern its matter, not its formal subject, and reduce to God."
+    ],
+    "concepts": [
+      "subject of theology",
+      "Peter Lombard",
+      "Hugh of St Victor",
+      "Grosseteste",
+      "material vs formal subject"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e3072",
+        "TAcCaj-d1e51-d1e3165"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-Dd1e3072": {
+    "summary": "Cajetan's commentary on ST I q.1 a.7 (whether God is the subject of this science). Using Scotus's analysis of ways of considering God, he specifies the question: whether God under his proper quiddity, deity, is the formal subject. He defends both of Aquinas's proofs. Against the objection that a subject must be common, he argues that God as singular can be subject; against Gregory of Rimini (deity as subject would make theology infinite) he replies that the extent of a science is measured by its ratio sub qua, so our and the blessed's theology have God as God for subject under a diminished light; and he treats Aquinas's Sentences account (ens divinum per inspirationem cognoscibile) as opinion superseded by the Summa. On the second proof he develops at length, against Scotus, the Thomist theory of virtual containment: a subject contains its science as first cause in its order, not as adequate sufficient cause, so one science can treat a genus and many species; sciences are bounded by species of the knowable, not of things. Other assignments (Lombard, Hugh, Grosseteste) name the matter, not the formal subject.",
+    "claims": [
+      "God as God, under the ratio of deity, is the formal subject of theology.",
+      "A science's extent is measured by its ratio sub qua; our theology has God as subject under a diminished light.",
+      "The subject contains its science virtually as first cause, not as adequate cause, against Scotus.",
+      "Sciences are limited by species of the knowable, not of things."
+    ],
+    "concepts": [
+      "subject of theology",
+      "deitas",
+      "ratio sub qua",
+      "virtual containment",
+      "Scotus",
+      "Gregory of Rimini",
+      "unity of science"
+    ],
+    "_metadata": {
+      "level": "article",
+      "input_ids": [
+        "TAcCaj-d1e51-d1e3077",
+        "TAcCaj-d1e51-d1e3084",
+        "TAcCaj-d1e51-d1e3097",
+        "TAcCaj-d1e51-d1e3165",
+        "TAcCaj-d1e51-d1e3177",
+        "TAcCaj-d1e51-d1e3190",
+        "TAcCaj-d1e51-d1e3212",
+        "TAcCaj-d1e51-d1e3251",
+        "TAcCaj-d1e51-d1e3282",
+        "TAcCaj-d1e51-d1e3311",
+        "TAcCaj-d1e51-d1e3323",
+        "TAcCaj-d1e51-d1e3347",
+        "TAcCaj-d1e51-d1e3393",
+        "TAcCaj-d1e51-d1e3415",
+        "TAcCaj-d1e51-d1e3431",
+        "TAcCaj-d1e51-d1e3460",
+        "TAcCaj-d1e51-d1e3479",
+        "TAcCaj-d1e51-d1e3501",
+        "TAcCaj-d1e51-d1e3547",
+        "TAcCaj-d1e51-d1e3602",
+        "TAcCaj-d1e51-d1e3646",
+        "TAcCaj-d1e51-d1e3655",
+        "TAcCaj-d1e51-d1e3685",
+        "TAcCaj-d1e51-d1e3703",
+        "TAcCaj-d1e51-d1e3734"
+      ],
+      "generation_method": "descendant_summaries"
+    }
+  },
+  "TAcCaj-d1e51-d1e3760": {
+    "summary": "Rubric 'Commentaria Cardinalis Caietani' opening the commentary on article 8 (whether this doctrine is argumentative). A printed heading encoded as a paragraph.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e3755",
+        "TAcCaj-d1e51-Hd1e3758"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e3767": {
+    "summary": "Cajetan glosses 'argumentative' as probative of what it teaches, as opposed to simply proposing it, which is what Scotus claimed against a.2.",
+    "claims": [
+      "The question is whether theology proves its teachings or only proposes them, as Scotus said."
+    ],
+    "concepts": [
+      "argumentation in theology",
+      "Scotus"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e3755",
+        "TAcCaj-d1e51-d1e902"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e3778": {
+    "summary": "Aquinas's three conclusions: sacred doctrine does not argue to prove its principles but from them to conclusions; it disputes by argument against those who deny its principles if they grant something of it; against those who deny its principles and grant nothing, it disputes only by solving their arguments. The principles meant are the complex principles of this science, the articles of faith.",
+    "claims": [
+      "Theology does not prove its principles but argues from them.",
+      "Against those who grant some articles, theology argues from them.",
+      "Against those who grant none, theology can only solve objections."
+    ],
+    "concepts": [
+      "articles of faith as principles",
+      "disputation with heretics and unbelievers",
+      "solving objections"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e3755"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e3800": {
+    "summary": "Proof of the first conclusion: no science proves its own principles, but proves conclusions from them; the second part is confirmed by the Apostle (1 Cor 15, the resurrection of Christ proving the general resurrection). The section numeral is misread as 'IIT.' for III.",
+    "claims": [
+      "No science proves its own principles."
+    ],
+    "concepts": [
+      "principles of science",
+      "1 Cor 15"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e3755",
+        "TAcCaj-d1e51-d1e3778"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e3810": {
+    "summary": "The second and third conclusions are first proved together: the highest of the physical sciences (metaphysics) disputes against those who deny its principles and defends itself at least by solving if they grant nothing; so does this doctrine, being supreme.",
+    "claims": [
+      "As supreme science, theology, like metaphysics, defends its principles against deniers."
+    ],
+    "concepts": [
+      "metaphysics as supreme science",
+      "defence of principles"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e3755",
+        "TAcCaj-d1e51-d1e3778"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e3830": {
+    "summary": "Then separately: the second, since against heretics we prove one article from another; the third, since there can be no demonstrative argument against infallible truth, so all arguments against this science are solvable, because it rests on infallible truth.",
+    "claims": [
+      "All arguments against the faith are solvable, since nothing demonstrative can oppose infallible truth."
+    ],
+    "concepts": [
+      "infallible truth",
+      "solubility of objections",
+      "heretics"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e3755",
+        "TAcCaj-d1e51-d1e3810"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e3846": {
+    "summary": "On the third conclusion: the theologian can solve philosophers' arguments against the faith in two ways. From what is believed (denying that whatever is numerically one is one hypostasis, because God is triune), a solution that solves only by believing; or from what is known, simply or in a respect, e.g. denying the premise for an infinite thing, not because one knows the contrary but because one knows negatively that no effective middle proves it (knowing negatively = the intellect being compelled by no middle). The sentence 'theologus solvit ex scitis / quoad hoc' is split across this paragraph and the next.",
+    "claims": [
+      "Theological solutions are either from believed premises or from things known.",
+      "One can know negatively that no argument compels the intellect."
+    ],
+    "concepts": [
+      "solution of objections",
+      "scire negative",
+      "Trinity and hypostasis",
+      "believed vs known premises"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e3755",
+        "TAcCaj-d1e51-d1e3830",
+        "TAcCaj-d1e51-d1e3875"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e3875": {
+    "summary": "Continuation of the previous paragraph's split sentence: the theologian solves 'from things known in a respect'; sometimes also from things known simply, as when he answers an argument against the accidents in the Eucharist by noting that an accident's being is not actual but aptitudinal inherence.",
+    "claims": [
+      "Some objections are solved from things simply known, e.g. that accidents' being is aptitudinal inherence."
+    ],
+    "concepts": [
+      "Eucharist",
+      "accidents without subject",
+      "aptitudinal inherence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e3755",
+        "TAcCaj-d1e51-d1e3846"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e3888": {
+    "summary": "Cajetan reads Aquinas's text as referring to the second, knowledge-based kind of theological solution. Against the objection that such a solution is not the theologian's as theologian, since not from theological principles: theology not only uses its own principles but makes foreign ones its own, using other sciences' propositions for its defence because of us (a.5 ad 2). Purely theological truths must flow from theological principles; ministerial theological truths need only serve, and such solutions are of that kind.",
+    "claims": [
+      "Theology makes the propositions of other sciences its own by using them ministerially.",
+      "Solutions from natural knowledge are ministerially theological."
+    ],
+    "concepts": [
+      "ministerial use of philosophy",
+      "theologalia ministerialiter",
+      "theology's own vs foreign principles"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e3755",
+        "TAcCaj-d1e51-d1e3846",
+        "TAcCaj-d1e51-Dd1e2619"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e3914": {
+    "summary": "So those who attribute to theology only solutions from believed premises err, failing to distinguish solving from proving: proof requires evident premises, while solution can use premises not seen to be false, even if not known to be true. Hence the theologian can always solve, his intellect never being compelled by a proposition contrary to the faith, though he does not see its truth.",
+    "claims": [
+      "Proving requires evident premises; solving needs only premises not seen to be false.",
+      "The theologian can always solve objections without seeing the truth of the faith."
+    ],
+    "concepts": [
+      "proof vs solution",
+      "non-coaction of the intellect",
+      "inevidence of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e3755",
+        "TAcCaj-d1e51-d1e3888"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e3937": {
+    "summary": "On the proof of the third conclusion: knowing that all arguments against faith are solvable differs from knowing how to solve them. The first is proved in the letter from a believed premise (this doctrine rests on infallible truth), so it is not evident to us. The second consists in practice, of which Contra Gentiles is full; since solution requires only non-compulsion of the intellect, shown in the act of solving, knowing how to solve is not believing nor from belief except occasionally, in that belief prompts us to look for the flaws in contrary arguments. Neglect of this distinction has led some astray.",
+    "claims": [
+      "That all objections are solvable is believed, not evident.",
+      "Actually solving objections is a work of reason, prompted but not grounded by faith."
+    ],
+    "concepts": [
+      "solubility of objections",
+      "faith as occasion of inquiry",
+      "Contra Gentiles",
+      "certitude of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e3755",
+        "TAcCaj-d1e51-d1e3830",
+        "TAcCaj-d1e51-d1e3914"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e3974": {
+    "summary": "On the reply to the second objection: Aquinas lists Scripture's authorities (proper and necessary), the doctors' authorities (proper but probable), human reasons, and philosophers' authorities (foreign and probable), assigning no place to human reasons. Cajetan explains: human reason here is argument drawing force from natural light alone, demonstrative or probable; either belongs to some physical science and is foreign to the theological knowable. Since no physical demonstration applies to theological truths as such (which resolve into principles evident by divine, not natural, light), theology proceeds from natural reason as from foreign and probable sources, so the philosophers' place covers natural reason too.",
+    "claims": [
+      "Natural reason, demonstrative or probable, is foreign to theology as such.",
+      "Theological truths resolve into principles evident by divine light, not natural light.",
+      "Natural reason shares the place of philosophers' authority: foreign and probable."
+    ],
+    "concepts": [
+      "loci theologici",
+      "authority of Scripture",
+      "authority of doctors",
+      "natural reason in theology",
+      "foreign vs proper sources"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e3755"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e4033": {
+    "summary": "A doubt not to be hidden: if theology uses natural reasons only as foreign and probable, why did the speculative doctors labour so much on them, and why is Contra Gentiles full of them? Either they do not teach theology, or they lingered too long on foreign matters.",
+    "claims": [
+      "If philosophy is foreign to theology, the scholastic use of natural reason seems misplaced."
+    ],
+    "concepts": [
+      "role of philosophy in theology",
+      "Contra Gentiles"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e3755",
+        "TAcCaj-d1e51-d1e3974"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e4049": {
+    "summary": "Reply: metaphysical and natural demonstrations used in sacred doctrine are simply foreign, but as handmaids of theology (to destroy positions opposed to its conclusions or principles, to solve arguments against it, or to establish what it treats secondarily, that God exists, is one, immortal) they are not foreign; theology proceeds from them as proper, sometimes necessary, but ministerially, because of our intellect's weakness (a.5 ad 2). The speculative doctors used philosophical reasons for these three ends, so that learned men, finding the faith not contrary to reason, might more easily adhere to it or at least not despise it.",
+    "claims": [
+      "Philosophical demonstrations are foreign to theology simply but proper to it ministerially.",
+      "Philosophy serves theology to refute errors, solve objections and establish preambles.",
+      "Philosophy in theology helps the learned see the faith is not contrary to reason."
+    ],
+    "concepts": [
+      "philosophy as handmaid",
+      "preambles of faith",
+      "ministerial use",
+      "apologetics"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e3755",
+        "TAcCaj-d1e51-d1e4033",
+        "TAcCaj-d1e51-Dd1e2619"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e4091": {
+    "summary": "Support from the letter: that such reasons become proper to this science as handmaids, because of us, follows from the third conclusion and its manifestation, since objections can be solved sufficiently only from philosophical reasons; if theologians answered philosophers only from believed premises, they would be ridiculous to them.",
+    "claims": [
+      "Philosophical objections must be answered with philosophical reasons, not merely from faith."
+    ],
+    "concepts": [
+      "solving objections",
+      "apologetics"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e3755",
+        "TAcCaj-d1e51-d1e4049",
+        "TAcCaj-d1e51-d1e3778"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e4109": {
+    "summary": "Cajetan distinguishes human reason from propositions known by human reason. The letter implies that theology proceeds from human reason as from foreign sources, since propositions known by natural light as such are foreign. But many propositions known by natural light and demonstration, taken in themselves, are truly and properly theological under another light (a.1 ad 2): God exists, is one, is good. When the theologian argues from them he argues from proper premises, though not known only in the proper way, being both revealed and known.",
+    "claims": [
+      "Some truths known by natural reason (God exists, is one, good) are properly theological under the revealed light.",
+      "Such truths are both revealed and scientifically known."
+    ],
+    "concepts": [
+      "preambles of faith",
+      "natural light vs divine light",
+      "propria theologiae"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e3755",
+        "TAcCaj-d1e51-d1e3974",
+        "TAcCaj-d1e51-Dd1e101"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-Dd1e3755": {
+    "summary": "Cajetan's commentary on ST I q.1 a.8 (whether this doctrine is argumentative), answering Scotus's claim that theology only proposes. Theology does not prove its principles, the articles of faith, but argues from them to conclusions, argues from shared articles against heretics, and against unbelievers can only solve objections, since nothing demonstrative can oppose infallible truth. Cajetan distinguishes solutions from believed premises and from things known (including 'negative' knowledge that no argument compels), and proof (requiring evidence) from solution (requiring only that the intellect not be compelled): that all objections are solvable is believed, but solving them is a work of reason. On Aquinas's list of authorities he places natural reason with the philosophers, as foreign and probable to theology simply, yet proper to it ministerially, as handmaid used to refute errors, solve objections and establish preambles like God's existence and unity, because of our weakness; and some naturally known truths are themselves properly theological under the revealed light.",
+    "claims": [
+      "Theology argues from the articles, not to them.",
+      "All objections against faith are solvable, but this is believed, not evident.",
+      "Solving objections needs only the absence of compelling argument, not evidence.",
+      "Philosophy is foreign to theology simply but proper to it ministerially."
+    ],
+    "concepts": [
+      "theological argumentation",
+      "articles of faith",
+      "solution vs proof",
+      "philosophy as handmaid",
+      "preambles of faith",
+      "Scotus"
+    ],
+    "_metadata": {
+      "level": "article",
+      "input_ids": [
+        "TAcCaj-d1e51-d1e3760",
+        "TAcCaj-d1e51-d1e3767",
+        "TAcCaj-d1e51-d1e3778",
+        "TAcCaj-d1e51-d1e3800",
+        "TAcCaj-d1e51-d1e3810",
+        "TAcCaj-d1e51-d1e3830",
+        "TAcCaj-d1e51-d1e3846",
+        "TAcCaj-d1e51-d1e3875",
+        "TAcCaj-d1e51-d1e3888",
+        "TAcCaj-d1e51-d1e3914",
+        "TAcCaj-d1e51-d1e3937",
+        "TAcCaj-d1e51-d1e3974",
+        "TAcCaj-d1e51-d1e4033",
+        "TAcCaj-d1e51-d1e4049",
+        "TAcCaj-d1e51-d1e4091",
+        "TAcCaj-d1e51-d1e4109"
+      ],
+      "generation_method": "descendant_summaries"
+    }
+  },
+  "TAcCaj-d1e51-d1e4146": {
+    "summary": "Rubric 'Commentaria Cardinalis Caietani' opening the commentary on article 9 (whether Holy Scripture should use metaphors). A printed heading encoded as a paragraph.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e4141",
+        "TAcCaj-d1e51-Hd1e4144"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e4153": {
+    "summary": "Cajetan defines using metaphors: using expressions not true of their subjects in their proper sense but by likeness to what they properly signify, as 'our God is a consuming fire' (Heb 12:29). The question arises from Posterior Analytics II, which forbids metaphors in sciences.",
+    "claims": [
+      "A metaphor is predication by likeness, not proper signification.",
+      "Aristotle bars metaphors from science, which raises the question for theology."
+    ],
+    "concepts": [
+      "metaphor",
+      "proper vs figurative signification",
+      "scientific language"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e4141"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e4175": {
+    "summary": "Aquinas's conclusion: sacred doctrine fittingly uses metaphors from bodily things for divine and spiritual things.",
+    "claims": [
+      "Sacred doctrine fittingly uses bodily metaphors for spiritual things."
+    ],
+    "concepts": [
+      "metaphor",
+      "spiritual through corporeal"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e4141"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e4184": {
+    "summary": "First proof: God provides for all according to their nature; it is natural to man to be led to intelligibles through sensibles, since all our knowledge begins in sense; so spiritual things are fittingly taught under bodily likenesses. Confirmed by Dionysius.",
+    "claims": [
+      "Because human knowledge begins in sense, spiritual truths are fittingly taught through bodily images."
+    ],
+    "concepts": [
+      "providence according to nature",
+      "knowledge from sense",
+      "Dionysius"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e4141",
+        "TAcCaj-d1e51-d1e4175"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e4203": {
+    "summary": "Second proof: sacred doctrine is proposed to all men in common (Rom 1); many are unable to grasp intelligibles in themselves but can grasp them thus.",
+    "claims": [
+      "Scripture addresses all, including those who cannot grasp intelligibles directly."
+    ],
+    "concepts": [
+      "universality of Scripture",
+      "the unlearned"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e4141",
+        "TAcCaj-d1e51-d1e4175"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e4221": {
+    "summary": "Doubt on the reply to the first objection, which speaks of metaphors used for necessity and utility: no necessity has been shown; the second reason shows only utility, the first only fittingness, since our connaturality with sensibles does not require other sensibles, i.e. metaphors. And nothing taught metaphorically in Scripture could not be taught properly.",
+    "claims": [
+      "Metaphors in Scripture seem useful and fitting but not necessary."
+    ],
+    "concepts": [
+      "necessity vs fittingness",
+      "metaphor"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e4141",
+        "TAcCaj-d1e51-d1e4184",
+        "TAcCaj-d1e51-d1e4203"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e4250": {
+    "summary": "Reply: using metaphors is in a way necessary and in a way not, relative to man as wayfarer, not only to the less capable. It is necessary for better attaining the end, knowledge of God, as the first reason shows: since man naturally knows intelligibles only through sensibles, if he is to know spiritual things easily and in his own way, metaphors supply for the spiritual species we lack. It is not necessary simply, since without metaphors (though not without phantasms) man could grasp what is said, less easily.",
+    "claims": [
+      "Metaphors are necessary for the wayfarer for the better attainment of knowledge of God, not simply.",
+      "Metaphors supply for the lacking spiritual species of spiritual things."
+    ],
+    "concepts": [
+      "necessity ad melius esse",
+      "phantasms",
+      "wayfarer's knowledge of God"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e4141",
+        "TAcCaj-d1e51-d1e4221"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e4292": {
+    "summary": "So the objections are solved: the first reason, by showing fittingness, shows necessity for the better. To Dionysius's 'it is impossible' in the letter: impossible is distinguished as necessary is, and means it is necessary that the divine ray not shine on us otherwise.",
+    "claims": [
+      "Dionysius's 'impossible' means necessary for the better, not absolutely."
+    ],
+    "concepts": [
+      "Dionysius",
+      "modes of necessity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e4141",
+        "TAcCaj-d1e51-d1e4250"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-Dd1e4141": {
+    "summary": "Cajetan's commentary on ST I q.1 a.9 (whether Scripture should use metaphors). He defines metaphor as predication by likeness, notes Aristotle's ban on metaphors in science, and expounds Aquinas's two reasons: man knows intelligibles through sensibles, and Scripture is for all. To the doubt that metaphor is only fitting, not necessary, he answers that it is necessary for the wayfarer not simply but for the better attainment of knowledge of God, since metaphors supply for the spiritual species we lack; Dionysius's 'impossible' is read in the same qualified sense.",
+    "claims": [
+      "Bodily metaphors suit human knowledge, which begins in sense, and Scripture's universal audience.",
+      "Metaphors are necessary for the wayfarer not absolutely but for better knowledge of God."
+    ],
+    "concepts": [
+      "metaphor",
+      "Scripture",
+      "knowledge through sensibles",
+      "necessity ad melius"
+    ],
+    "_metadata": {
+      "level": "article",
+      "input_ids": [
+        "TAcCaj-d1e51-d1e4146",
+        "TAcCaj-d1e51-d1e4153",
+        "TAcCaj-d1e51-d1e4175",
+        "TAcCaj-d1e51-d1e4184",
+        "TAcCaj-d1e51-d1e4203",
+        "TAcCaj-d1e51-d1e4221",
+        "TAcCaj-d1e51-d1e4250",
+        "TAcCaj-d1e51-d1e4292"
+      ],
+      "generation_method": "descendant_summaries"
+    }
+  },
+  "TAcCaj-d1e51-d1e4320": {
+    "summary": "Rubric 'Commentaria Cardinalis Caietani' opening the commentary on article 10 (whether one text of Scripture has several senses). A printed heading encoded as a paragraph.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e4315",
+        "TAcCaj-d1e51-Hd1e4318"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e4327": {
+    "summary": "The title is clear. Aquinas's first conclusion: sacred doctrine has several senses under one letter, literal and spiritual, the spiritual being threefold, allegorical, moral and anagogical.",
+    "claims": [
+      "Scripture has a literal and a threefold spiritual sense (allegorical, moral, anagogical)."
+    ],
+    "concepts": [
+      "senses of Scripture",
+      "literal sense",
+      "spiritual sense"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e4315"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e4343": {
+    "summary": "Proof from the difference of authors: the author of this doctrine is God, of others man; God can adapt both words and things to signify, man only words; so in this science words and things signify; so it has a literal sense (by words) and a spiritual or mystical sense (by things).",
+    "claims": [
+      "Because God is author, things as well as words signify in Scripture.",
+      "The literal sense follows the signification of words; the spiritual sense, that of things."
+    ],
+    "concepts": [
+      "divine authorship",
+      "signification of things",
+      "literal vs mystical sense"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e4315",
+        "TAcCaj-d1e51-d1e4327"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e4369": {
+    "summary": "The second part, the threefold spiritual sense, is explained by distinguishing three kinds of figuration, as the letter makes clear.",
+    "claims": [],
+    "concepts": [
+      "allegorical, moral, anagogical senses"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e4315",
+        "TAcCaj-d1e51-d1e4327"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e4377": {
+    "summary": "Cajetan analyses 'adapting things to signify': things can be made signs either in their very coming to be, made both as things and as signs, or adventitiously, existing things taken as signs. The latter is not proper to God: men can read the deeds in other histories as signs of future deeds, not only as models. The former, particularly (a man performing acts or making an artefact meant to signify), is also within human power. But that all deeds narrated in so many histories, as pertaining to a doctrine, are by their constitution signs of other things exceeds human power: this is proper to God and makes this doctrine excel.",
+    "claims": [
+      "Men can make particular things signs or read events as signs, but only God can make all narrated events signs by their constitution.",
+      "The spiritual sense of Scripture rests on God's ordering of history itself."
+    ],
+    "concepts": [
+      "signification of things",
+      "providential history",
+      "typology",
+      "divine authorship"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e4315",
+        "TAcCaj-d1e51-d1e4343"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e4434": {
+    "summary": "So the letter means that adapting all things pertaining to the doctrine to be signs as they come to be is proper to this doctrine, since only its Author can do it. The rock from which water flowed for the Jews in the desert was not made a sign of Christ by our invention; water flowed so that it might truly be a fount and a sign of Christ, the fount of spiritual water (1 Cor 10:4, 'the rock was Christ').",
+    "claims": [
+      "Scriptural types like the rock in the desert were made signs of Christ in their very happening."
+    ],
+    "concepts": [
+      "typology",
+      "rock as Christ",
+      "divine authorship of history"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e4315",
+        "TAcCaj-d1e51-d1e4377"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e4460": {
+    "summary": "Aquinas's second conclusion: it is not unfitting that one text of Scripture have several senses according to the literal sense.",
+    "claims": [
+      "One scriptural text can have several literal senses."
+    ],
+    "concepts": [
+      "plurality of literal senses"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e4315"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e4467": {
+    "summary": "Proved by reason, since the author of Scripture is God, who comprehends all at once, and the literal sense is what the author intends; and by Augustine, Confessions XII.",
+    "claims": [
+      "Since the literal sense is what the author intends and God intends all at once, several literal senses are possible."
+    ],
+    "concepts": [
+      "literal sense as authorial intention",
+      "divine intellect",
+      "Augustine"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e4315",
+        "TAcCaj-d1e51-d1e4460"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e4480": {
+    "summary": "Doubt: if the literal sense can be multiplied, there will be no certainty about which sense is intended, each preferring his own; since God's intention is known no other way, all expositions must be accepted as literal or none.",
+    "claims": [
+      "Multiple literal senses seem to destroy certainty about Scripture's meaning."
+    ],
+    "concepts": [
+      "certainty of interpretation",
+      "literal sense"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e4315",
+        "TAcCaj-d1e51-d1e4460"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-d1e4496": {
+    "summary": "Reply: a text with many expositions either admits them both absolutely and in relation to the rest of the faith, and then their multiplicity exercises us and witnesses to the Author's dignity (Augustine); or admits them in itself but not when compared with other texts, and then comparison excludes the conflicting ones and admits the rest. Nothing necessary for salvation is in Scripture that is not clearly taught in the literal sense somewhere (reply to the first objection). And if comparison with a clear text fails, comparison with the authority of the Church never does: through it we are certified about the literal sense and made certain of Scripture itself (Augustine, Contra epistulam Fundamenti: 'I would not believe the Gospel unless the authority of the Church moved me').",
+    "claims": [
+      "Expositions are tested by comparison with other texts and the rule of faith.",
+      "Everything necessary for salvation is clearly taught literally somewhere in Scripture.",
+      "The Church's authority certifies both the literal sense and Scripture itself."
+    ],
+    "concepts": [
+      "certainty of interpretation",
+      "analogy of faith",
+      "authority of the Church",
+      "Augustine, Contra Fundamentum",
+      "sufficiency of Scripture for salvation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e51-Dd1e4315",
+        "TAcCaj-d1e51-d1e4480"
+      ]
+    }
+  },
+  "TAcCaj-d1e51-Dd1e4315": {
+    "summary": "Cajetan's commentary on ST I q.1 a.10 (whether one text of Scripture has several senses). He expounds Aquinas's first conclusion (a literal sense from words, a spiritual sense from things, since God the author can make things signify) by analysing how things become signs: only God can make all narrated history signs in its very happening, as the rock in the desert was made a sign of Christ. On the second conclusion (several literal senses are possible, since the literal sense is the author's intention and God intends all at once), he meets the objection that certainty would vanish: conflicting readings are excluded by comparison with other texts, all things necessary for salvation are clearly taught literally somewhere, and the authority of the Church certifies both the literal sense and Scripture itself.",
+    "claims": [
+      "Things as well as words signify in Scripture because God authors history.",
+      "Several literal senses are possible because the literal sense is God's intention.",
+      "Certainty of interpretation is secured by comparison of texts and by the authority of the Church, which also certifies Scripture."
+    ],
+    "concepts": [
+      "senses of Scripture",
+      "typology",
+      "literal sense",
+      "authority of the Church",
+      "certainty"
+    ],
+    "_metadata": {
+      "level": "article",
+      "input_ids": [
+        "TAcCaj-d1e51-d1e4320",
+        "TAcCaj-d1e51-d1e4327",
+        "TAcCaj-d1e51-d1e4343",
+        "TAcCaj-d1e51-d1e4369",
+        "TAcCaj-d1e51-d1e4377",
+        "TAcCaj-d1e51-d1e4434",
+        "TAcCaj-d1e51-d1e4460",
+        "TAcCaj-d1e51-d1e4467",
+        "TAcCaj-d1e51-d1e4480",
+        "TAcCaj-d1e51-d1e4496"
+      ],
+      "generation_method": "descendant_summaries"
+    }
+  },
+  "TAcCaj-d1e51": {
+    "summary": "Cajetan's commentary on Aquinas, Summa theologiae I q.1 (on sacred doctrine, aa.1-10); the transcription gives only Cajetan's commentary, each article glossing Aquinas's title, restating his conclusions and then raising doubts against Scotus, Aureoli, Durandus, Gregory of Rimini and others. Article 1 defines sacred doctrine as revealed knowledge qua teaching, abstracting from faith and science, contained in faith and begetting it, and defends the supernatural end against Scotus. Article 2 is the heart: theology is a science subalternated to the science of God and the blessed, subalternation consisting in principles inevident in themselves but evident in the higher science; divine science is the per se habit of these principles, faith only the per accidens habit in wayfarers; in us theology is imperfect but genuine science, a habit distinct from faith, and it will remain in heaven when faith ceases. Article 3 grounds theology's unity in its ratio sub qua, the light of revelation, which is generically one and divides into the evident light of the blessed, the revealing light of our theology and the inevident light of faith. Article 4 makes theology a higher-order science containing speculative and practical eminently, as an impression of God's own knowledge; article 5 makes it most certain in itself though not for us, and noblest in end; article 6 the highest wisdom, knowing God ex propriis beyond metaphysics; article 7 gives God as God (deity) as its formal subject, with an anti-Scotist theory of virtual containment. Article 8 has theology argue from the articles, solve all objections (which is believed, not evident), and use philosophy as a ministerial handmaid; articles 9 and 10 treat metaphor and the senses of Scripture, ending with the Church's authority as the warrant of Scripture and its literal sense.",
+    "claims": [
+      "Sacred doctrine is revealed knowledge as teaching, which includes and begets faith.",
+      "Theology is a science subalternated to the science of God and the blessed; faith is only the per accidens habit of its principles.",
+      "Theology in wayfarers is imperfect but true science, distinct from faith, and certain in itself though not for us.",
+      "Theology, the theology of the blessed and faith are specifically distinct habits under one divine light differing as evident, revealing and inevident.",
+      "God as God, under deity, is the formal subject of theology.",
+      "Philosophy serves theology ministerially; all objections to faith are solvable.",
+      "The Church's authority certifies Scripture and its literal sense."
+    ],
+    "concepts": [
+      "sacra doctrina",
+      "theology as science",
+      "subalternation",
+      "faith and theology",
+      "certitude of faith",
+      "ratio sub qua",
+      "lumen divinum",
+      "subject of theology",
+      "philosophy as handmaid",
+      "senses of Scripture",
+      "authority of the Church",
+      "Scotus",
+      "Aureoli",
+      "Durandus"
+    ],
+    "_metadata": {
+      "level": "question",
+      "input_ids": [
+        "TAcCaj-d1e51-Dd1e101",
+        "TAcCaj-d1e51-Dd1e641",
+        "TAcCaj-d1e51-Dd1e1509",
+        "TAcCaj-d1e51-Dd1e2191",
+        "TAcCaj-d1e51-Dd1e2619",
+        "TAcCaj-d1e51-Dd1e2862",
+        "TAcCaj-d1e51-Dd1e3072",
+        "TAcCaj-d1e51-Dd1e3755",
+        "TAcCaj-d1e51-Dd1e4141",
+        "TAcCaj-d1e51-Dd1e4315"
+      ],
+      "generation_method": "descendant_summaries"
+    }
+  }
+}

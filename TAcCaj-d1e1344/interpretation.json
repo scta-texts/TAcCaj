@@ -1,0 +1,505 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-02T20:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "268de27a1fef38c4ee33fe6e61981edeb1509a9a",
+    "generation_method": "hierarchical",
+    "description": "Thomas Cajetan, Commentaria in Summam theologiae II-II q.14 (de peccato in Spiritum Sanctum): interpretation of TAcCaj-d1e1344."
+  },
+  "TAcCaj-d1e1344": {
+    "summary": "Cajetan's commentary on ST II-II q.14 (the sin against the Holy Spirit). The sin is called blasphemy as a work contrary to the Holy Spirit, by analogy with every pious work being a confession of faith. A long excursus defends Aquinas's intellectualist account of sin against Scotus: the will never wills evil as such, only some true or apparent good as the reason of a bad act, and sin need not presuppose an error of the intellect, only the will's failure to use it. The sin is a 'special genus' only loosely, its species being constituted by contempt of what withdraws from sin (despair is contempt of mercy, not unbelief); it is unforgivable because it directly excludes the means of remission; and the question of sinning 'first' against the Holy Spirit concerns those free of persisting sin. The TEI gives only Cajetan's commentary.",
+    "claims": [
+      "The sin against the Holy Spirit is blasphemy in a broad sense, as a work contrary to the Spirit.",
+      "The will cannot will evil except under an aspect of good.",
+      "Sins against the Holy Spirit are constituted by contempt of what withdraws from sin.",
+      "They are unforgivable because they directly exclude the means of forgiveness."
+    ],
+    "concepts": [
+      "sin against the Holy Spirit",
+      "certain malice",
+      "apparent good",
+      "Scotus",
+      "despair",
+      "unforgivable sin",
+      "blasphemy"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1344-Dd1e103",
+        "TAcCaj-d1e1344-Dd1e384",
+        "TAcCaj-d1e1344-Dd1e497",
+        "TAcCaj-d1e1344-Dd1e563"
+      ]
+    }
+  },
+  "TAcCaj-d1e1344-Dd1e103": {
+    "summary": "Cajetan's commentary on q.14 a.1. The sin against the Holy Spirit is called blasphemy in every sense by analogy with confession (every pious work is a confession, every sin a blasphemy of work), though it is properly blasphemy only in the first sense. The bulk of the commentary refutes Scotus's arguments that the will can will evil as such, from certain malice, without any aspect of good: Cajetan argues that good is relative to the willer, that goodness in itself differs from goodness as the reason of a bad act, that no object can be wholly evil (distinguishing actus signatus and exercitus), that sin needs only an apparent good without prior error of the intellect, and that the Parisian article does not overturn Aristotle.",
+    "claims": [
+      "The sin against the Holy Spirit is called blasphemy as a work contrary to the Holy Spirit.",
+      "The will cannot will evil except under some aspect of good, true or apparent.",
+      "Sin does not require a prior error of the intellect."
+    ],
+    "concepts": [
+      "sin against the Holy Spirit",
+      "certain malice",
+      "apparent good",
+      "Scotus",
+      "blasphemy",
+      "actus exercitus"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1344-d1e108",
+        "TAcCaj-d1e1344-d1e115",
+        "TAcCaj-d1e1344-d1e150",
+        "TAcCaj-d1e1344-d1e174",
+        "TAcCaj-d1e1344-d1e212",
+        "TAcCaj-d1e1344-d1e245",
+        "TAcCaj-d1e1344-d1e269",
+        "TAcCaj-d1e1344-d1e317",
+        "TAcCaj-d1e1344-d1e346",
+        "TAcCaj-d1e1344-d1e365"
+      ]
+    }
+  },
+  "TAcCaj-d1e1344-d1e108": {
+    "summary": "Rubric printed as running text ('Commentaria Cardinalis Caietani') marking the start of Cajetan's commentary on ST II-II q.14 a.1 (whether the sin against the Holy Spirit is the same as sinning from certain malice). A heading encoded as a paragraph; it carries no argument.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1344-Hd1e106"
+      ]
+    }
+  },
+  "TAcCaj-d1e1344-d1e115": {
+    "summary": "First note on a.1: the sin against the Holy Spirit is called blasphemy in every one of its senses, not because it is properly in the species of blasphemy (except in the first sense, where something manifestly false is said ignominiously of God in Christ, so that injury to the Son of Man is also properly blasphemy), but because it is a work contrary to the Holy Spirit, just as every pious work is a confession of faith (reply to the first objection). As many ways as one opposite is said, so is the other.",
+    "claims": [
+      "The sin against the Holy Spirit is called blasphemy in every sense, but is properly blasphemy only in the first sense.",
+      "It is called blasphemy as a work contrary to the Holy Spirit, as every pious work is called a confession of faith."
+    ],
+    "concepts": [
+      "sin against the Holy Spirit",
+      "blasphemy",
+      "confession of faith",
+      "analogy of opposites"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1344-Dd1e103",
+        "TAcCaj-d1e1339"
+      ]
+    }
+  },
+  "TAcCaj-d1e1344-d1e150": {
+    "summary": "Second, indirect note: Scotus (Sent. II d.43 q.2) argues, without affirming, that the will can will evil formally, from certain malice, without willing it under any aspect of good, even apparent. His first argument: otherwise a created will could not tend to an object under any aspect under which the divine will cannot, since the divine will can tend to every good underlying the deformity though not to the concomitant malice.",
+    "claims": [
+      "Scotus argues that the will can will evil as such, not under an aspect of good.",
+      "Scotus's first argument: otherwise the created will could not will anything under an aspect the divine will cannot."
+    ],
+    "concepts": [
+      "certain malice",
+      "will",
+      "apparent good",
+      "Scotus",
+      "divine will"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1344-d1e115"
+      ]
+    }
+  },
+  "TAcCaj-d1e1344-d1e174": {
+    "summary": "Scotus's second argument: if an intellect that does not err apprehends hatred of God, it presents it only as evil, not as good. Either the will can will it, which proves the thesis, since no goodness precedes the act of willing; or it cannot will it except under an aspect of good, so either it cannot will it at all, or reason must first be blinded, which seems wrong and contrary to the Parisian article condemning the view of Ethics VII that one cannot sin while reason stands in universal and particular.",
+    "claims": [
+      "Scotus's second argument: an unerring intellect presents hatred of God only as evil, so the will must be able to choose evil as such, or else reason must be blinded first, contrary to the Parisian article."
+    ],
+    "concepts": [
+      "hatred of God",
+      "certain malice",
+      "Condemnation of 1277",
+      "akrasia",
+      "intellect and will"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1344-d1e150"
+      ]
+    }
+  },
+  "TAcCaj-d1e1344-d1e212": {
+    "summary": "Cajetan replies that these arguments are easy to solve. The first's consequence fails: beyond the act underlying the malice, there is in sin an apparent good to this sinner here and now, the reason for the whole act, to which the divine will cannot tend, since as such it is the reason for sinning. The argument errs first by taking good absolutely, when good is relative: the same thing is good to one and evil to another, so an act of hatred that appears good to the sinner need not appear good to God (Ethics VIII).",
+    "claims": [
+      "Sin always involves an apparent good to the sinner, which is the reason for the act.",
+      "Good is relative: what is apparently good to one need not be good to another, so God need not be able to will what the sinner wills."
+    ],
+    "concepts": [
+      "apparent good",
+      "relativity of good",
+      "reason for sinning",
+      "divine will"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1344-d1e150"
+      ]
+    }
+  },
+  "TAcCaj-d1e1344-d1e245": {
+    "summary": "The first argument's second error: it does not distinguish goodness in itself from goodness as the reason of a given act. Even if all goodness is lovable by anyone, it is not lovable by anyone as the reason of every act it can ground, but proportionally; since sinning is willing a true or apparent good as the reason of a bad act, which belongs only to a will turned from God, God cannot will under that aspect.",
+    "claims": [
+      "Goodness in itself differs from goodness as the reason of a particular act.",
+      "Sinning is willing a good as the reason of a bad act, which only a will turned from God can do."
+    ],
+    "concepts": [
+      "goodness",
+      "reason of an act",
+      "sin",
+      "aversion from God"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1344-d1e212"
+      ]
+    }
+  },
+  "TAcCaj-d1e1344-d1e269": {
+    "summary": "Against the second argument: first, it supposes an integral evil, which destroys itself philosophically. Hatred of God as an object preceding the act of willing cannot be merely evil: as an object in the intellect it includes the underlying act (hatred) and its deformity from undue matter (God). The argument fails to distinguish hatred of God in actu signato (conceived) from in actu exercito. Without error, hatred of God has some aspect of good, and this lies in the object in itself before any exercised act, not from the act of willing.",
+    "claims": [
+      "An entirely evil object is impossible; every object of the will includes some good.",
+      "Hatred of God as conceived contains an act which, in itself, has some aspect of good.",
+      "Scotus fails to distinguish actus signatus and actus exercitus."
+    ],
+    "concepts": [
+      "integral evil",
+      "object of the will",
+      "actus signatus and actus exercitus",
+      "hatred of God"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1344-d1e174"
+      ]
+    }
+  },
+  "TAcCaj-d1e1344-d1e317": {
+    "summary": "Second failure: it assumes the intellect must be blinded first if the will tends to an apparent and not real good. But as shown in Part I (on the angels' sin) and in I-II, sin requires only that the will tend to a good or apparent good, and the intellect need not err beforehand; the intellect's defect sometimes consists in the willer's failure to use the intellect to regulate his act.",
+    "claims": [
+      "Sin requires that the will tend to a good or apparent good, without the intellect first erring.",
+      "The intellect's defect in sin can be the will's failure to use reason to regulate its act."
+    ],
+    "concepts": [
+      "apparent good",
+      "error",
+      "sin of the angels",
+      "non-consideration of the rule"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1344-d1e174"
+      ]
+    }
+  },
+  "TAcCaj-d1e1344-d1e346": {
+    "summary": "Third failure: it sets the Parisian article against the true doctrine of the Philosopher in Ethics VII. Cajetan refers to his discussion of that article elsewhere (I-II q.77 a.3).",
+    "claims": [
+      "The Parisian article does not refute Aristotle's account of sin against reason."
+    ],
+    "concepts": [
+      "Condemnation of 1277",
+      "akrasia",
+      "Aristotle"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1344-d1e174"
+      ]
+    }
+  },
+  "TAcCaj-d1e1344-d1e365": {
+    "summary": "On the reply to the first objection: as every pious work of a believer can be called confession, so every sin of heart, mouth and work can be called blasphemy; hence the many sins that can be done from certain malice do not prevent sinning from certain malice from being blasphemy, since all are at least blasphemies of work.",
+    "claims": [
+      "Every sin can be called blasphemy, as every pious work can be called confession.",
+      "Sins from certain malice are at least blasphemies of work."
+    ],
+    "concepts": [
+      "certain malice",
+      "blasphemy",
+      "confession of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1344-d1e115"
+      ]
+    }
+  },
+  "TAcCaj-d1e1344-Dd1e384": {
+    "summary": "Cajetan's commentary on q.14 a.2. The sin against the Holy Spirit is a 'special genus' only as common to certain species, not a true genus. Despair is contempt of mercy, not unbelief. Impenitence and obstinacy are distinguished by the considerations withdrawing from sin that they despise, which is enough since they are treated as sins against the Holy Spirit, and these are close to their objects.",
+    "claims": [
+      "The sin against the Holy Spirit is not a true genus but common to certain species.",
+      "Sins against the Holy Spirit are constituted by contempt of what withdraws from sin.",
+      "Despair is contempt of mercy, not unbelief."
+    ],
+    "concepts": [
+      "sin against the Holy Spirit",
+      "genus and species",
+      "despair",
+      "impenitence",
+      "obstinacy",
+      "contempt"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1344-d1e389",
+        "TAcCaj-d1e1344-d1e394",
+        "TAcCaj-d1e1344-d1e427",
+        "TAcCaj-d1e1344-d1e440",
+        "TAcCaj-d1e1344-d1e461"
+      ]
+    }
+  },
+  "TAcCaj-d1e1344-d1e389": {
+    "summary": "Rubric printed as running text ('Commentaria Cardinalis Caietani') marking the start of Cajetan's commentary on ST II-II q.14 a.2 (whether the six species of sin against the Holy Spirit are fittingly assigned). A heading encoded as a paragraph; it carries no argument.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1344-Hd1e387"
+      ]
+    }
+  },
+  "TAcCaj-d1e1344-d1e394": {
+    "summary": "On a.2 together with the last reply of a.1: when the sin against the Holy Spirit is called a special genus containing six species, Cajetan does not take it as properly one genus divided into these species, since their constitutive differences are not of one genus; it is 'a special genus' in the sense of something common to certain, not all, species of sins. That suffices for Aquinas's distinction between the sin against the Holy Spirit as a general condition of any sin and as a special sin common to several species.",
+    "claims": [
+      "The sin against the Holy Spirit is not properly one genus with six species.",
+      "It is a special genus only in the sense of being common to certain species of sin."
+    ],
+    "concepts": [
+      "sin against the Holy Spirit",
+      "genus and species",
+      "certain malice"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1344-Dd1e384"
+      ]
+    }
+  },
+  "TAcCaj-d1e1344-d1e427": {
+    "summary": "On the reply to the first objection of a.2: despair consists not in not believing but in contempt of mercy, and presumption likewise regards justice; the treatise on hope will discuss it.",
+    "claims": [
+      "Despair is contempt of mercy, not unbelief.",
+      "Presumption is the corresponding contempt of justice."
+    ],
+    "concepts": [
+      "despair",
+      "presumption",
+      "mercy",
+      "hope"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1344-d1e394"
+      ]
+    }
+  },
+  "TAcCaj-d1e1344-d1e440": {
+    "summary": "Doubt on the reply to the second objection: though the shamefulness of the act and the smallness of the good in sin are formally distinct, they are not the objects of the sins said to be distinguished by them, impenitence and obstinacy: impenitence's object is the rejection of penance, obstinacy's is the evil in which one means to persist.",
+    "claims": [
+      "Shamefulness and smallness of good seem not to be the objects of impenitence and obstinacy."
+    ],
+    "concepts": [
+      "impenitence",
+      "obstinacy",
+      "object of sin"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1344-d1e394"
+      ]
+    }
+  },
+  "TAcCaj-d1e1344-d1e461": {
+    "summary": "Reply: it was enough for Aquinas to give distinct formal reasons, without each sin's proper formal object, since these sins are treated as sins against the Holy Spirit, constituted by contempt of what withdraws from sin, and so distinguished by the formal diversity of those withdrawing considerations. Nor are these far from the objects: the matter of impenitence is the shamefulness of the act (the penitent detests it), and the obstinate intends to persist in the slight and brief pleasurable good of sin.",
+    "claims": [
+      "Sins against the Holy Spirit are constituted by contempt of what withdraws from sin.",
+      "They are distinguished by the diversity of what withdraws from sin, not by proper objects.",
+      "These distinctions are close to the objects: shamefulness for impenitence, the brief good of sin for obstinacy."
+    ],
+    "concepts": [
+      "sin against the Holy Spirit",
+      "contempt",
+      "impenitence",
+      "obstinacy",
+      "formal reason"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1344-d1e440"
+      ]
+    }
+  },
+  "TAcCaj-d1e1344-Dd1e497": {
+    "summary": "Cajetan's commentary on q.14 a.3. Every mortal sin removes grace, but the sin against the Holy Spirit is specially unforgivable because it directly excludes the means of remission (mercy, grace, penance), while other sins do so only consequentially.",
+    "claims": [
+      "The sin against the Holy Spirit directly excludes the means of forgiveness and so is unforgivable on the sinner's part."
+    ],
+    "concepts": [
+      "unforgivable sin",
+      "remission of sins",
+      "grace"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1344-d1e502",
+        "TAcCaj-d1e1344-d1e509",
+        "TAcCaj-d1e1344-d1e533"
+      ]
+    }
+  },
+  "TAcCaj-d1e1344-d1e502": {
+    "summary": "Rubric printed as running text ('Commentaria Cardinalis Caietani') marking the start of Cajetan's commentary on ST II-II q.14 a.3 (whether the sin against the Holy Spirit is unforgivable). A heading encoded as a paragraph; it carries no argument.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1344-Hd1e500"
+      ]
+    }
+  },
+  "TAcCaj-d1e1344-d1e509": {
+    "summary": "Beginners' doubt on a.3: every mortal sin excludes what forgiveness comes through, since it removes grace, the soul's life, and leaves it incurable or dead; why then are sins against the Holy Spirit specially called unforgivable on the sinner's part for excluding mercy, hope of justice, grace, penance and inclination to good? ('Josaimn' is garbled, probably 'occurrit'.)",
+    "claims": [
+      "Every mortal sin removes grace, so it is unclear why the sin against the Holy Spirit is specially unforgivable."
+    ],
+    "concepts": [
+      "unforgivable sin",
+      "mortal sin",
+      "grace",
+      "remission of sins"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1344-Dd1e497"
+      ]
+    }
+  },
+  "TAcCaj-d1e1344-d1e533": {
+    "summary": "Reply: the sin against the Holy Spirit directly excludes what withdraws from sin; other mortal sins exclude it only consequentially. Not every mortal sinner directly excludes mercy as the despairing does, or grace as one who grieves at its spread. Hence it is called unforgivable and an incurable disease on the sinner's part, since it directly removes the means of remission and cure, while others remove the principle of cure only consequently.",
+    "claims": [
+      "The sin against the Holy Spirit directly excludes the means of forgiveness; other mortal sins do so only consequentially.",
+      "It is unforgivable on the sinner's part, as an incurable disease."
+    ],
+    "concepts": [
+      "unforgivable sin",
+      "despair",
+      "grace",
+      "remission of sins"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1344-d1e509"
+      ]
+    }
+  },
+  "TAcCaj-d1e1344-Dd1e563": {
+    "summary": "Cajetan's commentary on q.14 a.4: 'first' means without persisting sins, so the question is whether one free of sin can fall first into the sin against the Holy Spirit; the ill-disposed relapse into it easily because of the remnants of former sins.",
+    "claims": [
+      "The question of sinning first against the Holy Spirit concerns those free of persisting sin.",
+      "Remnants of former sins dispose to the sin against the Holy Spirit."
+    ],
+    "concepts": [
+      "sin against the Holy Spirit",
+      "relapse",
+      "remnants of sin"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1344-d1e568",
+        "TAcCaj-d1e1344-d1e575"
+      ]
+    }
+  },
+  "TAcCaj-d1e1344-d1e568": {
+    "summary": "Rubric printed as running text ('Commentaria Cardinalis Caietani') marking the start of Cajetan's commentary on ST II-II q.14 a.4 (whether one can sin first against the Holy Spirit). A heading encoded as a paragraph; it carries no argument.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1344-Hd1e566"
+      ]
+    }
+  },
+  "TAcCaj-d1e1344-d1e575": {
+    "summary": "On a.4: 'first' in the title refers not to the absence of any past sins but to the absence of persisting sins. The question is not whether one can sin against the Holy Spirit before any other sin, but whether someone clean of sin (through penance, baptismal innocence or never having sinned mortally) can sin first against the Holy Spirit. Aquinas's different answers for the perfect and the ill-disposed show this: some of the latter, accustomed before confession and contrition to despair, unbelief and lust, easily relapse into contempt of the Holy Spirit because of the remnants of past crimes.",
+    "claims": [
+      "'First' in a.4 means without persisting sins, not without any past sin.",
+      "Remnants of former sins dispose the ill-disposed to fall into the sin against the Holy Spirit."
+    ],
+    "concepts": [
+      "sin against the Holy Spirit",
+      "relapse",
+      "remnants of sin",
+      "disposition"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1344-Dd1e563"
+      ]
+    }
+  }
+}

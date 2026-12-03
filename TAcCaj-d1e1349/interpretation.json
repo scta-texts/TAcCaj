@@ -1,0 +1,105 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-02T20:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "268de27a1fef38c4ee33fe6e61981edeb1509a9a",
+    "generation_method": "hierarchical",
+    "description": "Thomas Cajetan, Commentaria in Summam theologiae II-II q.15 (de caecitate mentis et hebetudine sensus): interpretation of TAcCaj-d1e1349."
+  },
+  "TAcCaj-d1e1349": {
+    "summary": "Cajetan's commentary on ST II-II q.15 (blindness of mind and dullness of sense) consists of one doubt on a.1. He defends Aquinas's two ways of voluntarily incurring blindness of mind, by turning from attention to the first intelligible: they agree in being for something loved more, but differ in that one proceeds from the will alone, the other from the will moved by passion, and Aquinas's reply to the third objection reduces both to one cause on the side of the object. The TEI gives only Cajetan's commentary.",
+    "claims": [
+      "Voluntary blindness of mind comes either from the will alone or from will led by passion.",
+      "Both kinds turn the mind from the first intelligible for the sake of something loved more."
+    ],
+    "concepts": [
+      "blindness of mind",
+      "will and passion",
+      "first intelligible",
+      "hatred of truth"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1349-Dd1e103"
+      ]
+    }
+  },
+  "TAcCaj-d1e1349-Dd1e103": {
+    "summary": "Cajetan's commentary on q.15, placed under article 1, which he says contains the question's only doubt: whether Aquinas's two ways of incurring voluntary blindness of mind (spontaneously, or by the mind being occupied with things loved more) coincide. They share the motive of something loved more but differ in principle, the will alone or the will led by passion; Aquinas's reply to the third objection reduces both to one effect on the side of the object.",
+    "claims": [
+      "Voluntary blindness of mind arises either from the will alone or from will led by passion, both for the sake of something loved more."
+    ],
+    "concepts": [
+      "blindness of mind",
+      "will and passion",
+      "first intelligible"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1349-d1e108",
+        "TAcCaj-d1e1349-d1e115",
+        "TAcCaj-d1e1349-d1e141"
+      ]
+    }
+  },
+  "TAcCaj-d1e1349-d1e108": {
+    "summary": "Rubric printed as running text ('Commentaria Cardinalis Caietani') marking the start of Cajetan's commentary on ST II-II q.15 (blindness of mind and dullness of sense), placed under article 1. A heading encoded as a paragraph; it carries no argument.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1349-Hd1e106"
+      ]
+    }
+  },
+  "TAcCaj-d1e1349-d1e115": {
+    "summary": "Cajetan says the whole of q.15 raises only one doubt, about the two ways named in a.1 in which one incurs voluntary blindness of mind by not attending to the first intelligible through which one understands everything else: spontaneously, or through the mind's occupation with other things loved more. The members seem to coincide, since voluntary turning away from attending to the due good always happens for the sake of something loved more, so the first falls into the second.",
+    "claims": [
+      "Aquinas's two ways of incurring voluntary blindness of mind seem to coincide."
+    ],
+    "concepts": [
+      "blindness of mind",
+      "first intelligible",
+      "voluntary",
+      "distraction"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1349-Dd1e103"
+      ]
+    }
+  },
+  "TAcCaj-d1e1349-d1e141": {
+    "summary": "Reply: the members differ by the principle of turning away from that prior intelligible, the will or passion. Both agree that one turns away for something loved more (exercise of a craft, business, leisure, pleasure), but sometimes the will turns away without passion ('he would not understand that he might do well', Ps. 35) and sometimes the will is led by passion ('fire of concupiscence fell on them and they did not see the sun of justice'). Aquinas marked this by 'spontaneous will' and 'occupied mind', and in the reply to the third objection reduced both to one effect and one distracting reason on the side of the object, since knowing the truth can be hateful per accidens as hindering what one loves more.",
+    "claims": [
+      "The two ways of voluntary blindness differ by their principle: the will alone, or the will moved by passion.",
+      "Both turn the mind from the first intelligible for something loved more.",
+      "Truth can be hateful per accidens as hindering what one loves more."
+    ],
+    "concepts": [
+      "blindness of mind",
+      "will and passion",
+      "concupiscence",
+      "hatred of truth",
+      "distraction"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1349-d1e115"
+      ]
+    }
+  }
+}

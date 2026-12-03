@@ -1,0 +1,628 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-02T19:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "268de27a1fef38c4ee33fe6e61981edeb1509a9a",
+    "generation_method": "hierarchical",
+    "description": "Thomas Cajetan, Commentary on Aquinas, Summa theologiae II-II q.5 (those who have faith): interpretation of TAcCaj-d1e1298. The TEI holds only Cajetan's commentary, not Aquinas's text."
+  },
+  "TAcCaj-d1e1298": {
+    "summary": "Cajetan's commentary on ST II-II q.5, on who has faith. Article 1 (faith in the angels before confirmation): against Durandus, who argued that God's immediate revelation gave the angels evident knowledge excluding faith, Cajetan holds that evidence that God is revealing does not exclude faith in what is revealed, because the evidence terminates at God as witness and does not reach the connection of terms in the revealed propositions (the Trinity, supernatural beatitude); so angels, apostles and anyone certain of the revealer still believe. Article 2 (faith in demons and the damned): against Durandus, Cajetan holds the damned no more keep unformed infused faith than the demons do, since the state of the term removes infused habits that can no longer act, and infused faith inclines with an affection for supernatural good the damned cannot have; their belief is acquired or coerced. Article 3 (the heretic): the Church's teaching is the condition under which first truth proposes itself to us, so rejecting it rejects the formal object of faith; against Durandus, a heretic who rejects one article keeps no unformed faith, because an infused habit cannot survive anything formally contrary to its formal object, unlike acquired habits. Article 4 (inequality of faith): one intellect can grasp the same principles better, both in themselves and as virtually containing conclusions. The question thus fixes Cajetan's account of unformed faith: a real infused habit that survives mortal sin but not formal contrariety or the state of damnation.",
+    "claims": [
+      "Evident knowledge that God reveals something does not exclude faith in what is revealed.",
+      "Neither demons nor damned humans keep the infused habit of unformed faith.",
+      "The Church's teaching is the condition under which first truth proposes itself to us, part of the formal object of our faith.",
+      "A heretic who pertinaciously rejects one article loses the whole infused habit of faith."
+    ],
+    "concepts": [
+      "unformed faith",
+      "formal object of faith",
+      "first truth",
+      "evidence",
+      "angelic faith",
+      "heresy",
+      "infused habit",
+      "rule of faith",
+      "Church"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1298-Dd1e103",
+        "TAcCaj-d1e1298-Dd1e421",
+        "TAcCaj-d1e1298-Dd1e617",
+        "TAcCaj-d1e1298-Dd1e849"
+      ]
+    }
+  },
+  "TAcCaj-d1e1298-Dd1e103": {
+    "summary": "Commentary on II-II q.5 a.1 (whether angels and the first man had faith). Cajetan sets out Durandus's argument that God's immediate revelation gave the angels scientific certainty excluding faith, and answers it in stages: the credible can be known in general (as attested by God) while believed in particular; evidence of truth in the witness does not exclude faith, only evidence in the propositions themselves; pressed on whether 'in themselves' names the medium or the term, he specifies that it names the term of evidence, the seen connection of predicate and subject, which the angels lacked for the Trinity and supernatural beatitude. Their evidence reached God as revealer and the propositions only as revealed, so they believed, unlike demons, whose belief is coerced by evidence of signs. A final paragraph reconciles this with Aquinas's statement that the formal element of faith is the same in all, reading it of God as exceeding all natural knowledge, not of God as revealing.",
+    "claims": [
+      "Evidence that God is revealing does not exclude faith in the revealed content.",
+      "Faith is excluded only by evidence that terminates in the connection of terms of the believed proposition itself.",
+      "The angels in via knew God as revealer scientifically but believed the Trinity and supernatural beatitude."
+    ],
+    "concepts": [
+      "angelic faith",
+      "evidence",
+      "credibility",
+      "testimony",
+      "formal object of faith",
+      "coerced faith",
+      "first truth as revealing"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1298-d1e108",
+        "TAcCaj-d1e1298-d1e115",
+        "TAcCaj-d1e1298-d1e159",
+        "TAcCaj-d1e1298-d1e203",
+        "TAcCaj-d1e1298-d1e235",
+        "TAcCaj-d1e1298-d1e257",
+        "TAcCaj-d1e1298-d1e279",
+        "TAcCaj-d1e1298-d1e381"
+      ]
+    }
+  },
+  "TAcCaj-d1e1298-d1e108": {
+    "summary": "Printed rubric 'Commentaria Cardinalis Caietani', marking where Cajetan's commentary on article 1 begins after Aquinas's text (which is not in this transcription). It is a heading encoded as a paragraph and has no argumentative content.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1298-Dd1e103"
+      ]
+    }
+  },
+  "TAcCaj-d1e1298-d1e115": {
+    "summary": "Cajetan's opening dubium on a.1, taken from Durandus (III Sent. d.21): the angels in the state of grace before confirmation did not have faith, because God's immediate revelation gave them knowledge excluding faith. The angel knew scientifically that God cannot lie and knew, by direct awareness, that God was revealing the Trinity to him (being purely intellectual, he could tell that the speaker was neither another angel nor his own intellect, just as he saw grace in his own essence); therefore he knew the Trinity scientifically and had certainty, not faith. Several OCR errors ('Frinitatis', 'baberet', 'qui k:').",
+    "claims": [
+      "(Durandus) If one knows that God cannot lie and knows that God has revealed p, one knows p, which excludes faith.",
+      "(Durandus) The angels before confirmation had certainty rather than faith about revealed truths."
+    ],
+    "concepts": [
+      "angelic faith",
+      "revelation",
+      "certainty",
+      "scientific knowledge",
+      "immediate revelation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1298-Dd1e103"
+      ]
+    }
+  },
+  "TAcCaj-d1e1298-d1e159": {
+    "summary": "Cajetan's first reply (numbered 'I.', probably for 'II.'): the credible can be considered in particular, where the same thing cannot be at once known and believed, or under the common ratio of the credible, where (as Aquinas said in q.1 a.4) it can be known in general and believed in particular. The angel does not know that God is three and one, either from the divine nature or from effects; he knows that God, who cannot lie, attests it, which is to know the revealed truths as credible and as true insofar as attested. Such scientific knowledge under the ratio of the attested is compatible with faith in the same truths under their proper rationes.",
+    "claims": [
+      "The same truths can be known as attested by God and believed in their proper content.",
+      "Knowing that God attests something is not knowing the thing attested."
+    ],
+    "concepts": [
+      "credibility",
+      "testimony",
+      "scientific knowledge",
+      "common ratio of the credible"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1298-d1e115",
+        "TAcCaj-d1e1277"
+      ]
+    }
+  },
+  "TAcCaj-d1e1298-d1e203": {
+    "summary": "Second round (numbered 'III.'): the objection that faith is of things not apparent, so any evidence of the truth of the propositions excludes it, and the angel sees evidently that what God tells him is true. Cajetan answers that evidence of truth can be had in two ways: seeing the propositions true in themselves, which excludes faith and is not the angels' case; or seeing them true in the witness, which does not exclude faith and is the angels' case.",
+    "claims": [
+      "Evidence of a truth in the witness does not exclude faith; evidence of it in itself does."
+    ],
+    "concepts": [
+      "evidence",
+      "non-apparent",
+      "testimony",
+      "faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1298-d1e159"
+      ]
+    }
+  },
+  "TAcCaj-d1e1298-d1e235": {
+    "summary": "Third objection (IV.), first half: 'seen in themselves' can mean the propositions are the medium of knowledge or its term. If medium, the claim is false, since the blessed see revealed truths in the divine essence as medium and no longer believe them; so exclusion of faith does not require that the proper rationes of the things known be the medium of knowledge.",
+    "claims": [
+      "The blessed no longer believe even though they see revealed truths in another medium, the divine essence."
+    ],
+    "concepts": [
+      "medium of knowledge",
+      "beatific vision",
+      "evidence"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1298-d1e203",
+        "TAcCaj-d1e1298-d1e257"
+      ]
+    }
+  },
+  "TAcCaj-d1e1298-d1e257": {
+    "summary": "Second half of the objection (IV.): if 'in themselves' names the term, then the angels' case does meet it, since their evident knowledge terminates not only at God testifying but at the propositions testified: from revelation they know that there are Father, Son and Holy Spirit, though not what they are; they have the 'an est' or 'quia' but not the 'quid' or 'propter quid'. So the objection presses that the angels had evidence excluding faith.",
+    "claims": [
+      "(Objection) The angels' evidence reached the revealed propositions themselves, at the level of 'that it is'."
+    ],
+    "concepts": [
+      "quia and propter quid",
+      "evidence",
+      "Trinity",
+      "term of knowledge"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1298-d1e235"
+      ]
+    }
+  },
+  "TAcCaj-d1e1298-d1e279": {
+    "summary": "Cajetan's decisive reply (V.): 'in themselves' names the term not of knowledge simply but of evidence, i.e. seeing the connection of predicate and subject (e.g. 'God is three in persons') when the proposition is set before the intellect; that is what science, understanding and vision all reach. The angels did not reach it. Whereas we believe both the revealed truths and the medium (first truth as revealing), the angel had science, not faith, of God as revealing, but faith of the primary revealed truths (Trinity, supernatural beatitude): his evidence went to God revealing and to its correlate, the propositions as revealed, and no further. Conviction from an evident witness leads to believing, willing or not, not to seeing: so the demons believe and tremble with a coerced, acquired faith, while the good angels adhered voluntarily and the bad, refusing subjection to a teacher of hidden things, scorned it. Hence angels, apostles and anyone who knew evidently that God reveals and cannot lie still had faith in the primary object, God three and supernaturally beatifying. The paragraph ends in a garble ('beans Pau raliter,', probably 'beans supernaturaliter').",
+    "claims": [
+      "Faith is excluded only by evidence of the connection of the terms of the believed proposition.",
+      "We believe both the revealed truths and first truth as revealing; the angel in via knew the latter and believed the former.",
+      "Evidence from an infallible witness compels assent but does not yield vision; in demons it produces a coerced, acquired faith, not the virtue.",
+      "The good angels adhered voluntarily to revealed truth; the bad refused subjection to a teacher of hidden things out of pride."
+    ],
+    "concepts": [
+      "evidence",
+      "connection of terms",
+      "first truth as revealing",
+      "coerced faith",
+      "demons' faith",
+      "angelic faith",
+      "voluntary assent",
+      "primary object of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1298-d1e257",
+        "TAcCaj-d1e1298-d1e159"
+      ]
+    }
+  },
+  "TAcCaj-d1e1298-d1e381": {
+    "summary": "Cajetan heads off a misreading of Aquinas's statement (in the article) that as to the formal element of the object faith is the same in angels and in all, differing only materially. Aquinas there does not use first truth as revealing (which would then have to be believed by all who have faith) but first truth as revealed, the formal element among the revealed: hence he says 'first truth existing above all natural knowledge of the creature', meaning God under the ratio by which he exceeds natural knowledge (three, supernaturally beatifying). That must be believed by all; for other mysteries, including that God is the revealer of what is of faith, there is difference. The words 'taces dicentis' are garbled (probably 'Auctoris dicentis'); the paragraph lacks a final period.",
+    "claims": [
+      "In Aquinas's 'formal element' of faith common to all, first truth is taken as revealed object, not as revealing medium.",
+      "That God is the revealer of the articles is itself among the mysteries in which believers may differ."
+    ],
+    "concepts": [
+      "formal object of faith",
+      "first truth",
+      "supernatural object",
+      "material object"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1298-d1e279",
+        "TAcCaj-d1e1298-Dd1e103"
+      ]
+    }
+  },
+  "TAcCaj-d1e1298-Dd1e421": {
+    "summary": "Commentary on II-II q.5 a.2 (whether demons have faith), at the reply to the second objection. Cajetan states two doubts from Durandus: whether the damned humans are in the same case as demons (Durandus: those damned without sin against faith keep unformed faith, otherwise they would not differ from unbelievers, and Aquinas in q.18 a.3 seems to grant it); and whether Aquinas's reason, that unformed faith inclines with an affection for good, works, since the damned still have synderesis. He answers that on Aquinas's doctrine the damned and demons are alike: unformed faith ceases in the state of the term simply, because the habit can no longer act; the faithful damned are distinguished by the character, greater punishment and the stain of betrayed faith. Infused faith inclines to believe with an affection for supernatural (not natural) good, which the fullness of malice in the damned excludes; their acts regarding lost beatitude belong to acquired knowledge or coerced faith. The passage in q.18 is only comparative: faith can remain in the damned more than hope.",
+    "claims": [
+      "The damned, like demons, do not keep unformed infused faith.",
+      "Infused faith inclines the intellect as moved by a will affected toward supernatural good.",
+      "Infused habits cease in a state in which they can no longer act."
+    ],
+    "concepts": [
+      "unformed faith",
+      "demons' faith",
+      "damnation",
+      "state of the term",
+      "affection for supernatural good",
+      "coerced faith",
+      "character"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1298-d1e426",
+        "TAcCaj-d1e1298-d1e433",
+        "TAcCaj-d1e1298-d1e455",
+        "TAcCaj-d1e1298-d1e477",
+        "TAcCaj-d1e1298-d1e498",
+        "TAcCaj-d1e1298-d1e544",
+        "TAcCaj-d1e1298-d1e592"
+      ]
+    }
+  },
+  "TAcCaj-d1e1298-d1e426": {
+    "summary": "Printed rubric 'Commentaria Cardinalis Caietani', marking where Cajetan's commentary on article 2 begins after Aquinas's text (which is not in this transcription). It is a heading encoded as a paragraph and has no argumentative content.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1298-Dd1e421"
+      ]
+    }
+  },
+  "TAcCaj-d1e1298-d1e433": {
+    "summary": "Cajetan announces two doubts on a.2 ad 2, from Durandus and from the matter itself: first, whether demons and damned humans are alike as regards having faith; second, how strong Aquinas's reason is for denying unformed faith to demons.",
+    "claims": [],
+    "concepts": [
+      "demons' faith",
+      "damnation",
+      "unformed faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1298-Dd1e421"
+      ]
+    }
+  },
+  "TAcCaj-d1e1298-d1e455": {
+    "summary": "Reason for the first doubt: damned humans who held the faith until death without sinning against it keep unformed faith; otherwise they would not differ from unbelievers, and the habit would be corrupted without a corrupting cause, since unformed faith does not conflict with damnation (faith is also of past and evil things, Augustine, Enchiridion). Aquinas himself, denying hope to the damned in q.18 a.3, seems to grant them unformed faith. The numeral 'xvur' is garbled (q.18).",
+    "claims": [
+      "(Objection) Damned believers keep unformed faith, since nothing corrupts the habit."
+    ],
+    "concepts": [
+      "unformed faith",
+      "damnation",
+      "corruption of habits"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1298-d1e433"
+      ]
+    }
+  },
+  "TAcCaj-d1e1298-d1e477": {
+    "summary": "Reason for the second doubt: inclination to good is compatible with damnation, as synderesis remains in the damned. So the fact that unformed faith inclines to belief with some affection for good is no reason to remove it from demons; their obstinate will can attach a bad condition to the act, as it does to others.",
+    "claims": [
+      "(Objection) Synderesis shows that an inclination to good can remain in the damned."
+    ],
+    "concepts": [
+      "synderesis",
+      "affection for good",
+      "obstinacy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1298-d1e433"
+      ]
+    }
+  },
+  "TAcCaj-d1e1298-d1e498": {
+    "summary": "Reply to the first doubt (II.): on Aquinas's doctrine there is no difference between damned humans and demons; the reason in the text applies equally, so faith is denied to the damned too. In hell the faithful are distinguished from unbelievers by the indelible character, greater punishment and the stain of the faith they received and polluted. Unformed faith ceases through the state of the term simply (unlike the fathers in limbo or souls in purgatory, partly in via): the term opposes faith either positively, as heaven by vision, or negatively, as hell by the impossibility of the act of faith; it is reasonable that God withdraws an infused habit when it can no longer act.",
+    "claims": [
+      "Damned humans, like demons, lack unformed faith.",
+      "The state of the term simply excludes faith, positively in heaven and negatively in hell.",
+      "God withdraws an infused habit in a state where it can no longer issue in act."
+    ],
+    "concepts": [
+      "state of the term",
+      "unformed faith",
+      "character",
+      "limbo",
+      "purgatory",
+      "infused habit"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1298-d1e455"
+      ]
+    }
+  },
+  "TAcCaj-d1e1298-d1e544": {
+    "summary": "Reply to the second doubt: unformed faith inclines not only to believe (demons believe) but to believe with an affection for gratuitous, not natural, good. In the damned natural endowments and indelible gifts like the character remain, but no virtue constituting good affection, acquired or infused, since the affection for gratuitous good is incompatible with their fullness of malice. A bad will can attach a bad condition to the act of unformed faith (one who accepts faith in order to be a tyrant), but that does not remove its gratuitous affection, which the damned lack; their natural affection for good remains, stained by obstinacy. Faith perfects the intellect as moved by a will affected toward supernatural good; acts of the damned about lost beatitude belong to acquired knowledge or to coerced faith, as with demons.",
+    "claims": [
+      "Infused faith, even unformed, involves an affection for gratuitous good.",
+      "Faith perfects the intellect as moved by the will toward supernatural good.",
+      "The beliefs of the damned are acquired knowledge or coerced faith, not infused faith."
+    ],
+    "concepts": [
+      "unformed faith",
+      "affection for supernatural good",
+      "coerced faith",
+      "synderesis",
+      "will and intellect in faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1298-d1e477"
+      ]
+    }
+  },
+  "TAcCaj-d1e1298-d1e592": {
+    "summary": "Cajetan reads q.18 a.3 as not asserting faith in the damned but only a comparison: unformed faith can be in the damned more than hope, since the object of faith remains for them while that of hope does not. That this is Aquinas's intent is clear because he there treats 'the demons believe and tremble' and speaks no more of humans than of demons, from whom he had just removed faith; though the words themselves only express a comparison.",
+    "claims": [
+      "Aquinas's statement in q.18 a.3 is merely comparative and does not attribute faith to the damned."
+    ],
+    "concepts": [
+      "textual harmonization",
+      "hope",
+      "damnation"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1298-d1e455"
+      ]
+    }
+  },
+  "TAcCaj-d1e1298-Dd1e617": {
+    "summary": "Commentary on II-II q.5 a.3 (whether the heretic who disbelieves one article keeps unformed faith in the others). First doubt: how the Church's teaching is an infallible rule such that leaving it leaves the formal object of faith. Adding to what he said in q.1 a.1, Cajetan explains that the Church is the rule in proposing and explaining what is to be believed, the condition modifying first truth revealing, at least for us; Scripture and Church are the condition by which first truth proposes itself, not of the formal object of faith simply (Adam alone, the angels) but of ours. Second doubt: Durandus holds unformed faith remains in the heretic, since one contrary act does not destroy a habit (science, justice) and the heretic assents to the rest on God's authority. Cajetan replies that a habit can coexist with material but not formal contraries; in faith the same medium governs every assent, so error in one is error in the medium simply, unlike an error in one conclusion of a science; acquired habits survive contrary acts only equivocally and accidentally, while infused habits cease at any formally contrary act. Error from ignorance about Scripture is not formal contrariety unless pertinacity against the sense of the Church is added.",
+    "claims": [
+      "The Church's teaching is the condition under which first truth proposes and explains itself to us.",
+      "Rejecting the rule of the Church is rejecting the formal object of our faith.",
+      "Infused faith cannot survive a single formally contrary act; acquired habits survive only equivocally and per accidens.",
+      "Error about Scripture is heresy only with pertinacity against the sense of the Church."
+    ],
+    "concepts": [
+      "rule of faith",
+      "Church",
+      "Scripture",
+      "formal object of faith",
+      "heresy",
+      "unformed faith",
+      "pertinacity",
+      "infused habit",
+      "acquired habit"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1298-d1e622",
+        "TAcCaj-d1e1298-d1e629",
+        "TAcCaj-d1e1298-d1e688",
+        "TAcCaj-d1e1298-d1e724",
+        "TAcCaj-d1e1298-d1e736",
+        "TAcCaj-d1e1298-d1e760",
+        "TAcCaj-d1e1298-d1e795",
+        "TAcCaj-d1e1298-d1e837"
+      ]
+    }
+  },
+  "TAcCaj-d1e1298-d1e622": {
+    "summary": "Printed rubric 'Commentaria Cardinalis Caietani', marking where Cajetan's commentary on article 3 begins after Aquinas's text (which is not in this transcription). It is a heading encoded as a paragraph and has no argumentative content.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1298-Dd1e617"
+      ]
+    }
+  },
+  "TAcCaj-d1e1298-d1e629": {
+    "summary": "First doubt on a.3: how the Church's teaching is an infallible rule such that one who departs from it departs from the formal ratio of the object of faith. Referring back to his q.1 a.1 (doubts 3 and 4, numeral garbled), Cajetan adds that the Church is the rule in proposing and explaining what is to be believed, modifying divine revealing truth at least as regards us. So one who departs from the Church's rule departs from the formal object not only by rejecting one revealed article but by departing from the condition of the formal ratio relative to us. This fits Aquinas's text, which puts first truth 'in Scripture and the teaching of the Church' as the formal ratio: first truth as the reason for believing, Scripture and Church as the condition by which it proposes itself. Such conditions are not part of the formal object of faith simply (the faith of Adam had he stayed alone, or of the angels in via) but are part of the formal object of our faith.",
+    "claims": [
+      "The Church is the rule in proposing and explaining what is to be believed.",
+      "Scripture and Church are the condition by which first truth proposes itself and the other credibles.",
+      "These conditions belong to the formal object of our faith, not of faith simply."
+    ],
+    "concepts": [
+      "rule of faith",
+      "Church",
+      "Scripture",
+      "first truth",
+      "formal object of faith",
+      "proposal of the faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1298-Dd1e617",
+        "TAcCaj-d1e1277"
+      ]
+    }
+  },
+  "TAcCaj-d1e1298-d1e688": {
+    "summary": "Second doubt (II.), from Durandus (III Sent. d.21 q.5 a.2): unformed faith remains in a heretic. First argument: admitting one thing contrary to a habit is compatible with the habit, as one error in a conclusion does not destroy a science and one unjust act does not destroy justice; the same holds of all habits that can be unformed, since every habit inclines to refuse contraries without necessitating. 'festatur' is an OCR error for 'testatur'.",
+    "claims": [
+      "(Durandus) One act contrary to a habit does not destroy the habit, in faith as in science and justice."
+    ],
+    "concepts": [
+      "heresy",
+      "unformed faith",
+      "contrary acts",
+      "habit"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1298-d1e629"
+      ]
+    }
+  },
+  "TAcCaj-d1e1298-d1e724": {
+    "summary": "Durandus's second argument: the heretic assents to the articles he keeps exactly as before, on divine authority, though he errs in expounding some Scripture; so he has the same habit.",
+    "claims": [
+      "(Durandus) The heretic assents to the remaining articles on divine authority, so he keeps the habit of faith."
+    ],
+    "concepts": [
+      "heresy",
+      "divine authority",
+      "assent"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1298-d1e688"
+      ]
+    }
+  },
+  "TAcCaj-d1e1298-d1e736": {
+    "summary": "Cajetan's reply (III.), sharply dismissive: Durandus built a fantasy by not examining Aquinas's reason, which rests on the formal ratio of the object and its negation. A virtue can coexist with material contraries but not with formal ones, unless a thing could exist without its species. Whatever removes the formal ratio of a habit removes the habit, which can remain only equivocally and accidentally, as happens in acquired habits.",
+    "claims": [
+      "A habit cannot coexist with what is formally contrary to its formal ratio.",
+      "Acquired habits survive formal contraries only equivocally and per accidens."
+    ],
+    "concepts": [
+      "formal contrariety",
+      "material contrariety",
+      "habit",
+      "formal ratio"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1298-d1e688",
+        "TAcCaj-d1e1298-d1e724"
+      ]
+    }
+  },
+  "TAcCaj-d1e1298-d1e760": {
+    "summary": "Reply to Durandus's first argument: of formal contraries the antecedent is false. An error in one conclusion of a science is not contrary to the medium of the science but to the medium proper to that conclusion, unless it is the first conclusion, on which the rest are founded. In faith, as Aquinas says, the same medium governs assent to all articles, so error in one is error in the medium of faith simply.",
+    "claims": [
+      "In faith one and the same medium (first truth) governs assent to all articles, so error in one is error in the medium simply."
+    ],
+    "concepts": [
+      "medium of faith",
+      "science",
+      "unity of faith",
+      "heresy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1298-d1e688",
+        "TAcCaj-d1e1298-d1e736"
+      ]
+    }
+  },
+  "TAcCaj-d1e1298-d1e795": {
+    "summary": "On the analogy with acquired moral habits: first, the virtue of justice does not remain formally with an act of injustice, though the habit that was justice may remain equivocally, as the habit of science remains equivocally when the demonstration's force is forgotten. Second, that the habit survives a contrary act is accidental, due to its being strengthened by many acts; infused habits lack this accident and cease at any formally contrary act. Since faith is infused, arguing from acquired habits is futile.",
+    "claims": [
+      "Infused habits cease at any formally contrary act, because they lack the accidental firmness of acquired habits.",
+      "Arguments from acquired habits to infused ones fail on this point."
+    ],
+    "concepts": [
+      "infused habit",
+      "acquired habit",
+      "justice",
+      "equivocal survival"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1298-d1e688",
+        "TAcCaj-d1e1298-d1e736"
+      ]
+    }
+  },
+  "TAcCaj-d1e1298-d1e837": {
+    "summary": "Reply to Durandus's second argument: erring through ignorance about Scripture is not admitting something formally contrary to faith unless pertinacity against the sense of the Church is present, and that comes not from ignorance but from voluntary obstinacy.",
+    "claims": [
+      "Error through ignorance is not heresy; pertinacity against the sense of the Church makes it formally contrary to faith."
+    ],
+    "concepts": [
+      "pertinacity",
+      "ignorance",
+      "heresy",
+      "sense of the Church"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1298-d1e724"
+      ]
+    }
+  },
+  "TAcCaj-d1e1298-Dd1e849": {
+    "summary": "Commentary on II-II q.5 a.4 (whether faith can be greater in one than in another), on the reply to the last objection only. Cajetan explains that one intellect knows the truth of principles more than another in two ways, both valid: the same principles taken formally are seen better by a sharper intellect, as the same whiteness by sharper sight; taken virtually, as containing conclusions, they are penetrated further by a nobler mind able to find conclusions in them.",
+    "claims": [
+      "Intellects differ in grasping the same principles, both in themselves and as virtually containing conclusions."
+    ],
+    "concepts": [
+      "degrees of knowledge",
+      "principles",
+      "virtual containment",
+      "capacity of intellect"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1298-d1e854",
+        "TAcCaj-d1e1298-d1e863"
+      ]
+    }
+  },
+  "TAcCaj-d1e1298-d1e854": {
+    "summary": "Printed rubric 'Commentaria Cardinalis Caietani', marking where Cajetan's commentary on article 4 begins after Aquinas's text (which is not in this transcription). It is a heading encoded as a paragraph and has no argumentative content.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1298-Dd1e849"
+      ]
+    }
+  },
+  "TAcCaj-d1e1298-d1e863": {
+    "summary": "Note on a.4 ad ultimum: Aquinas's words that by greater capacity one intellect knows the truth of principles more than another can be read of the principles in themselves or as virtually containing others (as cause contains effect), and both are true: a sharper intellect sees the same principles formally better, as sharper sight sees the same whiteness better, and a nobler mind penetrates them virtually further, finding and seeing conclusions in them. The point supports inequality among believers in the same faith.",
+    "claims": [
+      "A sharper intellect sees the same principles better, and a nobler one draws more conclusions from them."
+    ],
+    "concepts": [
+      "degrees of knowledge",
+      "principles",
+      "virtual containment",
+      "inequality of faith"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1298-Dd1e849"
+      ]
+    }
+  }
+}

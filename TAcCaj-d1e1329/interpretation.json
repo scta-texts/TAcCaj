@@ -1,0 +1,533 @@
+{
+  "_metadata": {
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
+    "generated_at": "2026-12-02T20:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "268de27a1fef38c4ee33fe6e61981edeb1509a9a",
+    "generation_method": "hierarchical",
+    "description": "Thomas Cajetan, Commentaria in Summam theologiae II-II q.11 (de haeresi): interpretation of TAcCaj-d1e1329."
+  },
+  "TAcCaj-d1e1329": {
+    "summary": "Cajetan's commentary on ST II-II q.11 (heresy). He refines Aquinas's definition of heresy in three steps. The 'supposition of Christ' is the baptismal profession, and no proposition is heretical in itself, only 'contrary to faith', either manifestly or only in itself until the Church determines it. Heresy is error in faith held pertinaciously, where pertinacy means no more than true consent with knowledge that the proposition is contrary to the Church's faith, whether that consent comes from obstinacy, passion or weakness, and even consent to doubt suffices. The authority that determines what belongs to faith lies principally in the pope. On punishment, he argues against the canonists that purely mental heresy, being occult per se, escapes the Church's judgment and censures, whereas any exterior expression, even unwitnessed, incurs excommunication. The TEI gives only Cajetan's commentary; Aquinas's article text is not reproduced, and article 4 is treated within the commentary on article 3.",
+    "claims": [
+      "Heresy requires baptismal profession of Christ, not interior assent to him.",
+      "No proposition is heretical in itself; propositions are contrary to faith, manifestly or not, depending on the Church's determination.",
+      "Pertinacy in heresy is simply knowing consent, not obstinacy.",
+      "The pope principally holds the authority to determine matters of faith.",
+      "Purely mental heresy does not incur excommunication; exterior expression does."
+    ],
+    "concepts": [
+      "heresy",
+      "pertinacity",
+      "determination of the Church",
+      "papal authority",
+      "excommunication",
+      "mental heresy",
+      "occult per se"
+    ],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1329-Dd1e103",
+        "TAcCaj-d1e1329-Dd1e219",
+        "TAcCaj-d1e1329-Dd1e376"
+      ]
+    }
+  },
+  "TAcCaj-d1e1329-Dd1e103": {
+    "summary": "Cajetan's commentary on q.11 a.1 makes two points about the definition of heresy. Against the doubt that a Christian who rejects Christ entirely does not 'suppose' Christ, he answers that the supposition required is the baptismal profession of Christ, not an interior act of assent. He then argues that no proposition is heretical in itself but only by denomination from pertinacious adhesion; in themselves propositions are 'contrary to faith', either both in themselves and for us or only in themselves until the Church determines the matter (the Filioque example).",
+    "claims": [
+      "The supposition of Christ in heresy is the baptismal profession, not interior assent.",
+      "Propositions are heretical only by denomination from a heretic's adhesion.",
+      "Church determination makes a proposition's contrariety to faith manifest to us."
+    ],
+    "concepts": [
+      "heresy",
+      "baptismal character",
+      "heretical proposition",
+      "determination of the Church"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1329-d1e108",
+        "TAcCaj-d1e1329-d1e115",
+        "TAcCaj-d1e1329-d1e135",
+        "TAcCaj-d1e1329-d1e153"
+      ]
+    }
+  },
+  "TAcCaj-d1e1329-d1e108": {
+    "summary": "Rubric printed as running text ('Commentaria Cardinalis Caietani') marking the start of Cajetan's commentary on ST II-II q.11 a.1 (whether heresy is a species of unbelief). A heading encoded as a paragraph; it carries no argument.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1329-Hd1e106"
+      ]
+    }
+  },
+  "TAcCaj-d1e1329-d1e115": {
+    "summary": "Cajetan raises a beginners' doubt against Aquinas's definition of heresy in a.1 (error about what Christ taught on the supposition of adhering to Christ): a Christian can abandon faith in Christ himself and believe neither Christ nor God, and such a person is a heretic, yet he no longer 'supposes' Christ. So the definition in the text seems wrong. The paragraph is Cajetan's objection, not Aquinas's lemma, which the TEI does not reproduce.",
+    "claims": [
+      "A Christian who rejects Christ and God altogether still counts as a heretic.",
+      "Such a heretic does not suppose adherence to Christ, which seems to undercut Aquinas's definition of heresy."
+    ],
+    "concepts": [
+      "heresy",
+      "adherence to Christ",
+      "unbelief",
+      "apostasy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1329-Dd1e103"
+      ]
+    }
+  },
+  "TAcCaj-d1e1329-d1e135": {
+    "summary": "Replies to the doubt by distinguishing two ways of assenting to Christ: by an act of the mind, or by profession of the Christian character received in baptism. The first often accompanies heresy but is not part of its definition; the second suffices. The supposition of Christ in Aquinas's definition is thus the baptismal profession, which explains how one can apostatize while in heresy, as the question on apostasy (q.12) will show.",
+    "claims": [
+      "Assent to Christ can be either an act of the mind or the profession of the baptismal character.",
+      "Heresy requires only the baptismal profession of Christ, not an interior act of assent to him.",
+      "Apostasy from the faith can occur within heresy."
+    ],
+    "concepts": [
+      "heresy",
+      "baptismal character",
+      "profession of faith",
+      "apostasy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1329-d1e115",
+        "TAcCaj-d1e1334"
+      ]
+    }
+  },
+  "TAcCaj-d1e1329-d1e153": {
+    "summary": "A methodological note on the term 'heretical proposition'. Because heresy is a vice of the intellect as moved by an electing will, no proposition is heretical in itself; it is called heretical only by denomination from a heretic's adhesion to it (the same proposition, e.g. 'the dead will not rise', is heretical in a heretic, perfidious in a Jew, gentile in a pagan). In themselves propositions are 'contrary to the faith' when they contradict the articles, Scripture or the Church's determination. These divide into those contrary to faith in themselves and for us (manifestly so) and those contrary in themselves only, whose contrariety the Church has not yet declared; the example is 'the Spirit does not proceed from the Son', contrary in itself only while disputed among the faithful and contrary also for us once the Church determined it. Pertinacious assent after Christian profession places such a proposition in the species of heresy, as a column is called 'right' relative to an animal. The text near the end is corrupt ('secungutit se', and a sentence apparently lost before 'et sibi assensum pertinacem').",
+    "claims": [
+      "No proposition is heretical in itself; it is so called by denomination from a heretic's pertinacious adhesion.",
+      "Propositions in themselves are rather contrary to the faith: to the articles, Scripture or the Church's determination.",
+      "Some propositions are contrary to faith both in themselves and for us, others only in themselves until the Church determines the matter.",
+      "A Church determination makes a proposition's contrariety to faith manifest to us, as with the denial of the Filioque."
+    ],
+    "concepts": [
+      "heretical proposition",
+      "contrary to the faith",
+      "determination of the Church",
+      "denomination",
+      "pertinacity",
+      "Filioque",
+      "theological censure"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1329-Dd1e103",
+        "TAcCaj-d1e1329-d1e135"
+      ]
+    }
+  },
+  "TAcCaj-d1e1329-Dd1e219": {
+    "summary": "Cajetan's commentary on q.11 a.2 gives his analysis of heresy as error, in matters of faith, held pertinaciously, with pertinacy as the will's contribution. Error without intending to dissent from the Church is not heresy; but consent to an error known to be contrary to faith is heresy, whatever its cause. Pertinacy is therefore not obstinacy as opposed to weakness or passion but simply true consent given knowledge, as the contrariety of faith (assent from consent) and unbelief (dissent from consent) confirms; even consenting to doubt about a known article makes a Christian a heretic. A second note places the Church's authority to determine faith principally in the pope, who as pope cannot determine against the faith, against Panormitanus's preference for doctors over the pope.",
+    "claims": [
+      "Heresy consists of error in faith held pertinaciously.",
+      "Pertinacy is true consent with knowledge that the proposition is contrary to faith, not obstinacy.",
+      "Consent to doubt about a known article of faith is heresy in a Christian.",
+      "The authority to determine matters of faith resides principally in the pope, who cannot err in such determinations."
+    ],
+    "concepts": [
+      "heresy",
+      "pertinacity",
+      "consent",
+      "doubt",
+      "papal authority",
+      "determination of faith"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1329-d1e224",
+        "TAcCaj-d1e1329-d1e231",
+        "TAcCaj-d1e1329-d1e260",
+        "TAcCaj-d1e1329-d1e282",
+        "TAcCaj-d1e1329-d1e318",
+        "TAcCaj-d1e1329-d1e340"
+      ]
+    }
+  },
+  "TAcCaj-d1e1329-d1e224": {
+    "summary": "Rubric printed as running text ('Commentaria Cardinalis Caietani') marking the start of Cajetan's commentary on ST II-II q.11 a.2 (whether heresy properly concerns matters of faith). A heading encoded as a paragraph; it carries no argument.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1329-Hd1e222"
+      ]
+    }
+  },
+  "TAcCaj-d1e1329-d1e231": {
+    "summary": "Commenting on a.2, especially the reply to the third objection, Cajetan analyzes heresy into three constituents: error, in matter of faith, pertinaciously held. The first two belong to the intellect, the third (pertinacy) to the will, and pertinacy completes heresy as the will's determination completes faith. First consequence: someone who holds a proposition contrary to faith in itself while thinking he judges rightly and not intending to dissent from the Church is not a heretic, for want of pertinacy.",
+    "claims": [
+      "Heresy is constituted by error, in matters of faith, held pertinaciously.",
+      "Error and the matter of faith belong to the intellect; pertinacy belongs to the will.",
+      "Without pertinacy there is no heresy, just as there is no faith without the will's determination.",
+      "One who holds an error contrary to faith believing he judges rightly and without intending to dissent from the Church is not a heretic."
+    ],
+    "concepts": [
+      "heresy",
+      "pertinacity",
+      "error",
+      "intellect and will",
+      "material heresy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1329-Dd1e219"
+      ]
+    }
+  },
+  "TAcCaj-d1e1329-d1e260": {
+    "summary": "Second consequence: if someone knows that a proposition belongs to the faith (e.g. 'Jesus of Nazareth is true God') and, when it occurs to him that it is not true, consents to that adhesion, this is truly and properly heresy. As consent to intercourse with another's wife, once presented, incurs adultery, so consent to an error in faith known to be such constitutes a heretic.",
+    "claims": [
+      "Consent to an error known to be contrary to faith is truly and properly heresy.",
+      "Heresy is incurred by consent, as other sins are incurred by consent to their object."
+    ],
+    "concepts": [
+      "heresy",
+      "consent",
+      "knowledge that a proposition belongs to faith",
+      "pertinacity"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1329-d1e231"
+      ]
+    }
+  },
+  "TAcCaj-d1e1329-d1e282": {
+    "summary": "From this Cajetan redefines the pertinacy required for heresy. It does not mean obduracy or obstinacy as opposed to weakness, passion or a passing consent; it is equivalent simply to true consent, presupposing knowledge that the proposition is an error and in matter of faith. Whether from passion, weakness or any cause, true consent to a proposition known to be contrary to faith makes a Christian a heretic, since he knows that the Church commands that Christ be held true God and does not, for that moment, want to believe it.",
+    "claims": [
+      "Pertinacy in heresy does not mean obstinacy as opposed to weakness or passion.",
+      "Pertinacy is equivalent to true consent, given knowledge that the proposition is an error in faith.",
+      "Consent from passion or weakness to a proposition known to be contrary to faith still incurs true heresy.",
+      "Knowing what the Church commands and refusing to believe it is pertinacy."
+    ],
+    "concepts": [
+      "pertinacity",
+      "obstinacy",
+      "consent",
+      "passion",
+      "heresy",
+      "authority of the Church"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1329-d1e260",
+        "TAcCaj-d1e1329-d1e231"
+      ]
+    }
+  },
+  "TAcCaj-d1e1329-d1e318": {
+    "summary": "Confirms the account of pertinacy from the contrariety of faith and unbelief: faith is completed by the intellect's assent from the will's consent, unbelief by the intellect's dissent from the will's consent. Hence whoever consents not only to an opinion contrary to faith but even to doubt about a proposition known certainly to belong to faith is an unbeliever, and if a Christian, a heretic, since nothing is in a genus except through a species.",
+    "claims": [
+      "Faith and unbelief are contraries, completed respectively by assent and dissent of the intellect from the will's consent.",
+      "Consenting to doubt about a proposition known to belong to faith is unbelief.",
+      "A Christian unbeliever is necessarily a heretic, since a genus exists only in a species."
+    ],
+    "concepts": [
+      "faith",
+      "unbelief",
+      "doubt",
+      "assent and dissent",
+      "heresy",
+      "genus and species"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1329-d1e282"
+      ]
+    }
+  },
+  "TAcCaj-d1e1329-d1e340": {
+    "summary": "Second note on the reply to the third objection of a.2: the authority of the universal Church to determine matters of faith resides principally in the Supreme Pontiff, qua pontiff and not as a private person; as such he is governed by God so that he cannot determine against the faith. That is why neither Jerome nor Augustine defended their view against such a determination. Cajetan attacks Panormitanus (on c. Significasti, de electione), who held that in matters of faith a doctor's opinion should be preferred to the pope's, mocking him with the proverb that physicians should keep to medicine and smiths to smithing, and refers to his own treatise on the comparison of the authority of pope and council.",
+    "claims": [
+      "The Church's authority to determine matters of faith resides principally in the pope.",
+      "The pope, as pope and not as a private person, cannot determine against the faith.",
+      "Doctors such as Jerome and Augustine did not maintain their opinions against papal determinations.",
+      "Panormitanus is wrong that a doctor's opinion should prevail over the pope's in matters of faith."
+    ],
+    "concepts": [
+      "papal authority",
+      "determination of faith",
+      "papal infallibility",
+      "authority of doctors",
+      "pope and council",
+      "canonists"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1329-d1e231"
+      ]
+    }
+  },
+  "TAcCaj-d1e1329-Dd1e376": {
+    "summary": "Cajetan's commentary on q.11 aa.3–4 (the punishment of heretics) asks whether purely mental heretics incur excommunication and other penalties of positive law. Setting aside the canonists' accumulation of authorities, he distinguishes the occult per se (interior acts alone) from the occult per accidens (exterior but unwitnessed acts), and interior acts alone from interior acts as causes of exterior ones. The Church judges the latter members only. So a purely mental heretic is not excommunicated, though an absolute reservation of heresy would still restrict absolution; any exterior expression of heresy, even unwitnessed, incurs excommunication at once, which confessors should investigate; and censures on motives fall on the resulting exterior acts. The gloss erred by not drawing these distinctions.",
+    "claims": [
+      "Purely mental heresy incurs no penalties of human law, including excommunication.",
+      "Any exterior expression of heresy, even without witnesses, incurs excommunication.",
+      "The Church judges what is occult per accidens but not what is occult per se.",
+      "Reservation of sins is a limitation of jurisdiction, not a penalty."
+    ],
+    "concepts": [
+      "mental heresy",
+      "excommunication",
+      "occult per se",
+      "occult per accidens",
+      "jurisdiction of the Church",
+      "reservation of sins"
+    ],
+    "_metadata": {
+      "level": "article",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "TAcCaj-d1e1329-d1e381",
+        "TAcCaj-d1e1329-d1e388",
+        "TAcCaj-d1e1329-d1e427",
+        "TAcCaj-d1e1329-d1e456",
+        "TAcCaj-d1e1329-d1e475",
+        "TAcCaj-d1e1329-d1e493",
+        "TAcCaj-d1e1329-d1e517",
+        "TAcCaj-d1e1329-d1e541",
+        "TAcCaj-d1e1329-d1e565",
+        "TAcCaj-d1e1329-d1e581"
+      ]
+    }
+  },
+  "TAcCaj-d1e1329-d1e381": {
+    "summary": "Rubric printed as running text ('Commentaria Cardinalis Caietani') marking the start of Cajetan's commentary on ST II-II q.11 aa.3–4 (whether heretics are to be tolerated; whether those who return are to be received). A heading encoded as a paragraph; it carries no argument.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1329-Hd1e379"
+      ]
+    }
+  },
+  "TAcCaj-d1e1329-d1e388": {
+    "summary": "Commenting jointly on aa.3 and 4 (the punishment of heretics), Cajetan asks whether purely mental heretics incur the penalties of positive law, especially excommunication. For: heresy in the mind is not only true but perfect heresy, unlike theft in the mind, since unbelief, like faith, is completed interiorly; and the canons excommunicate heretics absolutely, not only manifest ones. Against: the Church does not judge hidden things.",
+    "claims": [
+      "Heresy in the mind alone is perfect heresy, unlike mental theft.",
+      "Canon law excommunicates heretics simply, not only manifest heretics.",
+      "The Church does not judge hidden matters."
+    ],
+    "concepts": [
+      "mental heresy",
+      "excommunication",
+      "positive law",
+      "occult sins",
+      "judgment of the Church"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1329-Dd1e376"
+      ]
+    }
+  },
+  "TAcCaj-d1e1329-d1e427": {
+    "summary": "Reports that the gloss on c. Multorum (Clementines, de haereticis) leaves the question to disputation following the Archdeacon and lists many doctors and laws for the affirmative (that mental heretics are excommunicated). Cajetan says he examined the laws the affirmative adduces, found the argument less perceptive than it claimed, and, relying instead on a solid reason that resolves all difficulties, stopped searching the laws and doctors.",
+    "claims": [
+      "The canonists' affirmative position on excommunication of mental heretics rests on weak use of the laws.",
+      "The question is better settled by reason than by accumulating legal authorities."
+    ],
+    "concepts": [
+      "canon law",
+      "gloss",
+      "excommunication",
+      "method"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1329-d1e388"
+      ]
+    }
+  },
+  "TAcCaj-d1e1329-d1e456": {
+    "summary": "First distinction for the solution: hidden (occultum) is twofold. Hidden per se is what by its nature is not subject to sense cognition, from which human knowledge, and so the Church's judgment, begins; hidden per accidens is what is open to sense but happens to have no witnesses.",
+    "claims": [
+      "Something is hidden per se when by nature it escapes sense cognition.",
+      "Something is hidden per accidens when it is sensible but has no witness.",
+      "The Church's judgment, like all human knowledge, begins from sense."
+    ],
+    "concepts": [
+      "occult per se",
+      "occult per accidens",
+      "sense cognition",
+      "ecclesiastical judgment"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1329-d1e388"
+      ]
+    }
+  },
+  "TAcCaj-d1e1329-d1e475": {
+    "summary": "Second distinction: an interior act can be exercised alone, purely in the heart (willing evil, hating, disbelieving), or as the cause of an exterior commission or omission, in speech or deed.",
+    "claims": [
+      "Interior acts may be exercised alone or as causes of exterior acts or omissions."
+    ],
+    "concepts": [
+      "interior act",
+      "exterior act",
+      "omission"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1329-d1e456"
+      ]
+    }
+  },
+  "TAcCaj-d1e1329-d1e493": {
+    "summary": "Applies the distinctions: things hidden per accidens, and interior acts considered as causes of exterior acts or omissions, fall under the Church's judgment and censures, however secret; things hidden per se, namely interior acts alone, do not. The reason is that man sees what appears, God the heart (1 Kings 16), and Paul forbids judging before the Lord reveals the counsels of hearts (1 Cor. 4).",
+    "claims": [
+      "Acts hidden per accidens and interior acts as causes of exterior acts are subject to the Church's judgment and censures.",
+      "Purely interior acts are outside the Church's judgment and censures.",
+      "Only God judges the heart."
+    ],
+    "concepts": [
+      "jurisdiction of the Church",
+      "ecclesiastical censure",
+      "interior act",
+      "forum internum"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1329-d1e456",
+        "TAcCaj-d1e1329-d1e475"
+      ]
+    }
+  },
+  "TAcCaj-d1e1329-d1e517": {
+    "summary": "First conclusion: the most perfect heretic in the heart alone is not excommunicated and incurs no penalties of human law. However, if the sin of heresy were reserved to the pope or bishop absolutely (and not merely by reason of an attached censure, as in the annual Roman process), such a heretic could not be absolved by an inferior, because reservation is not a penalty but a denial or withdrawal of jurisdiction, which a superior can use even in the most hidden cases.",
+    "claims": [
+      "A purely mental heretic is not excommunicated and incurs no penalties of human law.",
+      "Reservation of a sin is not a penalty but a limitation of jurisdiction.",
+      "An absolutely reserved sin of heresy cannot be absolved by an inferior even if purely mental."
+    ],
+    "concepts": [
+      "mental heresy",
+      "excommunication",
+      "reservation of sins",
+      "jurisdiction",
+      "absolution"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1329-d1e493"
+      ]
+    }
+  },
+  "TAcCaj-d1e1329-d1e541": {
+    "summary": "Second conclusion: if a heretic in heart carries out or utters his sin by any exterior word or deed, he is at once excommunicated, even if no one but himself perceives it, because the sin is then only accidentally hidden from the Church and is per se knowable as an exterior sin. Hence confessors should ask penitents who, weak in faith, consented to temptations against the faith whether they also spoke their unbelief aloud, even alone.",
+    "claims": [
+      "Heresy expressed in any exterior word or deed incurs excommunication immediately, even without witnesses.",
+      "An exterior sin is per se knowable by the Church even if accidentally hidden.",
+      "Confessors should ask whether a penitent's interior consent against faith was ever expressed outwardly."
+    ],
+    "concepts": [
+      "excommunication",
+      "exterior act",
+      "occult per accidens",
+      "confession",
+      "heresy"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1329-d1e493",
+        "TAcCaj-d1e1329-d1e456"
+      ]
+    }
+  },
+  "TAcCaj-d1e1329-d1e565": {
+    "summary": "Third conclusion: where inquisitors are forbidden under latae sententiae excommunication to omit proceeding against heretics out of hatred or love, what is excommunicated is not the interior act alone but the exterior act or omission proceeding from hatred or love. The same holds for similar canons.",
+    "claims": [
+      "Censures targeting motives such as hatred or love fall on the exterior acts or omissions those motives cause, not on the interior act alone."
+    ],
+    "concepts": [
+      "inquisition",
+      "excommunication latae sententiae",
+      "interior act",
+      "omission"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1329-d1e475",
+        "TAcCaj-d1e1329-d1e493"
+      ]
+    }
+  },
+  "TAcCaj-d1e1329-d1e581": {
+    "summary": "Diagnoses the canonists' error: the gloss cited was deceived because it distinguished neither the heart alone from the heart as cause of something exterior, nor the hidden per se from the hidden per accidens.",
+    "claims": [
+      "The gloss erred by failing to distinguish purely interior acts from interior acts causing exterior ones, and the occult per se from the occult per accidens."
+    ],
+    "concepts": [
+      "canonists",
+      "occult per se",
+      "interior act"
+    ],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": [
+        "TAcCaj-d1e1329-d1e427",
+        "TAcCaj-d1e1329-d1e456",
+        "TAcCaj-d1e1329-d1e475"
+      ]
+    }
+  }
+}
